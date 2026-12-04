@@ -79,7 +79,7 @@ File.open(File.join(ROOT, "reports/name-coverage.md"), "w") do |report|
     report.puts
     report.puts "| Identifier | Short | English name | Reason |"
     report.puts "|---|---|---|---|"
-    data[:gaps].sort_by { |row| row["short"].to_s }.each do |row|
+    data[:gaps].sort_by { |row| [row["short"].to_s, identifier(row).to_s] }.each do |row|
       english = Array(row["names"]).find { |name| name["lang"] == "en" }
       report.puts "| `#{identifier(row)}` | `#{row['short']}` | #{english && english['value']} | " \
                    "`#{reason}` |"

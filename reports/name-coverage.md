@@ -531,7 +531,7 @@ Every row without a French or Japanese name is recorded below with its reason co
 
 | Identifier | Short | English name | Reason |
 |---|---|---|---|
-| `cur:ZWG` | `` | Zimbabwe Gold | `scope-en-only` |
+| `cur:AED` | `` | United Arab Emirates dirham | `scope-en-only` |
 | `cur:AFN` | `` | Afghan afghani | `scope-en-only` |
 | `cur:ALL` | `` | Albanian lek | `scope-en-only` |
 | `cur:AMD` | `` | Armenian dram | `scope-en-only` |
@@ -708,7 +708,7 @@ Every row without a French or Japanese name is recorded below with its reason co
 | `cur:YER` | `` | Yemeni rial | `scope-en-only` |
 | `cur:ZAR` | `` | South African rand | `scope-en-only` |
 | `cur:ZMW` | `` | Zambian kwacha | `scope-en-only` |
-| `cur:AED` | `` | United Arab Emirates dirham | `scope-en-only` |
+| `cur:ZWG` | `` | Zimbabwe Gold | `scope-en-only` |
 
 ### dimensions (93) — `scope-en-only`
 
