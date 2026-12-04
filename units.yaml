@@ -15522,3 +15522,1337 @@ units:
     html: rad
     id: rad_radiation
     mathml: "<mi mathvariant='normal'>rad</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:week
+  names:
+  - value: week
+    lang: en
+  - value: semaine
+    lang: fr
+  canonical_conversion:
+    factor: '604800'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq3
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_acceptable
+  root: true
+  short: week
+  symbols:
+  - latex: "\\mathrm{wk}"
+    unicode: wk
+    ascii: wk
+    html: wk
+    id: wk
+    mathml: "<mi mathvariant='normal'>wk</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:fortnight
+  names:
+  - value: fortnight
+    lang: en
+  - value: quinzaine
+    lang: fr
+  canonical_conversion:
+    factor: '1209600'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq3
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: fortnight
+  symbols:
+  - latex: "\\mathrm{fn}"
+    unicode: fn
+    ascii: fn
+    html: fn
+    id: fn
+    mathml: "<mi mathvariant='normal'>fn</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:century
+  names:
+  - value: century
+    lang: en
+  - value: siècle
+    lang: fr
+  canonical_conversion:
+    factor: '3155695200'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq3
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: century
+  symbols:
+  - latex: "\\mathrm{c.}"
+    unicode: c.
+    ascii: c.
+    html: c.
+    id: c.
+    mathml: "<mi mathvariant='normal'>c.</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:stone
+  names:
+  - value: stone
+    lang: en
+  - value: stone
+    lang: fr
+  canonical_conversion:
+    factor: '6.35029318'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+  quantity_references:
+  - type: nist
+    id: NISTq2
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: stone
+  symbols:
+  - latex: "\\mathrm{st}"
+    unicode: st
+    ascii: st
+    html: st
+    id: st
+    mathml: "<mi mathvariant='normal'>st</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:dunam
+  names:
+  - value: dunam
+    lang: en
+  - value: dounam
+    lang: fr
+  canonical_conversion:
+    factor: '1000'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq8
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: dunam
+  symbols:
+  - latex: "\\mathrm{dunam}"
+    unicode: dunam
+    ascii: dunam
+    html: dunam
+    id: dunam
+    mathml: "<mi mathvariant='normal'>dunam</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:scandinavian_mile
+  names:
+  - value: Scandinavian mile
+    lang: en
+  - value: mil scandinave
+    lang: fr
+  canonical_conversion:
+    factor: '10000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: scandinavian_mile
+  symbols:
+  - latex: "\\mathrm{mil}"
+    unicode: mil
+    ascii: mil
+    html: mil
+    id: mil
+    mathml: "<mi mathvariant='normal'>mil</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:revolution
+  names:
+  - value: revolution
+    lang: en
+  - value: turn
+    lang: en
+  - value: tour
+    lang: fr
+  - value: révolution
+    lang: fr
+  canonical_conversion:
+    factor: '6.283185307179586'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu9
+  quantity_references:
+  - type: nist
+    id: NISTq9
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: revolution
+  symbols:
+  - latex: "\\mathrm{rev}"
+    unicode: rev
+    ascii: rev
+    html: rev
+    id: rev
+    mathml: "<mi mathvariant='normal'>rev</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:em
+  names:
+  - value: em
+    lang: en
+  - value: cadratin
+    lang: fr
+  canonical_conversion:
+    factor: 127/30000
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: em
+  symbols:
+  - latex: "\\mathrm{em}"
+    unicode: em
+    ascii: em
+    html: em
+    id: em
+    mathml: "<mi mathvariant='normal'>em</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:bu
+  names:
+  - value: bu
+    lang: en
+  - value: 歩
+    lang: ja
+  canonical_conversion:
+    factor: '3.305785'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq8
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: bu
+  symbols:
+  - latex: "\\mathrm{bu}"
+    unicode: 歩
+    ascii: bu
+    html: 歩
+    id: bu
+    mathml: "<mi mathvariant='normal'>歩</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:cho
+  names:
+  - value: cho
+    lang: en
+  - value: 町
+    lang: ja
+  canonical_conversion:
+    factor: '9917.36'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq8
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: cho
+  symbols:
+  - latex: "\\mathrm{cho}"
+    unicode: 町
+    ascii: cho
+    html: 町
+    id: cho
+    mathml: "<mi mathvariant='normal'>町</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:se
+  names:
+  - value: se
+    lang: en
+  - value: 畝
+    lang: ja
+  canonical_conversion:
+    factor: '99.1736'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq8
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: se
+  symbols:
+  - latex: "\\mathrm{se}"
+    unicode: 畝
+    ascii: se
+    html: 畝
+    id: se
+    mathml: "<mi mathvariant='normal'>畝</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:jo
+  names:
+  - value: jo
+    lang: en
+  - value: 丈
+    lang: ja
+  canonical_conversion:
+    factor: 100/33
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: jo
+  symbols:
+  - latex: "\\mathrm{jo}"
+    unicode: 丈
+    ascii: jo
+    html: 丈
+    id: jo
+    mathml: "<mi mathvariant='normal'>丈</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:ken
+  names:
+  - value: ken
+    lang: en
+  - value: 間
+    lang: ja
+  canonical_conversion:
+    factor: 20/11
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: ken
+  symbols:
+  - latex: "\\mathrm{ken}"
+    unicode: 間
+    ascii: ken
+    html: 間
+    id: ken
+    mathml: "<mi mathvariant='normal'>間</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:ri
+  names:
+  - value: ri
+    lang: en
+  - value: 里
+    lang: ja
+  canonical_conversion:
+    factor: 43200/11
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: ri
+  symbols:
+  - latex: "\\mathrm{ri}"
+    unicode: 里
+    ascii: ri
+    html: 里
+    id: ri
+    mathml: "<mi mathvariant='normal'>里</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:rin
+  names:
+  - value: rin
+    lang: en
+  - value: 厘
+    lang: ja
+  canonical_conversion:
+    factor: 1/3300
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: rin
+  symbols:
+  - latex: "\\mathrm{rin}"
+    unicode: 厘
+    ascii: rin
+    html: 厘
+    id: rin
+    mathml: "<mi mathvariant='normal'>厘</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:shaku
+  names:
+  - value: shaku
+    lang: en
+  - value: 尺
+    lang: ja
+  canonical_conversion:
+    factor: 10/33
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: shaku
+  symbols:
+  - latex: "\\mathrm{shaku}"
+    unicode: 尺
+    ascii: shaku
+    html: 尺
+    id: shaku
+    mathml: "<mi mathvariant='normal'>尺</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:sun
+  names:
+  - value: sun
+    lang: en
+  - value: 寸
+    lang: ja
+  canonical_conversion:
+    factor: 1/33
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: sun
+  symbols:
+  - latex: "\\mathrm{sun}"
+    unicode: 寸
+    ascii: sun
+    html: 寸
+    id: sun
+    mathml: "<mi mathvariant='normal'>寸</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:fun
+  names:
+  - value: fun
+    lang: en
+  - value: 分
+    lang: ja
+  canonical_conversion:
+    factor: 3/8000
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+  quantity_references:
+  - type: nist
+    id: NISTq2
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: fun
+  symbols:
+  - latex: "\\mathrm{fun}"
+    unicode: 分
+    ascii: fun
+    html: 分
+    id: fun
+    mathml: "<mi mathvariant='normal'>分</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:cup_jp
+  names:
+  - value: Japanese cup
+    lang: en
+  - value: カップ
+    lang: ja
+  canonical_conversion:
+    factor: 1/5000
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: cup_jp
+  symbols:
+  - latex: "\\mathrm{cup}"
+    unicode: カップ
+    ascii: cup
+    html: カップ
+    id: cup
+    mathml: "<mi mathvariant='normal'>カップ</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:koku
+  names:
+  - value: koku
+    lang: en
+  - value: 石
+    lang: ja
+  canonical_conversion:
+    factor: '0.18039'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: koku
+  symbols:
+  - latex: "\\mathrm{koku}"
+    unicode: 石
+    ascii: koku
+    html: 石
+    id: koku
+    mathml: "<mi mathvariant='normal'>石</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:kosaji
+  names:
+  - value: kosaji
+    lang: en
+  - value: 小さじ
+    lang: ja
+  canonical_conversion:
+    factor: 1/200000
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: kosaji
+  symbols:
+  - latex: "\\mathrm{kosaji}"
+    unicode: 小さじ
+    ascii: kosaji
+    html: 小さじ
+    id: kosaji
+    mathml: "<mi mathvariant='normal'>小さじ</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:osaji
+  names:
+  - value: osaji
+    lang: en
+  - value: 大さじ
+    lang: ja
+  canonical_conversion:
+    factor: 3/200000
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: osaji
+  symbols:
+  - latex: "\\mathrm{osaji}"
+    unicode: 大さじ
+    ascii: osaji
+    html: 大さじ
+    id: osaji
+    mathml: "<mi mathvariant='normal'>大さじ</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:sai
+  names:
+  - value: sai
+    lang: en
+  - value: 才
+    lang: ja
+  canonical_conversion:
+    factor: '0.0000018039'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: sai
+  symbols:
+  - latex: "\\mathrm{sai}"
+    unicode: 才
+    ascii: sai
+    html: 才
+    id: sai
+    mathml: "<mi mathvariant='normal'>才</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:shaku_volume
+  names:
+  - value: shaku
+    lang: en
+  - value: 勺
+    lang: ja
+  canonical_conversion:
+    factor: '0.000018039'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: shaku_volume
+  symbols:
+  - latex: "\\mathrm{shaku}"
+    unicode: 勺
+    ascii: shaku
+    html: 勺
+    id: shaku
+    mathml: "<mi mathvariant='normal'>勺</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:to
+  names:
+  - value: to
+    lang: en
+  - value: 斗
+    lang: ja
+  canonical_conversion:
+    factor: '0.018039'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: to
+  symbols:
+  - latex: "\\mathrm{to}"
+    unicode: 斗
+    ascii: to
+    html: 斗
+    id: to
+    mathml: "<mi mathvariant='normal'>斗</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:imperial_cup
+  names:
+  - value: imperial cup
+    lang: en
+  - value: tasse impériale
+    lang: fr
+  canonical_conversion:
+    factor: '0.000284130625'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: imperial_cup
+  symbols:
+  - latex: "\\mathrm{cup (UK)}"
+    unicode: cup (UK)
+    ascii: cup (UK)
+    html: cup (UK)
+    id: cup (UK)
+    mathml: "<mi mathvariant='normal'>cup (UK)</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:metric_cup
+  names:
+  - value: metric cup
+    lang: en
+  - value: tasse métrique
+    lang: fr
+  canonical_conversion:
+    factor: '0.00025'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: metric_cup
+  symbols:
+  - latex: "\\mathrm{cup (metric)}"
+    unicode: cup (metric)
+    ascii: cup (metric)
+    html: cup (metric)
+    id: cup (metric)
+    mathml: "<mi mathvariant='normal'>cup (metric)</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:metric_pint
+  names:
+  - value: metric pint
+    lang: en
+  - value: pinte métrique
+    lang: fr
+  canonical_conversion:
+    factor: '0.0005'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: metric_pint
+  symbols:
+  - latex: "\\mathrm{pt (metric)}"
+    unicode: pt (metric)
+    ascii: pt (metric)
+    html: pt (metric)
+    id: pt (metric)
+    mathml: "<mi mathvariant='normal'>pt (metric)</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:metric_fluid_ounce
+  names:
+  - value: metric fluid ounce
+    lang: en
+  - value: once liquide métrique
+    lang: fr
+  canonical_conversion:
+    factor: '0.000025'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: metric_fluid_ounce
+  symbols:
+  - latex: "\\mathrm{fl oz (metric)}"
+    unicode: fl oz (metric)
+    ascii: fl oz (metric)
+    html: fl oz (metric)
+    id: fl oz (metric)
+    mathml: "<mi mathvariant='normal'>fl oz (metric)</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:dessert_spoon
+  names:
+  - value: dessert spoon
+    lang: en
+  - value: cuillère à dessert
+    lang: fr
+  canonical_conversion:
+    factor: '0.0000098578431875'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: dessert_spoon
+  symbols:
+  - latex: "\\mathrm{dsp}"
+    unicode: dsp
+    ascii: dsp
+    html: dsp
+    id: dsp
+    mathml: "<mi mathvariant='normal'>dsp</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:dessert_spoon_imperial
+  names:
+  - value: imperial dessert spoon
+    lang: en
+  - value: cuillère à dessert impériale
+    lang: fr
+  canonical_conversion:
+    factor: '0.0000118387763125'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: dessert_spoon_imperial
+  symbols:
+  - latex: "\\mathrm{dsp (UK)}"
+    unicode: dsp (UK)
+    ascii: dsp (UK)
+    html: dsp (UK)
+    id: dsp (UK)
+    mathml: "<mi mathvariant='normal'>dsp (UK)</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:drop
+  names:
+  - value: drop
+    lang: en
+  - value: goutte
+    lang: fr
+  canonical_conversion:
+    factor: '0.00000005'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: drop
+  symbols:
+  - latex: "\\mathrm{drop}"
+    unicode: drop
+    ascii: drop
+    html: drop
+    id: drop
+    mathml: "<mi mathvariant='normal'>drop</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:jigger
+  names:
+  - value: jigger
+    lang: en
+  - value: jigger
+    lang: fr
+  canonical_conversion:
+    factor: '0.0000443602943'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: jigger
+  symbols:
+  - latex: "\\mathrm{jigger}"
+    unicode: jigger
+    ascii: jigger
+    html: jigger
+    id: jigger
+    mathml: "<mi mathvariant='normal'>jigger</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:pinch
+  names:
+  - value: pinch
+    lang: en
+  - value: pincée
+    lang: fr
+  canonical_conversion:
+    factor: '0.0000003080576'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: pinch
+  symbols:
+  - latex: "\\mathrm{pinch}"
+    unicode: pinch
+    ascii: pinch
+    html: pinch
+    id: pinch
+    mathml: "<mi mathvariant='normal'>pinch</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:shaku_cloth
+  names:
+  - value: shaku (cloth)
+    lang: en
+  - value: 鯨尺
+    lang: ja
+  canonical_conversion:
+    factor: '1.2658'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: shaku_cloth
+  symbols:
+  - latex: "\\mathrm{shaku}"
+    unicode: 鯨尺
+    ascii: shaku
+    html: 鯨尺
+    id: shaku_cloth
+    mathml: <mi mathvariant="normal">鯨尺</mi>
