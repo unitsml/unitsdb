@@ -74,8 +74,12 @@ definitions:
         description: "Name in the specified language"
       lang:
         type: string
-        pattern: "^[a-z]{2}(-[A-Z]{2})?$"
-        description: "Language code (ISO 639-1, optionally with ISO 3166-1 country)"
+        pattern: "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+        description: "BCP 47 language tag (language, optional script/region/variant)"
+      primary:
+        type: boolean
+        description: "Whether this name is the preferred name for the language; the first name per language is primary when unset."
+
 
   Symbol:
     type: object
@@ -145,7 +149,7 @@ definitions:
       authority:
         type: string
         description: "Authoritative body or organization"
-        enum: ["si-digital-framework", "qudt", "ucum", "nist"]
+        enum: ["si-digital-framework", "qudt", "ucum", "nist", "cldr"]
       uri:
         type: string
         format: "uri"
