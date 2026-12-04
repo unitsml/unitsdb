@@ -6,9 +6,15 @@ on:
     tags: [ v* ]
     paths:
       - '*.yaml'
+      - 'scripts/**'
+      - 'reports/**'
+      - 'README.adoc'
   pull_request:
     paths:
       - '*.yaml'
+      - 'scripts/**'
+      - 'reports/**'
+      - 'README.adoc'
   workflow_dispatch:
 
 jobs:
@@ -34,3 +40,8 @@ jobs:
 
       - name: Validate SI references
         run: unitsdb validate si_references --database=.
+
+      - name: Name coverage report is current
+        run: |
+          ruby scripts/name_coverage.rb
+          git diff --exit-code reports/name-coverage.md

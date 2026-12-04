@@ -16856,3 +16856,565 @@ units:
     html: 鯨尺
     id: shaku_cloth
     mathml: <mi mathvariant="normal">鯨尺</mi>
+- identifiers:
+  - type: unitsml
+    id: u:percent
+  names:
+  - value: percent
+    lang: en
+  - value: pour cent
+    lang: fr
+  canonical_conversion:
+    factor: 1/100
+    root_units: []
+  quantity_references:
+  - type: nist
+    id: NISTq186
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: SI_derived_non-special
+  root: true
+  short: percent
+  symbols:
+  - latex: "\\mathrm{%}"
+    unicode: "%"
+    ascii: "%"
+    html: "%"
+    id: percent
+    mathml: <mi mathvariant="normal">%</mi>
+- identifiers:
+  - type: unitsml
+    id: u:permille
+  names:
+  - value: permille
+    lang: en
+  - value: pour mille
+    lang: fr
+  canonical_conversion:
+    factor: 1/1000
+    root_units: []
+  quantity_references:
+  - type: nist
+    id: NISTq186
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: SI_derived_non-special
+  root: true
+  short: permille
+  symbols:
+  - latex: "\\mathrm{‰}"
+    unicode: "‰"
+    ascii: "‰"
+    html: "‰"
+    id: permille
+    mathml: <mi mathvariant="normal">‰</mi>
+- identifiers:
+  - type: unitsml
+    id: u:permyriad
+  names:
+  - value: permyriad
+    lang: en
+  - value: pour dix mille
+    lang: fr
+  canonical_conversion:
+    factor: 1/10000
+    root_units: []
+  quantity_references:
+  - type: nist
+    id: NISTq186
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: SI_derived_non-special
+  root: true
+  short: permyriad
+  symbols:
+  - latex: "\\mathrm{‱}"
+    unicode: "‱"
+    ascii: "‱"
+    html: "‱"
+    id: permyriad
+    mathml: <mi mathvariant="normal">‱</mi>
+- identifiers:
+  - type: unitsml
+    id: u:parts_per_billion
+  names:
+  - value: parts per billion
+    lang: en
+  - value: parties par milliard
+    lang: fr
+  canonical_conversion:
+    factor: 1/1000000000
+    root_units: []
+  quantity_references:
+  - type: nist
+    id: NISTq186
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: SI_derived_non-special
+  root: true
+  short: parts_per_billion
+  symbols:
+  - latex: "\\mathrm{ppb}"
+    unicode: ppb
+    ascii: ppb
+    html: ppb
+    id: ppb
+    mathml: <mi mathvariant="normal">ppb</mi>
+- identifiers:
+  - type: unitsml
+    id: u:karat
+  names:
+  - value: karat
+    lang: en
+  - value: carat
+    lang: fr
+  canonical_conversion:
+    factor: 1/24
+    root_units: []
+  quantity_references:
+  - type: nist
+    id: NISTq186
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: SI_derived_non-special
+  root: true
+  short: karat
+  symbols:
+  - latex: "\\mathrm{kt}"
+    unicode: kt
+    ascii: kt
+    html: kt
+    id: karat
+    mathml: <mi mathvariant="normal">kt</mi>
+- identifiers:
+  - type: unitsml
+    id: u:speed_of_light
+  names:
+  - value: speed of light
+    lang: en
+  - value: vitesse de la lumière
+    lang: fr
+  canonical_conversion:
+    factor: '299792458'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq12
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: SI_derived_non-special
+  root: true
+  short: speed_of_light
+  symbols:
+  - latex: "\\mathrm{c}"
+    unicode: c
+    ascii: c
+    html: c
+    id: speed_of_light
+    mathml: <mi mathvariant="normal">c</mi>
+- identifiers:
+  - type: unitsml
+    id: u:standard_gravity
+  names:
+  - value: standard gravity
+    lang: en
+  - value: gravitation standard
+    lang: fr
+  canonical_conversion:
+    factor: '9.80665'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq49
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: SI_derived_non-special
+  root: true
+  short: standard_gravity
+  symbols:
+  - latex: "\\mathrm{g₀}"
+    unicode: g₀
+    ascii: g₀
+    html: g₀
+    id: standard_gravity
+    mathml: <mi mathvariant="normal">g₀</mi>
+- identifiers:
+  - type: unitsml
+    id: u:g_force
+  names:
+  - value: g-force
+    lang: en
+  - value: g
+    lang: fr
+  canonical_conversion:
+    factor: '9.80665'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq49
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: g_force
+  symbols:
+  - latex: "\\mathrm{g}"
+    unicode: g
+    ascii: g
+    html: g
+    id: g_force
+    mathml: <mi mathvariant="normal">g</mi>
+- identifiers:
+  - type: unitsml
+    id: u:earth_radius
+  names:
+  - value: Earth radius
+    lang: en
+  - value: rayon terrestre
+    lang: fr
+  canonical_conversion:
+    factor: '6371000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: earth_radius
+  symbols:
+  - latex: "\\mathrm{R⊕}"
+    unicode: R⊕
+    ascii: R⊕
+    html: R⊕
+    id: earth_radius
+    mathml: <mi mathvariant="normal">R⊕</mi>
+- identifiers:
+  - type: unitsml
+    id: u:solar_radius
+  names:
+  - value: solar radius
+    lang: en
+  - value: rayon solaire
+    lang: fr
+  canonical_conversion:
+    factor: '695700000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: solar_radius
+  symbols:
+  - latex: "\\mathrm{R☉}"
+    unicode: R☉
+    ascii: R☉
+    html: R☉
+    id: solar_radius
+    mathml: <mi mathvariant="normal">R☉</mi>
+- identifiers:
+  - type: unitsml
+    id: u:earth_mass
+  names:
+  - value: Earth mass
+    lang: en
+  - value: masse de la Terre
+    lang: fr
+  canonical_conversion:
+    factor: '5972200000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu27
+  quantity_references:
+  - type: nist
+    id: NISTq2
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: earth_mass
+  symbols:
+  - latex: "\\mathrm{M⊕}"
+    unicode: M⊕
+    ascii: M⊕
+    html: M⊕
+    id: earth_mass
+    mathml: <mi mathvariant="normal">M⊕</mi>
+- identifiers:
+  - type: unitsml
+    id: u:solar_mass
+  names:
+  - value: solar mass
+    lang: en
+  - value: masse du Soleil
+    lang: fr
+  canonical_conversion:
+    factor: '1988470000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu27
+  quantity_references:
+  - type: nist
+    id: NISTq2
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: solar_mass
+  symbols:
+  - latex: "\\mathrm{M☉}"
+    unicode: M☉
+    ascii: M☉
+    html: M☉
+    id: solar_mass
+    mathml: <mi mathvariant="normal">M☉</mi>
+- identifiers:
+  - type: unitsml
+    id: u:solar_luminosity
+  names:
+  - value: solar luminosity
+    lang: en
+  - value: luminosité solaire
+    lang: fr
+  canonical_conversion:
+    factor: '382800000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
+  quantity_references:
+  - type: nist
+    id: NISTq20
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: solar_luminosity
+  symbols:
+  - latex: "\\mathrm{L☉}"
+    unicode: L☉
+    ascii: L☉
+    html: L☉
+    id: solar_luminosity
+    mathml: <mi mathvariant="normal">L☉</mi>
+- identifiers:
+  - type: unitsml
+    id: u:acre
+  names:
+  - value: acre
+    lang: en
+  - value: acre
+    lang: fr
+  canonical_conversion:
+    factor: '4046.8564224'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq8
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: acre
+  symbols:
+  - latex: "\\mathrm{ac}"
+    unicode: ac
+    ascii: ac
+    html: ac
+    id: acre
+    mathml: <mi mathvariant="normal">ac</mi>
+- identifiers:
+  - type: unitsml
+    id: u:julian_year
+  names:
+  - value: Julian year
+    lang: en
+  - value: année julienne
+    lang: fr
+  canonical_conversion:
+    factor: '31557600'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq3
+    primary: true
+  references:
+  - type: informative
+    authority: cldr
+    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_acceptable
+  root: true
+  short: julian_year
+  symbols:
+  - latex: "\\mathrm{a}"
+    unicode: a
+    ascii: a
+    html: a
+    id: julian_year
+    mathml: <mi mathvariant="normal">a</mi>
