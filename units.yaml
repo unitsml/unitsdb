@@ -846,6 +846,12 @@ units:
     html: mi/h
     id: mi*h^-1
     mathml: "<mrow><mi mathvariant='normal'>mi</mi></mrow><mo>/</mo><mrow><mi mathvariant='normal'>h</mi></mrow>"
+  - latex: "\\ensuremath{\\mathrm{mph}}"
+    unicode: mph
+    ascii: mph
+    html: mph
+    id: mph
+    mathml: "<mi mathvariant='normal'>mph</mi>"
 - identifiers:
   - type: nist
     id: NISTu111
@@ -14183,6 +14189,44 @@ units:
     html: kcal<sub>th</sub>
     id: kcal_th
     mathml: "<msub><mrow><mi mathvariant='normal'>kcal</mi></mrow><mrow><mi mathvariant='normal'>th</mi></mrow></msub>"
+- identifiers:
+  - type: unitsml
+    id: u:mean_kg_calorie
+  names:
+  - value: kilocalorie (mean)
+    lang: en
+  - value: kilocalorie
+    lang: en
+  prefixed: true
+  quantity_references:
+  - type: nist
+    id: NISTq17
+    primary: true
+  - type: nist
+    id: NISTq18
+  - type: nist
+    id: NISTq182
+  - type: nist
+    id: NISTq183
+  - type: nist
+    id: NISTq19
+  - type: nist
+    id: NISTq77
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: mean_kg_calorie
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{kcal}}"
+    unicode: kcal
+    ascii: kcal
+    html: kcal
+    id: kcal
+    mathml: "<mi mathvariant='normal'>kcal</mi>"
 - identifiers:
   - type: nist
     id: NISTu65
