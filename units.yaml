@@ -7498,6 +7498,13 @@ units:
   names:
   - value: atomic unit of charge
     lang: en
+  canonical_conversion:
+    factor: '1602176634/10000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu15
   quantity_references:
   - type: nist
     id: NISTq22
@@ -7505,6 +7512,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/E
+  - type: informative
+    authority: nist
+    uri: https://physics.nist.gov/cgi-bin/cuu/Value?e
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7528,9 +7538,20 @@ units:
   names:
   - value: atomic unit of mass
     lang: en
+  canonical_conversion:
+    factor: '91093837139/100000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
+  references:
+  - type: informative
+    authority: nist
+    uri: https://physics.nist.gov/cgi-bin/cuu/Value?me
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7554,9 +7575,24 @@ units:
   names:
   - value: atomic unit of action
     lang: en
+  canonical_conversion:
+    factor: '105457181764615639236/1000000000000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq154
+  references:
+  - type: informative
+    authority: nist
+    uri: https://physics.nist.gov/cgi-bin/cuu/Value?hbar
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7580,9 +7616,20 @@ units:
   names:
   - value: atomic unit of length
     lang: en
+  canonical_conversion:
+    factor: '529177210544/10000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
+  references:
+  - type: informative
+    authority: nist
+    uri: https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7656,9 +7703,20 @@ units:
   names:
   - value: atomic unit of energy
     lang: en
+  canonical_conversion:
+    factor: '43597447222071/10000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
+  references:
+  - type: informative
+    authority: nist
+    uri: https://physics.nist.gov/cgi-bin/cuu/Value?eh
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7682,9 +7740,20 @@ units:
   names:
   - value: atomic unit of time
     lang: en
+  canonical_conversion:
+    factor: '24188843265864/1000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
+  references:
+  - type: informative
+    authority: nist
+    uri: https://physics.nist.gov/cgi-bin/cuu/Value?taut
   scale_reference:
     type: unitsml
     id: continuous_ratio
