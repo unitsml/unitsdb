@@ -59,6 +59,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/M
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/metre2018
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -67,6 +70,254 @@ units:
     id: si-base
   root: true
   short: meter
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{m}}"
+    unicode: m
+    ascii: m
+    html: m
+    id: m
+    mathml: "<mi mathvariant='normal'>m</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:meter_1889
+  names:
+  - value: metre (1889)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  - type: nist
+    id: NISTq100
+  - type: nist
+    id: NISTq101
+  - type: nist
+    id: NISTq102
+  - type: nist
+    id: NISTq103
+  - type: nist
+    id: NISTq104
+  - type: nist
+    id: NISTq105
+  - type: nist
+    id: NISTq114
+  - type: nist
+    id: NISTq48
+  - type: nist
+    id: NISTq95
+  - type: nist
+    id: NISTq96
+  - type: nist
+    id: NISTq97
+  - type: nist
+    id: NISTq98
+  - type: nist
+    id: NISTq99
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/metre1889
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: meter_1889
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{m}}"
+    unicode: m
+    ascii: m
+    html: m
+    id: m
+    mathml: "<mi mathvariant='normal'>m</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:meter_1927
+  names:
+  - value: metre (1927)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  - type: nist
+    id: NISTq100
+  - type: nist
+    id: NISTq101
+  - type: nist
+    id: NISTq102
+  - type: nist
+    id: NISTq103
+  - type: nist
+    id: NISTq104
+  - type: nist
+    id: NISTq105
+  - type: nist
+    id: NISTq114
+  - type: nist
+    id: NISTq48
+  - type: nist
+    id: NISTq95
+  - type: nist
+    id: NISTq96
+  - type: nist
+    id: NISTq97
+  - type: nist
+    id: NISTq98
+  - type: nist
+    id: NISTq99
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/metre1927
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: meter_1927
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{m}}"
+    unicode: m
+    ascii: m
+    html: m
+    id: m
+    mathml: "<mi mathvariant='normal'>m</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:meter_1960
+  names:
+  - value: metre (1960)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  - type: nist
+    id: NISTq100
+  - type: nist
+    id: NISTq101
+  - type: nist
+    id: NISTq102
+  - type: nist
+    id: NISTq103
+  - type: nist
+    id: NISTq104
+  - type: nist
+    id: NISTq105
+  - type: nist
+    id: NISTq114
+  - type: nist
+    id: NISTq48
+  - type: nist
+    id: NISTq95
+  - type: nist
+    id: NISTq96
+  - type: nist
+    id: NISTq97
+  - type: nist
+    id: NISTq98
+  - type: nist
+    id: NISTq99
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/metre1960
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: meter_1960
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{m}}"
+    unicode: m
+    ascii: m
+    html: m
+    id: m
+    mathml: "<mi mathvariant='normal'>m</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:meter_1983
+  names:
+  - value: metre (1983)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  - type: nist
+    id: NISTq100
+  - type: nist
+    id: NISTq101
+  - type: nist
+    id: NISTq102
+  - type: nist
+    id: NISTq103
+  - type: nist
+    id: NISTq104
+  - type: nist
+    id: NISTq105
+  - type: nist
+    id: NISTq114
+  - type: nist
+    id: NISTq48
+  - type: nist
+    id: NISTq95
+  - type: nist
+    id: NISTq96
+  - type: nist
+    id: NISTq97
+  - type: nist
+    id: NISTq98
+  - type: nist
+    id: NISTq99
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/metre1983
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: meter_1983
   symbols:
   - latex: "\\ensuremath{\\mathrm{m}}"
     unicode: m
@@ -5309,6 +5560,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/kilogram2018
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5325,6 +5579,53 @@ units:
       type: nist
       id: NISTu27
   short: kilogram
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{kg}}"
+    unicode: kg
+    ascii: kg
+    html: kg
+    id: kg
+    mathml: "<mi mathvariant='normal'>kg</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:kilogram_1901
+  names:
+  - value: kilogram (1901)
+    lang: en
+  prefixed: true
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      prefix_reference:
+        type: nist
+        id: NISTp10_3
+      unit_reference:
+        type: nist
+        id: NISTu27
+  quantity_references:
+  - type: nist
+    id: NISTq2
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/kilogram1901
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: false
+  root_units:
+  - power: 1
+    prefix_reference:
+      type: nist
+      id: NISTp10_3
+    unit_reference:
+      type: nist
+      id: NISTu27
+  short: kilogram_1901
   symbols:
   - latex: "\\ensuremath{\\mathrm{kg}}"
     unicode: kg
@@ -9529,6 +9830,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/SEC
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/second2018
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9537,6 +9841,110 @@ units:
     id: si-base
   root: true
   short: second
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{s}}"
+    unicode: s
+    ascii: s
+    html: s
+    id: s
+    mathml: "<mi mathvariant='normal'>s</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: "\"_s"
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: dprime_s
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:second_1960
+  names:
+  - value: second (1960)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq109
+    primary: true
+  - type: nist
+    id: NISTq110
+  - type: nist
+    id: NISTq3
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/second1960
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: second_1960
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{s}}"
+    unicode: s
+    ascii: s
+    html: s
+    id: s
+    mathml: "<mi mathvariant='normal'>s</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: "\"_s"
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: dprime_s
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:second_1967
+  names:
+  - value: second (1967)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq109
+    primary: true
+  - type: nist
+    id: NISTq110
+  - type: nist
+    id: NISTq3
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/second1967
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: second_1967
   symbols:
   - latex: "\\ensuremath{\\mathrm{s}}"
     unicode: s
@@ -12942,6 +13350,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/A
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/ampere2018
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12950,6 +13361,41 @@ units:
     id: si-base
   root: true
   short: ampere
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{A}}"
+    unicode: A
+    ascii: A
+    html: A
+    id: A
+    mathml: "<mi mathvariant='normal'>A</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:ampere_1948
+  names:
+  - value: ampere (1948)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
+  quantity_references:
+  - type: nist
+    id: NISTq4
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/ampere1948
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: ampere_1948
   symbols:
   - latex: "\\ensuremath{\\mathrm{A}}"
     unicode: A
@@ -13473,6 +13919,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/K
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/kelvin2018
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13481,6 +13930,52 @@ units:
     id: si-base
   root: true
   short: kelvin
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{K}}"
+    unicode: K
+    ascii: K
+    html: K
+    id: K
+    mathml: "<mi mathvariant='normal'>K</mi>"
+  - latex: "\\ensuremath{\\mathrm{^{\\circ}K}}"
+    unicode: "°K"
+    ascii: degK
+    html: "&#176;K"
+    id: degK
+    mathml: "<mi mathvariant='normal'>&#176;K</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:kelvin_1967
+  names:
+  - value: kelvin (1967)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu5
+  quantity_references:
+  - type: nist
+    id: NISTq193
+    primary: true
+  - type: nist
+    id: NISTq196
+  - type: nist
+    id: NISTq5
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/kelvin1967
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: kelvin_1967
   symbols:
   - latex: "\\ensuremath{\\mathrm{K}}"
     unicode: K
@@ -13859,6 +14354,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MOL
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/mole2018
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13867,6 +14365,41 @@ units:
     id: si-base
   root: true
   short: mole
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{mol}}"
+    unicode: mol
+    ascii: mol
+    html: mol
+    id: mol
+    mathml: "<mi mathvariant='normal'>mol</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:mole_1971
+  names:
+  - value: mole (1971)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu6
+  quantity_references:
+  - type: nist
+    id: NISTq6
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/mole1971
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: mole_1971
   symbols:
   - latex: "\\ensuremath{\\mathrm{mol}}"
     unicode: mol
@@ -14383,6 +14916,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/CD
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/candela2018
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14391,6 +14927,111 @@ units:
     id: si-base
   root: true
   short: candela
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{cd}}"
+    unicode: cd
+    ascii: cd
+    html: cd
+    id: cd
+    mathml: "<mi mathvariant='normal'>cd</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:candela_1948
+  names:
+  - value: candela (1948)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+  quantity_references:
+  - type: nist
+    id: NISTq7
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/candela1948
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: candela_1948
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{cd}}"
+    unicode: cd
+    ascii: cd
+    html: cd
+    id: cd
+    mathml: "<mi mathvariant='normal'>cd</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:candela_1967
+  names:
+  - value: candela (1967)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+  quantity_references:
+  - type: nist
+    id: NISTq7
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/candela1967
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: candela_1967
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{cd}}"
+    unicode: cd
+    ascii: cd
+    html: cd
+    id: cd
+    mathml: "<mi mathvariant='normal'>cd</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:candela_1979
+  names:
+  - value: candela (1979)
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+  quantity_references:
+  - type: nist
+    id: NISTq7
+  references:
+  - type: informative
+    authority: si-digital-framework
+    uri: http://si-digital-framework.org/SI/units/candela1979
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: unitsml
+    id: si-base
+  root: true
+  short: candela_1979
   symbols:
   - latex: "\\ensuremath{\\mathrm{cd}}"
     unicode: cd
