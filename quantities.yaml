@@ -373,6 +373,28 @@ quantities:
   short: level_of_a_field_quantity
 - dimension_reference:
     type: nist
+    id: NISTd83
+  identifiers:
+  - type: unitsml
+    id: q:loudness_level
+  names:
+  - value: loudness level
+    lang: en
+  quantity_type: derived
+  short: loudness_level
+- dimension_reference:
+    type: nist
+    id: NISTd80
+  identifiers:
+  - type: unitsml
+    id: q:loudness
+  names:
+  - value: loudness
+    lang: en
+  quantity_type: derived
+  short: loudness
+- dimension_reference:
+    type: nist
     id: NISTd84
   identifiers:
   - type: nist

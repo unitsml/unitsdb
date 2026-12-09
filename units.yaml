@@ -13240,6 +13240,54 @@ units:
     id: Hart
     mathml: "<mi mathvariant='normal'>Hart</mi>"
 - identifiers:
+  - type: unitsml
+    id: u:phon
+  names:
+  - value: phon
+    lang: en
+  quantity_references:
+  - type: unitsml
+    id: q:loudness_level
+  scale_reference:
+    type: unitsml
+    id: logarithmic_field
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: phon
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{phon}}"
+    unicode: phon
+    ascii: phon
+    html: phon
+    id: phon
+    mathml: "<mi mathvariant='normal'>phon</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:sone
+  names:
+  - value: sone
+    lang: en
+  quantity_references:
+  - type: unitsml
+    id: q:loudness
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: sone
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{sone}}"
+    unicode: sone
+    ascii: sone
+    html: sone
+    id: sone
+    mathml: "<mi mathvariant='normal'>sone</mi>"
+- identifiers:
   - type: nist
     id: NISTu39
   - type: unitsml
