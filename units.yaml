@@ -16347,6 +16347,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  - type: informative
+    authority: ucum
+    uri: ucum:unit:iso1000:code:wk
   scale_reference:
     type: unitsml
     id: continuous_ratio
