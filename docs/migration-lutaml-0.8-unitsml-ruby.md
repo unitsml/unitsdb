@@ -7,10 +7,10 @@ Successfully migrated `/Users/mulgogi/src/unitsml/unitsml-ruby` to lutaml-model 
 ## Changes Made
 
 ### 1. Gemfile ✅
-- Added: `gem "lutaml-model", github: "lutaml/lutaml-model", branch: "main"`
+- Added: `gem "lutaml", "~> 0.12.0"
 
 ### 2. gemspec ✅
-- Updated: `spec.add_dependency 'lutaml-model', '~> 0.8.0'`
+- Updated: `spec.add_dependency "lutaml", "~> 0.12.0"
 
 ### 3. spec/spec_helper.rb ✅
 - Added lutaml model config:
