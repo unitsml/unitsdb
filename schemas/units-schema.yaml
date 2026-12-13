@@ -71,6 +71,10 @@ definitions:
       short:
         type: string
         description: "Short description or definition"
+      status:
+        type: string
+        enum: ["current", "historic"]
+        description: "Whether the entry is the unit in force or a dated realization of it that is no longer in force. Absent means current. A historic entry is its own identity even where it carries the symbol of the unit it realized, so symbol resolution defaults to current entries"
       symbols:
         type: array
         description: "Mathematical and textual representations"
