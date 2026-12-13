@@ -132,6 +132,7 @@ units:
     id: si-base
   root: true
   short: meter_1889
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{m}}"
     unicode: m
@@ -194,6 +195,7 @@ units:
     id: si-base
   root: true
   short: meter_1927
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{m}}"
     unicode: m
@@ -256,6 +258,7 @@ units:
     id: si-base
   root: true
   short: meter_1960
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{m}}"
     unicode: m
@@ -318,6 +321,7 @@ units:
     id: si-base
   root: true
   short: meter_1983
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{m}}"
     unicode: m
@@ -5626,6 +5630,7 @@ units:
       type: nist
       id: NISTu27
   short: kilogram_1901
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{kg}}"
     unicode: kg
@@ -9962,6 +9967,7 @@ units:
     id: si-base
   root: true
   short: second_1960
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{s}}"
     unicode: s
@@ -10014,6 +10020,7 @@ units:
     id: si-base
   root: true
   short: second_1967
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{s}}"
     unicode: s
@@ -13513,6 +13520,7 @@ units:
     id: si-base
   root: true
   short: ampere_1948
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{A}}"
     unicode: A
@@ -14093,6 +14101,7 @@ units:
     id: si-base
   root: true
   short: kelvin_1967
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{K}}"
     unicode: K
@@ -14517,6 +14526,7 @@ units:
     id: si-base
   root: true
   short: mole_1971
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{mol}}"
     unicode: mol
@@ -15079,6 +15089,7 @@ units:
     id: si-base
   root: true
   short: candela_1948
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{cd}}"
     unicode: cd
@@ -15114,6 +15125,7 @@ units:
     id: si-base
   root: true
   short: candela_1967
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{cd}}"
     unicode: cd
@@ -15149,6 +15161,7 @@ units:
     id: si-base
   root: true
   short: candela_1979
+  status: historic
   symbols:
   - latex: "\\ensuremath{\\mathrm{cd}}"
     unicode: cd
