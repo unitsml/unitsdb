@@ -9,12 +9,14 @@ on:
       - 'scripts/**'
       - 'reports/**'
       - 'README.adoc'
+      - '.github/workflows/validate.yaml'
   pull_request:
     paths:
       - '*.yaml'
       - 'scripts/**'
       - 'reports/**'
       - 'README.adoc'
+      - '.github/workflows/validate.yaml'
   workflow_dispatch:
 
 jobs:
@@ -41,7 +43,56 @@ jobs:
       - name: Validate SI references
         run: unitsdb validate si_references --database=.
 
+      - name: Validate symbols
+        run: unitsdb validate symbols --database=.
+
       - name: Name coverage report is current
         run: |
           ruby scripts/name_coverage.rb
           git diff --exit-code reports/name-coverage.md
+
+  # The v2.2.3 incident: data landed through schema validation alone and
+  # the runtimes' suites caught it days later at release time. These two
+  # jobs run the runtime-facing checks against this pull request's data
+  # before a tag, not after.
+  roundtrip:
+    name: unitsdb-ruby round trip
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: unitsml/unitsdb-ruby
+          path: unitsdb-ruby
+      - name: Point the gem's data at this pull request
+        run: |
+          rm -rf unitsdb-ruby/data
+          ln -s "$GITHUB_WORKSPACE" unitsdb-ruby/data
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+          working-directory: unitsdb-ruby
+      - name: Round trip this pull request's data
+        run: bundle exec rspec spec/unitsdb/units_spec.rb spec/unitsdb/unit_spec.rb
+        working-directory: unitsdb-ruby
+
+  resolution:
+    name: Runtime resolution sweep
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: unitsml/unitsml-ruby
+          path: unitsml-ruby
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+          working-directory: unitsml-ruby
+      - name: Sweep this pull request's data through the runtime's resolution
+        env:
+          UNITSDB_DATA_DIR: ${{ github.workspace }}
+        run: bundle exec rspec spec/unitsml/unitsdb/data_sweep_spec.rb
+        working-directory: unitsml-ruby
