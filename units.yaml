@@ -3696,9 +3696,6 @@ units:
     id: NISTq92
   references:
   - type: informative
-    authority: ucum
-    uri: ucum:unit:iso1000:code:d
-  - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DARCY
   scale_reference:
@@ -4047,9 +4044,6 @@ units:
     id: NISTq8
   references:
   - type: informative
-    authority: ucum
-    uri: ucum:unit:us-lengths:code:[smi_us]
-  - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MI2
   scale_reference:
@@ -4285,7 +4279,7 @@ units:
     uri: ucum:unit:si:code:F
   - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/F
+    uri: http://qudt.org/vocab/unit/FARAD
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4469,7 +4463,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[pt_us]
+    uri: ucum:unit:brit-volumes:code:[pt_br]
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PINT_UK
@@ -4506,7 +4500,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[foz_us]
+    uri: ucum:unit:brit-volumes:code:[foz_br]
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/OZ_VOL_UK
@@ -4541,7 +4535,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:brit-volumes:code:[gal_br]
+    uri: ucum:unit:us-volumes:code:[gal_us]
   scale_reference:
     type: unitsml
     id: continuous_interval
@@ -4786,7 +4780,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[pt_us]
+    uri: ucum:unit:us-volumes:code:[dpt_us]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5770,7 +5764,7 @@ units:
     uri: ucum:unit:avoirdupois:code:[oz_av]
   - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/OZ-FT
+    uri: http://qudt.org/vocab/unit/OZ
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7035,10 +7029,10 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:avoirdupois:code:[oz_av]
+    uri: ucum:unit:troy:code:[oz_tr]
   - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/OZ
+    uri: http://qudt.org/vocab/unit/OZ_TROY
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7072,7 +7066,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:avoirdupois:code:[lb_av]
+    uri: ucum:unit:troy:code:[lb_tr]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7139,7 +7133,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:avoirdupois:code:[dr_av]
+    uri: ucum:unit:apoth:code:[dr_ap]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7391,10 +7385,6 @@ units:
   quantity_references:
   - type: nist
     id: NISTq12
-  references:
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/C
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8641,10 +8631,10 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:iso1000:code:pc
+    uri: ucum:unit:typeset:code:[pca]
   - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/PARSEC
+    uri: http://qudt.org/vocab/unit/PCA
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8674,10 +8664,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:iso1000:code:pc
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/PARSEC
+    uri: ucum:unit:typeset:code:[pca_pr]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9212,8 +9199,11 @@ units:
     id: NISTq48
   references:
   - type: informative
+    authority: ucum
+    uri: ucum:unit:typeset:code:[pnt]
+  - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/PT
+    uri: http://qudt.org/vocab/unit/PT_BIG
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9246,9 +9236,6 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-lengths:code:[rd_us]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/ROD
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9280,10 +9267,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:intcust:code:[fth_i]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/FATH
+    uri: ucum:unit:us-lengths:code:[fth_us]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10164,7 +10148,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[qt_us]
+    uri: ucum:unit:brit-volumes:code:[qt_br]
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/QT_UK
@@ -10199,7 +10183,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[qt_us]
+    uri: ucum:unit:us-volumes:code:[dqt_us]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10329,10 +10313,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[tsp_us]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/TBSP
+    uri: ucum:unit:us-volumes:code:[tbs_m]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10364,10 +10345,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[tsp_us]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/TSP
+    uri: ucum:unit:us-volumes:code:[tsp_m]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10399,10 +10377,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[cup_us]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/CUP
+    uri: ucum:unit:us-volumes:code:[cup_m]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10436,7 +10411,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[foz_us]
+    uri: ucum:unit:us-volumes:code:[foz_m]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10465,10 +10440,6 @@ units:
   quantity_references:
   - type: nist
     id: NISTq2
-  references:
-  - type: informative
-    authority: ucum
-    uri: ucum:unit:avoirdupois:code:[oz_av]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10557,7 +10528,7 @@ units:
     uri: ucum:unit:us-lengths:code:[ch_us]
   - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/CH
+    uri: http://qudt.org/vocab/unit/CHAIN_US
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10658,7 +10629,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:intcust:code:[mi_i]
+    uri: ucum:unit:us-lengths:code:[mi_us]
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MI_US
@@ -10693,10 +10664,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:intcust:code:[yd_i]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/YD
+    uri: ucum:unit:us-lengths:code:[yd_us]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10730,7 +10698,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:intcust:code:[ft_i]
+    uri: ucum:unit:us-lengths:code:[ft_us]
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT_US
@@ -10765,10 +10733,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:intcust:code:[in_i]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/IN
+    uri: ucum:unit:us-lengths:code:[in_us]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10801,9 +10766,6 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-lengths:code:[acr_us]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/AC
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11507,7 +11469,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:heat:code:[Btu]
+    uri: ucum:unit:heat:code:[Btu_IT]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11685,9 +11647,6 @@ units:
     id: NISTq3
   references:
   - type: informative
-    authority: ucum
-    uri: ucum:unit:iso1000:code:a
-  - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/YR_Sidereal
   scale_reference:
@@ -11721,9 +11680,6 @@ units:
   - type: nist
     id: NISTq3
   references:
-  - type: informative
-    authority: ucum
-    uri: ucum:unit:iso1000:code:d
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DAY_Sidereal
@@ -11759,9 +11715,6 @@ units:
     id: NISTq3
   references:
   - type: informative
-    authority: ucum
-    uri: ucum:unit:iso1000:code:h
-  - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/HR_Sidereal
   scale_reference:
@@ -11796,9 +11749,6 @@ units:
     id: NISTq3
   references:
   - type: informative
-    authority: ucum
-    uri: ucum:unit:iso1000:code:'
-  - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MIN_Sidereal
   scale_reference:
@@ -11831,13 +11781,6 @@ units:
   quantity_references:
   - type: nist
     id: NISTq3
-  references:
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/S
-  - type: informative
-    authority: ucum
-    uri: ucum:base-unit:code:s
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11866,8 +11809,11 @@ units:
     id: NISTq1
   references:
   - type: informative
+    authority: ucum
+    uri: ucum:unit:typeset:code:[pnt_pr]
+  - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/PT_BIG
+    uri: http://qudt.org/vocab/unit/PT
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11963,11 +11909,8 @@ units:
     id: NISTq9
   references:
   - type: informative
-    authority: ucum
-    uri: ucum:unit:intcust:code:[mil_i]
-  - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/MilLength
+    uri: http://qudt.org/vocab/unit/MIL_Angle
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12063,7 +12006,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:infotech:code:bit_s
+    uri: ucum:unit:infotech:code:bit
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/BIT
@@ -12160,9 +12103,6 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-volumes:code:[min_us]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/MIN
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12300,7 +12240,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:us-volumes:code:[gil_us]
+    uri: ucum:unit:brit-volumes:code:[gil_br]
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12437,7 +12377,7 @@ units:
     uri: http://si-digital-framework.org/SI/units/minute
   - type: informative
     authority: ucum
-    uri: ucum:unit:iso1000:code:'
+    uri: ucum:unit:iso1000:code:min
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MIN
@@ -14349,7 +14289,7 @@ units:
   references:
   - type: informative
     authority: qudt
-    uri: http://qudt.org/vocab/unit/AC-FT
+    uri: http://qudt.org/vocab/unit/AC-FT_US
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14662,7 +14602,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:unit:heat:code:cal
+    uri: ucum:unit:heat:code:cal_IT
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16316,7 +16256,7 @@ units:
   references:
   - type: informative
     authority: ucum
-    uri: ucum:base-unit:code:rad
+    uri: ucum:unit:cgs:code:RAD
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/RAD_R
