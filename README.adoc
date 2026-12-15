@@ -264,6 +264,13 @@ names:
 ----
 ====
 
+Names are display text: a name or alternative name may be shared by several
+units (for example, `ton` appears on the short ton, the long ton, the metric
+ton, the ton of refrigeration, and the ton of TNT), so a name does not
+identify a unit by itself. The unit's identity is its `identifiers` entry
+(the `u:` identifier and its legacy NIST identifier); these are unique, and
+external vocabularies and runtimes reference a unit through them.
+
 ==== References
 
 ===== General
@@ -299,6 +306,12 @@ references:
   authority: qudt
 ----
 ====
+
+A reference to an external vocabulary names the same unit exactly. Where
+the vocabulary has no equivalent unit, the reference is omitted rather
+than approximated to a nearby unit, and a shared symbol or name is not
+accepted as evidence of identity: the exact referent is checked against the
+vocabulary's definition.
 
 
 ===== SI Digital Framework
