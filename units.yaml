@@ -948,7 +948,7 @@ units:
   - value: newton meter squared per kilogram squared
     lang: en
   canonical_conversion:
-    factor: '1000000000'
+    factor: '1'
     root_units:
     - power: 1
       unit_reference:
@@ -2179,7 +2179,7 @@ units:
   - value: joule per kilogram
     lang: en
   canonical_conversion:
-    factor: '1000000'
+    factor: '1'
     root_units:
     - power: 1
       unit_reference:
@@ -2232,7 +2232,7 @@ units:
   - value: joule per kilogram kelvin
     lang: en
   canonical_conversion:
-    factor: '1000000'
+    factor: '1'
     root_units:
     - power: 1
       unit_reference:
@@ -3434,7 +3434,7 @@ units:
   - value: coulomb per kilogram
     lang: en
   canonical_conversion:
-    factor: '1000000'
+    factor: '1'
     root_units:
     - power: 1
       unit_reference:
@@ -4249,7 +4249,7 @@ units:
   - value: farad
     lang: fr
   canonical_conversion:
-    factor: '1000000'
+    factor: '1'
     root_units:
     - power: -2
       unit_reference:
@@ -4324,7 +4324,7 @@ units:
   - value: farad per meter
     lang: en
   canonical_conversion:
-    factor: '1000000'
+    factor: '1'
     root_units:
     - power: 1
       unit_reference:
@@ -5045,7 +5045,7 @@ units:
   - value: siemens
     lang: fr
   canonical_conversion:
-    factor: '1000000'
+    factor: '1'
     root_units:
     - power: -2
       unit_reference:
@@ -5438,7 +5438,7 @@ units:
   - value: cubic meter per kilogram
     lang: en
   canonical_conversion:
-    factor: '1000000'
+    factor: '1'
     root_units:
     - power: 3
       unit_reference:
@@ -14529,7 +14529,7 @@ units:
   - value: mole per kilogram
     lang: en
   canonical_conversion:
-    factor: '1000000'
+    factor: '1'
     root_units:
     - power: 1
       unit_reference:
