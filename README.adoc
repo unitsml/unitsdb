@@ -223,6 +223,12 @@ various formats:
 This multi-format approach ensures that the symbols can be rendered correctly
 across various applications and documents.
 
+Symbol identifiers are unique among current units, because symbol resolution
+keys on `id` and must not depend on dataset order. A display token (such as
+`K` or `mil`) may still appear on several units; only one current unit claims
+each symbol `id`. A historic realization (see `status`) may carry the symbol
+`id` of the unit in force, and resolution selects the current entry.
+
 [example]
 ====
 [source,yaml]

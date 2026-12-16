@@ -4074,7 +4074,7 @@ units:
   names:
   - value: ton of TNT (energy equivalent)
     lang: en
-  - value: ton
+  - value: ton of TNT
     lang: en
   quantity_references:
   - type: nist
@@ -4151,6 +4151,8 @@ units:
 - identifiers:
   - type: nist
     id: NISTu168
+  - type: nist
+    id: NISTu209
   - type: unitsml
     id: u:cubic_inch
   names:
@@ -4166,6 +4168,9 @@ units:
   quantity_references:
   - type: nist
     id: NISTq10
+    primary: true
+  - type: nist
+    id: NISTq146
   references:
   - type: informative
     authority: ucum
@@ -6027,48 +6032,6 @@ units:
     html: in<sup>4</sup>
     id: in^4
     mathml: "<msup><mrow><mi mathvariant='normal'>in</mi></mrow><mrow><mn>4</mn></mrow></msup>"
-- identifiers:
-  - type: nist
-    id: NISTu209
-  - type: unitsml
-    id: u:inch_cubed
-  names:
-  - value: inch cubed
-    lang: en
-  canonical_conversion:
-    factor: 2048383/125000000000
-    root_units:
-    - power: 3
-      unit_reference:
-        type: nist
-        id: NISTu8
-  quantity_references:
-  - type: nist
-    id: NISTq146
-  references:
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/IN3
-  scale_reference:
-    type: unitsml
-    id: continuous_ratio
-  unit_system_reference:
-  - type: nist
-    id: non-SI_not_acceptable
-  root: false
-  root_units:
-  - power: 3
-    unit_reference:
-      type: nist
-      id: NISTu8
-  short: inch_cubed
-  symbols:
-  - latex: "\\ensuremath{\\mathrm{in^3}}"
-    unicode: in³
-    ascii: in^3
-    html: in<sup>3</sup>
-    id: in^3_section_modulus
-    mathml: "<msup><mrow><mi mathvariant='normal'>in</mi></mrow><mrow><mn>3</mn></mrow></msup>"
 - identifiers:
   - type: nist
     id: NISTu21
@@ -10305,8 +10268,6 @@ units:
   names:
   - value: tablespoon (FDA)
     lang: en
-  - value: teaspoon
-    lang: en
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10593,9 +10554,6 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-lengths:code:[fur_us]
-  - type: informative
-    authority: qudt
-    uri: http://qudt.org/vocab/unit/FUR
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16430,7 +16388,7 @@ units:
     unicode: st
     ascii: st
     html: st
-    id: st
+    id: stone
     mathml: "<mi mathvariant='normal'>st</mi>"
 - identifiers:
   - type: unitsml
@@ -16506,7 +16464,7 @@ units:
     unicode: mil
     ascii: mil
     html: mil
-    id: mil
+    id: scandinavian_mile
     mathml: "<mi mathvariant='normal'>mil</mi>"
 - identifiers:
   - type: unitsml
@@ -17004,7 +16962,7 @@ units:
     unicode: カップ
     ascii: cup
     html: カップ
-    id: cup
+    id: cup_jp
     mathml: "<mi mathvariant='normal'>カップ</mi>"
 - identifiers:
   - type: unitsml
@@ -17194,7 +17152,7 @@ units:
     unicode: 勺
     ascii: shaku
     html: 勺
-    id: shaku
+    id: shaku_volume
     mathml: "<mi mathvariant='normal'>勺</mi>"
 - identifiers:
   - type: unitsml
