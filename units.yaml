@@ -550,12 +550,12 @@ units:
   root: true
   short: year_365
   symbols:
-  - latex: "\\ensuremath{\\mathrm{a}}"
-    unicode: a
-    ascii: a
-    html: a
+  - latex: "\\ensuremath{\\mathrm{a_{365}}}"
+    unicode: a₃₆₅
+    ascii: a_365
+    html: "a<sub>365</sub>"
     id: a_year
-    mathml: "<mi mathvariant='normal'>a</mi>"
+    mathml: "<msub><mi mathvariant='normal'>a</mi><mn>365</mn></msub>"
 - identifiers:
   - type: nist
     id: NISTu107
@@ -9869,18 +9869,6 @@ units:
     html: s
     id: s
     mathml: "<mi mathvariant='normal'>s</mi>"
-  - latex: "\\ensuremath{\\mathrm{''}}"
-    unicode: "″"
-    ascii: "\""
-    html: "&#8243;"
-    id: "\"_s"
-    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
-  - latex: "\\ensuremath{\\mathrm{''}}"
-    unicode: "″"
-    ascii: "\""
-    html: "&#8243;"
-    id: dprime_s
-    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
 - identifiers:
   - type: unitsml
     id: u:second_1960
@@ -9922,18 +9910,6 @@ units:
     html: s
     id: s
     mathml: "<mi mathvariant='normal'>s</mi>"
-  - latex: "\\ensuremath{\\mathrm{''}}"
-    unicode: "″"
-    ascii: "\""
-    html: "&#8243;"
-    id: "\"_s"
-    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
-  - latex: "\\ensuremath{\\mathrm{''}}"
-    unicode: "″"
-    ascii: "\""
-    html: "&#8243;"
-    id: dprime_s
-    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
 - identifiers:
   - type: unitsml
     id: u:second_1967
@@ -9975,18 +9951,6 @@ units:
     html: s
     id: s
     mathml: "<mi mathvariant='normal'>s</mi>"
-  - latex: "\\ensuremath{\\mathrm{''}}"
-    unicode: "″"
-    ascii: "\""
-    html: "&#8243;"
-    id: "\"_s"
-    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
-  - latex: "\\ensuremath{\\mathrm{''}}"
-    unicode: "″"
-    ascii: "\""
-    html: "&#8243;"
-    id: dprime_s
-    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
 - identifiers:
   - type: nist
     id: NISTu30
@@ -11582,12 +11546,12 @@ units:
   root: true
   short: tropical_year
   symbols:
-  - latex: "\\ensuremath{\\mathrm{a}}"
-    unicode: a
-    ascii: a
-    html: a
+  - latex: "\\ensuremath{\\mathrm{a_{t}}}"
+    unicode: aₜ
+    ascii: a_t
+    html: "a<sub>t</sub>"
     id: a_tropical_year
-    mathml: "<mi mathvariant='normal'>a</mi>"
+    mathml: "<msub><mi mathvariant='normal'>a</mi><mi mathvariant='normal'>t</mi></msub>"
 - identifiers:
   - type: nist
     id: NISTu339
@@ -11616,12 +11580,12 @@ units:
   root: true
   short: sidereal_year
   symbols:
-  - latex: "\\ensuremath{\\mathrm{a}}"
-    unicode: a
-    ascii: a
-    html: a
+  - latex: "\\ensuremath{\\mathrm{a}\\{\\mathrm{sidereal}\\}}"
+    unicode: "a{sidereal}"
+    ascii: "a{sidereal}"
+    html: "a{sidereal}"
     id: a_sidereal_year
-    mathml: "<mi mathvariant='normal'>a</mi>"
+    mathml: "<mrow><mi mathvariant='normal'>a</mi><mo>{</mo><mi mathvariant='normal'>sidereal</mi><mo>}</mo></mrow>"
 - identifiers:
   - type: nist
     id: NISTu340
@@ -12354,18 +12318,6 @@ units:
     html: min
     id: min
     mathml: "<mi mathvariant='normal'>min</mi>"
-  - latex: "\\ensuremath{\\mathrm{'}}"
-    unicode: "′"
-    ascii: "'"
-    html: "&#8242;"
-    id: "'_min"
-    mathml: "<mi mathvariant='normal'>&#8242;</mi>"
-  - latex: "\\ensuremath{\\mathrm{'}}"
-    unicode: "′"
-    ascii: "'"
-    html: "&#8242;"
-    id: prime_min
-    mathml: "<mi mathvariant='normal'>&#8242;</mi>"
   canonical_conversion:
     factor: '60'
     root_units:
@@ -13960,12 +13912,6 @@ units:
     html: K
     id: K
     mathml: "<mi mathvariant='normal'>K</mi>"
-  - latex: "\\ensuremath{\\mathrm{^{\\circ}K}}"
-    unicode: "°K"
-    ascii: degK
-    html: "&#176;K"
-    id: degK
-    mathml: "<mi mathvariant='normal'>&#176;K</mi>"
 - identifiers:
   - type: unitsml
     id: u:kelvin_1967
@@ -14007,12 +13953,6 @@ units:
     html: K
     id: K
     mathml: "<mi mathvariant='normal'>K</mi>"
-  - latex: "\\ensuremath{\\mathrm{^{\\circ}K}}"
-    unicode: "°K"
-    ascii: degK
-    html: "&#176;K"
-    id: degK
-    mathml: "<mi mathvariant='normal'>&#176;K</mi>"
 - identifiers:
   - type: nist
     id: NISTu50
