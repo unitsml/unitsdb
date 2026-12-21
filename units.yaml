@@ -13912,6 +13912,12 @@ units:
     html: K
     id: K
     mathml: "<mi mathvariant='normal'>K</mi>"
+  - latex: "\\ensuremath{\\mathrm{^{\\circ}K}}"
+    unicode: "°K"
+    ascii: degK
+    html: "&#176;K"
+    id: degK
+    mathml: "<mi mathvariant='normal'>&#176;K</mi>"
 - identifiers:
   - type: unitsml
     id: u:kelvin_1967
@@ -13953,6 +13959,12 @@ units:
     html: K
     id: K
     mathml: "<mi mathvariant='normal'>K</mi>"
+  - latex: "\\ensuremath{\\mathrm{^{\\circ}K}}"
+    unicode: "°K"
+    ascii: degK
+    html: "&#176;K"
+    id: degK
+    mathml: "<mi mathvariant='normal'>&#176;K</mi>"
 - identifiers:
   - type: nist
     id: NISTu50

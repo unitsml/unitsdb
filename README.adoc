@@ -768,6 +768,12 @@ For example:
     html: K
     id: K
     mathml: "<mi mathvariant='normal'>K</mi>"
+  - latex: "\\ensuremath{\\mathrm{^{\\circ}K}}"
+    unicode: "°K"
+    ascii: degK
+    html: "&#176;K"
+    id: degK
+    mathml: "<mi mathvariant='normal'>&#176;K</mi>"
   dimension_reference:
     id: NISTd5
     type: nist
