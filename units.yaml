@@ -6754,7 +6754,7 @@ units:
   root: true
   short: slug
   symbols:
-  - latex: "\\ensuremath{\\mathrm{D}}"
+  - latex: "\\ensuremath{\\mathrm{slug}}"
     unicode: slug
     ascii: slug
     html: slug
