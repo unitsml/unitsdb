@@ -22,13 +22,24 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - ruby: "3.4"
+            experimental: false
+          - ruby: "4.0"
+            experimental: false
+          - ruby: "4.1"
+            experimental: true
     steps:
       - uses: actions/checkout@v7
 
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.3'
+          ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
 
       - name: Install unitsdb gem
@@ -58,6 +69,15 @@ jobs:
   roundtrip:
     name: unitsdb-ruby round trip
     runs-on: ubuntu-latest
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - ruby: "3.4"
+            experimental: false
+          - ruby: "4.1"
+            experimental: true
     steps:
       - uses: actions/checkout@v7
       - uses: actions/checkout@v7
@@ -70,7 +90,7 @@ jobs:
           ln -s "$GITHUB_WORKSPACE" unitsdb-ruby/data
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4'
+          ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
           working-directory: unitsdb-ruby
       - name: Round trip this pull request's data
@@ -80,6 +100,15 @@ jobs:
   resolution:
     name: Runtime resolution sweep
     runs-on: ubuntu-latest
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - ruby: "3.4"
+            experimental: false
+          - ruby: "4.1"
+            experimental: true
     steps:
       - uses: actions/checkout@v7
       - uses: actions/checkout@v7
@@ -88,7 +117,7 @@ jobs:
           path: unitsml-ruby
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4'
+          ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
           working-directory: unitsml-ruby
       - name: Sweep this pull request's data through the runtime's resolution
