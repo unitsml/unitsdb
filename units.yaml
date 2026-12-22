@@ -6754,7 +6754,7 @@ units:
   root: true
   short: slug
   symbols:
-  - latex: "\\ensuremath{\\mathrm{D}}"
+  - latex: "\\ensuremath{\\mathrm{slug}}"
     unicode: slug
     ascii: slug
     html: slug
@@ -17508,7 +17508,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17542,7 +17542,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17576,7 +17576,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17610,7 +17610,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17644,7 +17644,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17678,7 +17678,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17720,7 +17720,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17762,7 +17762,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17804,7 +17804,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17842,7 +17842,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17880,7 +17880,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17918,7 +17918,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17956,7 +17956,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17994,7 +17994,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18032,7 +18032,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18070,7 +18070,7 @@ units:
   references:
   - type: informative
     authority: cldr
-    uri: https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json
+    uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
   scale_reference:
     type: unitsml
     id: continuous_ratio
