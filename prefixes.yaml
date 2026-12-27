@@ -8,6 +8,8 @@ prefixes:
     id: NISTp10_-1
   - type: unitsml
     id: p:deci
+  - type: ucum
+    id: d
   names:
   - value: deci
     lang: en
@@ -36,6 +38,8 @@ prefixes:
     id: NISTp10_-12
   - type: unitsml
     id: p:pico
+  - type: ucum
+    id: p
   names:
   - value: pico
     lang: en
@@ -64,6 +68,8 @@ prefixes:
     id: NISTp10_-15
   - type: unitsml
     id: p:femto
+  - type: ucum
+    id: f
   names:
   - value: femto
     lang: en
@@ -92,6 +98,8 @@ prefixes:
     id: NISTp10_-18
   - type: unitsml
     id: p:atto
+  - type: ucum
+    id: a
   names:
   - value: atto
     lang: en
@@ -120,6 +128,8 @@ prefixes:
     id: NISTp10_-2
   - type: unitsml
     id: p:centi
+  - type: ucum
+    id: c
   names:
   - value: centi
     lang: en
@@ -148,6 +158,8 @@ prefixes:
     id: NISTp10_-21
   - type: unitsml
     id: p:zepto
+  - type: ucum
+    id: z
   names:
   - value: zepto
     lang: en
@@ -176,6 +188,8 @@ prefixes:
     id: NISTp10_-24
   - type: unitsml
     id: p:yocto
+  - type: ucum
+    id: "y"
   names:
   - value: yocto
     lang: en
@@ -229,6 +243,8 @@ prefixes:
     id: NISTp10_-3
   - type: unitsml
     id: p:milli
+  - type: ucum
+    id: m
   names:
   - value: milli
     lang: en
@@ -282,6 +298,8 @@ prefixes:
     id: NISTp10_-6
   - type: unitsml
     id: p:micro
+  - type: ucum
+    id: u
   names:
   - value: micro
     lang: en
@@ -310,6 +328,8 @@ prefixes:
     id: NISTp10_-9
   - type: unitsml
     id: p:nano
+  - type: ucum
+    id: "n"
   names:
   - value: nano
     lang: en
@@ -360,6 +380,8 @@ prefixes:
     id: NISTp10_1
   - type: unitsml
     id: p:deka
+  - type: ucum
+    id: da
   names:
   - value: deka
     lang: en
@@ -388,6 +410,8 @@ prefixes:
     id: NISTp10_12
   - type: unitsml
     id: p:tera
+  - type: ucum
+    id: T
   names:
   - value: tera
     lang: en
@@ -416,6 +440,8 @@ prefixes:
     id: NISTp10_15
   - type: unitsml
     id: p:peta
+  - type: ucum
+    id: P
   names:
   - value: peta
     lang: en
@@ -444,6 +470,8 @@ prefixes:
     id: NISTp10_18
   - type: unitsml
     id: p:exa
+  - type: ucum
+    id: E
   names:
   - value: exa
     lang: en
@@ -472,6 +500,8 @@ prefixes:
     id: NISTp10_2
   - type: unitsml
     id: p:hecto
+  - type: ucum
+    id: h
   names:
   - value: hecto
     lang: en
@@ -500,6 +530,8 @@ prefixes:
     id: NISTp10_21
   - type: unitsml
     id: p:zetta
+  - type: ucum
+    id: Z
   names:
   - value: zetta
     lang: en
@@ -528,6 +560,8 @@ prefixes:
     id: NISTp10_24
   - type: unitsml
     id: p:yotta
+  - type: ucum
+    id: "Y"
   names:
   - value: yotta
     lang: en
@@ -581,6 +615,8 @@ prefixes:
     id: NISTp10_3
   - type: unitsml
     id: p:kilo
+  - type: ucum
+    id: k
   names:
   - value: kilo
     lang: en
@@ -634,6 +670,8 @@ prefixes:
     id: NISTp10_6
   - type: unitsml
     id: p:mega
+  - type: ucum
+    id: M
   names:
   - value: mega
     lang: en
@@ -662,6 +700,8 @@ prefixes:
     id: NISTp10_9
   - type: unitsml
     id: p:giga
+  - type: ucum
+    id: G
   names:
   - value: giga
     lang: en
@@ -690,6 +730,8 @@ prefixes:
     id: NISTp2_10
   - type: unitsml
     id: p:kibi
+  - type: ucum
+    id: Ki
   names:
   - value: kibi
     lang: en
@@ -715,6 +757,8 @@ prefixes:
     id: NISTp2_20
   - type: unitsml
     id: p:mebi
+  - type: ucum
+    id: Mi
   names:
   - value: mebi
     lang: en
@@ -740,6 +784,8 @@ prefixes:
     id: NISTp2_30
   - type: unitsml
     id: p:gibi
+  - type: ucum
+    id: Gi
   names:
   - value: gibi
     lang: en
@@ -765,6 +811,8 @@ prefixes:
     id: NISTp2_40
   - type: unitsml
     id: p:tebi
+  - type: ucum
+    id: Ti
   names:
   - value: tebi
     lang: en

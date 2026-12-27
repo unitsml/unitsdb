@@ -5,6 +5,8 @@ units:
     id: NISTu1
   - type: unitsml
     id: u:meter
+  - type: ucum
+    id: m
   names:
   - value: metre
     lang: en
@@ -436,6 +438,8 @@ units:
     id: NISTu10
   - type: unitsml
     id: u:steradian
+  - type: ucum
+    id: sr
   names:
   - value: steradian
     lang: en
@@ -526,6 +530,8 @@ units:
     id: NISTu106
   - type: unitsml
     id: u:year_365
+  - type: ucum
+    id: a
   names:
   - value: year (365 days)
     lang: en
@@ -711,6 +717,8 @@ units:
     id: NISTu11
   - type: unitsml
     id: u:newton
+  - type: ucum
+    id: "N"
   names:
   - value: newton
     lang: en
@@ -1212,6 +1220,8 @@ units:
     id: NISTu115
   - type: unitsml
     id: u:stere
+  - type: ucum
+    id: st
   names:
   - value: stere
     lang: en
@@ -1343,6 +1353,8 @@ units:
     id: NISTu118
   - type: unitsml
     id: u:roentgen
+  - type: ucum
+    id: R
   names:
   - value: roentgen
     lang: en
@@ -1378,6 +1390,8 @@ units:
     id: NISTu119
   - type: unitsml
     id: u:gauss
+  - type: ucum
+    id: G
   names:
   - value: gauss
     lang: en
@@ -1417,6 +1431,8 @@ units:
     id: NISTu12
   - type: unitsml
     id: u:pascal
+  - type: ucum
+    id: Pa
   names:
   - value: pascal
     lang: en
@@ -1599,6 +1615,8 @@ units:
     id: NISTu120
   - type: unitsml
     id: u:kayser
+  - type: ucum
+    id: Ky
   names:
   - value: kayser
     lang: en
@@ -1715,6 +1733,8 @@ units:
     id: NISTu123
   - type: unitsml
     id: u:mil (length)
+  - type: ucum
+    id: "[mil_i]"
   names:
   - value: mil (length)
     lang: en
@@ -1776,6 +1796,8 @@ units:
     id: NISTu124
   - type: unitsml
     id: u:stilb
+  - type: ucum
+    id: sb
   names:
   - value: stilb
     lang: en
@@ -1937,6 +1959,8 @@ units:
     id: NISTu128
   - type: unitsml
     id: u:poise
+  - type: ucum
+    id: P
   names:
   - value: poise
     lang: en
@@ -2041,6 +2065,8 @@ units:
     id: NISTu13
   - type: unitsml
     id: u:joule
+  - type: ucum
+    id: J
   names:
   - value: joule
     lang: en
@@ -2492,6 +2518,8 @@ units:
     id: NISTu130
   - type: unitsml
     id: u:liter
+  - type: ucum
+    id: l
   names:
   - value: litre
     lang: en
@@ -2545,6 +2573,8 @@ units:
     id: NISTu131
   - type: unitsml
     id: u:nautical_mile
+  - type: ucum
+    id: "[nmi_i]"
   names:
   - value: nautical mile
     lang: en
@@ -2588,6 +2618,8 @@ units:
     id: NISTu133
   - type: unitsml
     id: u:degree_Fahrenheit
+  - type: ucum
+    id: "[degF]"
   names:
   - value: degree Fahrenheit
     lang: en
@@ -2629,6 +2661,8 @@ units:
     id: NISTu134
   - type: unitsml
     id: u:standard_atmosphere
+  - type: ucum
+    id: atm
   names:
   - value: standard atmosphere
     lang: en
@@ -2665,6 +2699,8 @@ units:
     id: NISTu135
   - type: unitsml
     id: u:technical_atmosphere
+  - type: ucum
+    id: att
   names:
   - value: technical atmosphere
     lang: en
@@ -2701,6 +2737,8 @@ units:
     id: NISTu14
   - type: unitsml
     id: u:watt
+  - type: ucum
+    id: W
   names:
   - value: watt
     lang: en
@@ -3040,6 +3078,8 @@ units:
     id: NISTu142
   - type: unitsml
     id: u:stokes
+  - type: ucum
+    id: St
   names:
   - value: stokes
     lang: en
@@ -3073,6 +3113,8 @@ units:
     id: NISTu143
   - type: unitsml
     id: u:gal
+  - type: ucum
+    id: Gal
   names:
   - value: gal
     lang: en
@@ -3106,6 +3148,8 @@ units:
     id: NISTu144
   - type: unitsml
     id: u:oersted
+  - type: ucum
+    id: Oe
   names:
   - value: oersted
     lang: en
@@ -3139,6 +3183,8 @@ units:
     id: NISTu147
   - type: unitsml
     id: u:arc_minute
+  - type: ucum
+    id: "'"
   names:
   - value: arcminute
     lang: en
@@ -3266,6 +3312,8 @@ units:
     id: NISTu15
   - type: unitsml
     id: u:coulomb
+  - type: ucum
+    id: C
   names:
   - value: coulomb
     lang: en
@@ -3486,6 +3534,8 @@ units:
     id: NISTu152
   - type: unitsml
     id: u:knot
+  - type: ucum
+    id: "[kn_i]"
   names:
   - value: nautical mile per hour
     lang: en
@@ -3521,6 +3571,8 @@ units:
     id: NISTu153
   - type: unitsml
     id: u:neper
+  - type: ucum
+    id: Np
   names:
   - value: neper
     lang: en
@@ -3566,6 +3618,8 @@ units:
     id: NISTu154
   - type: unitsml
     id: u:bel
+  - type: ucum
+    id: B
   names:
   - value: bel
     lang: en
@@ -3724,6 +3778,8 @@ units:
     id: NISTu159
   - type: unitsml
     id: u:gon
+  - type: ucum
+    id: gon
   names:
   - value: gon
     lang: en
@@ -3757,6 +3813,8 @@ units:
     id: NISTu16
   - type: unitsml
     id: u:volt
+  - type: ucum
+    id: V
   names:
   - value: volt
     lang: en
@@ -3984,6 +4042,8 @@ units:
     id: NISTu164
   - type: unitsml
     id: u:square_yard
+  - type: ucum
+    id: "[syd_i]"
   names:
   - value: square yard
     lang: en
@@ -4155,6 +4215,8 @@ units:
     id: NISTu209
   - type: unitsml
     id: u:cubic_inch
+  - type: ucum
+    id: "[cin_i]"
   names:
   - value: cubic inch
     lang: en
@@ -4203,6 +4265,8 @@ units:
     id: NISTu169
   - type: unitsml
     id: u:cubic_foot
+  - type: ucum
+    id: "[cft_i]"
   names:
   - value: cubic foot
     lang: en
@@ -4248,6 +4312,8 @@ units:
     id: NISTu17
   - type: unitsml
     id: u:farad
+  - type: ucum
+    id: F
   names:
   - value: farad
     lang: en
@@ -4375,6 +4441,8 @@ units:
     id: NISTu170
   - type: unitsml
     id: u:cubic_yard
+  - type: ucum
+    id: "[cyd_i]"
   names:
   - value: cubic yard
     lang: en
@@ -4420,6 +4488,8 @@ units:
     id: NISTu171
   - type: unitsml
     id: u:imperial_gallon
+  - type: ucum
+    id: "[gal_br]"
   names:
   - value: gallon (UK)
     lang: en
@@ -4457,6 +4527,8 @@ units:
     id: NISTu172
   - type: unitsml
     id: u:imperial_pint
+  - type: ucum
+    id: "[pt_br]"
   names:
   - value: pint (UK)
     lang: en
@@ -4492,6 +4564,8 @@ units:
     id: NISTu173
   - type: unitsml
     id: u:imperial_ounce
+  - type: ucum
+    id: "[foz_br]"
   names:
   - value: fluid ounce (UK)
     lang: en
@@ -4529,6 +4603,8 @@ units:
     id: NISTu175
   - type: unitsml
     id: u:us_gallon
+  - type: ucum
+    id: "[gal_us]"
   names:
   - value: gallon (US)
     lang: en
@@ -4561,6 +4637,8 @@ units:
     id: NISTu176
   - type: unitsml
     id: u:us_pint
+  - type: ucum
+    id: "[pt_us]"
   names:
   - value: liquid pint (US)
     lang: en
@@ -4593,6 +4671,8 @@ units:
     id: NISTu177
   - type: unitsml
     id: u:us_fluid_ounce
+  - type: ucum
+    id: "[foz_us]"
   names:
   - value: fluid ounce (US)
     lang: en
@@ -4627,6 +4707,8 @@ units:
     id: NISTu178
   - type: unitsml
     id: u:petro_barrel
+  - type: ucum
+    id: "[bbl_us]"
   names:
   - value: barrel (US) for petroleum
     lang: en
@@ -4662,6 +4744,8 @@ units:
     id: NISTu179
   - type: unitsml
     id: u:us_bushel
+  - type: ucum
+    id: "[bu_us]"
   names:
   - value: bushel (US)
     lang: en
@@ -4697,6 +4781,8 @@ units:
     id: NISTu18
   - type: unitsml
     id: u:ohm
+  - type: ucum
+    id: Ohm
   names:
   - value: ohm
     lang: en
@@ -4774,6 +4860,8 @@ units:
     id: NISTu180
   - type: unitsml
     id: u:us_dry_pint
+  - type: ucum
+    id: "[dpt_us]"
   names:
   - value: dry pint (US)
     lang: en
@@ -4806,6 +4894,8 @@ units:
     id: NISTu182
   - type: unitsml
     id: u:light_year
+  - type: ucum
+    id: "[ly]"
   names:
   - value: light year
     lang: en
@@ -4874,6 +4964,8 @@ units:
     id: NISTu184
   - type: unitsml
     id: u:parsec
+  - type: ucum
+    id: pc
   names:
   - value: parsec
     lang: en
@@ -5044,6 +5136,8 @@ units:
     id: NISTu19
   - type: unitsml
     id: u:siemens
+  - type: ucum
+    id: S
   names:
   - value: siemens
     lang: en
@@ -5121,6 +5215,8 @@ units:
     id: NISTu196
   - type: unitsml
     id: u:gram_force
+  - type: ucum
+    id: gf
   names:
   - value: gram-force
     lang: en
@@ -5642,6 +5738,8 @@ units:
     id: NISTu20
   - type: unitsml
     id: u:weber
+  - type: ucum
+    id: Wb
   names:
   - value: weber
     lang: en
@@ -5719,6 +5817,8 @@ units:
     id: NISTu201
   - type: unitsml
     id: u:av_pound
+  - type: ucum
+    id: "[lb_av]"
   names:
   - value: pound (avoirdupois)
     lang: en
@@ -5753,6 +5853,8 @@ units:
     id: NISTu202
   - type: unitsml
     id: u:av_ounce
+  - type: ucum
+    id: "[oz_av]"
   names:
   - value: ounce (avoirdupois)
     lang: en
@@ -5857,6 +5959,8 @@ units:
     id: NISTu205
   - type: unitsml
     id: u:pound_force
+  - type: ucum
+    id: "[lbf_av]"
   names:
   - value: pound-force
     lang: en
@@ -5947,6 +6051,8 @@ units:
     id: NISTu207
   - type: unitsml
     id: u:pound_force_per_square_inch
+  - type: ucum
+    id: "[psi]"
   names:
   - value: pound-force per square inch
     lang: en
@@ -6037,6 +6143,8 @@ units:
     id: NISTu21
   - type: unitsml
     id: u:tesla
+  - type: ucum
+    id: T
   names:
   - value: tesla
     lang: en
@@ -6201,6 +6309,8 @@ units:
     id: NISTu212
   - type: unitsml
     id: u:carat
+  - type: ucum
+    id: "[car_m]"
   names:
   - value: carat
     lang: en
@@ -6238,6 +6348,8 @@ units:
     id: NISTu213
   - type: unitsml
     id: u:tex
+  - type: ucum
+    id: tex
   names:
   - value: tex
     lang: en
@@ -6439,6 +6551,8 @@ units:
     id: NISTu22
   - type: unitsml
     id: u:henry
+  - type: ucum
+    id: H
   names:
   - value: henry
     lang: en
@@ -6613,6 +6727,8 @@ units:
     id: NISTu222
   - type: unitsml
     id: u:lambert
+  - type: ucum
+    id: Lmb
   names:
   - value: lambert
     lang: en
@@ -6646,6 +6762,8 @@ units:
     id: NISTu223
   - type: unitsml
     id: u:gilbert
+  - type: ucum
+    id: Gb
   names:
   - value: gilbert
     lang: en
@@ -6765,6 +6883,8 @@ units:
     id: NISTu227
   - type: unitsml
     id: u:thermo_calorie
+  - type: ucum
+    id: cal_th
   names:
   - value: thermochemical calorie
     lang: en
@@ -6819,6 +6939,8 @@ units:
     id: NISTu228
   - type: unitsml
     id: u:short_ton
+  - type: ucum
+    id: "[ston_av]"
   names:
   - value: short ton
     lang: en
@@ -6854,6 +6976,8 @@ units:
     id: NISTu229
   - type: unitsml
     id: u:long_ton
+  - type: ucum
+    id: "[lton_av]"
   names:
   - value: long ton
     lang: en
@@ -6889,6 +7013,8 @@ units:
     id: NISTu23
   - type: unitsml
     id: u:degree_Celsius
+  - type: ucum
+    id: Cel
   names:
   - value: degree Celsius
     lang: en
@@ -6979,6 +7105,8 @@ units:
     id: NISTu231
   - type: unitsml
     id: u:troy_ounce
+  - type: ucum
+    id: "[oz_tr]"
   names:
   - value: ounce (troy or apothecary)
     lang: en
@@ -7016,6 +7144,8 @@ units:
     id: NISTu232
   - type: unitsml
     id: u:troy_pound
+  - type: ucum
+    id: "[lb_tr]"
   names:
   - value: pound (troy or apothecary)
     lang: en
@@ -7050,6 +7180,8 @@ units:
     id: NISTu233
   - type: unitsml
     id: u:pennyweight
+  - type: ucum
+    id: "[pwt_tr]"
   names:
   - value: pennyweight
     lang: en
@@ -7083,6 +7215,8 @@ units:
     id: NISTu234
   - type: unitsml
     id: u:apothecaries_dram
+  - type: ucum
+    id: "[dr_ap]"
   names:
   - value: dram (apothecary)
     lang: en
@@ -7117,6 +7251,8 @@ units:
     id: NISTu235
   - type: unitsml
     id: u:scruple
+  - type: ucum
+    id: "[sc_ap]"
   names:
   - value: scruple
     lang: en
@@ -7271,6 +7407,8 @@ units:
     id: NISTu240
   - type: unitsml
     id: u:electronvolt
+  - type: ucum
+    id: eV
   names:
   - value: electronvolt
     lang: en
@@ -7309,6 +7447,8 @@ units:
     id: NISTu241
   - type: unitsml
     id: u:unified_atomic_mass_unit
+  - type: ucum
+    id: u
   names:
   - value: unified atomic mass unit
     lang: en
@@ -7608,6 +7748,8 @@ units:
     id: NISTu25
   - type: unitsml
     id: u:becquerel
+  - type: ucum
+    id: Bq
   names:
   - value: becquerel
     lang: en
@@ -8303,6 +8445,8 @@ units:
     id: NISTu27
   - type: unitsml
     id: u:gram
+  - type: ucum
+    id: g
   names:
   - value: gram
     lang: en
@@ -8498,6 +8642,8 @@ units:
     id: NISTu275
   - type: unitsml
     id: u:av_dram
+  - type: ucum
+    id: "[dr_av]"
   names:
   - value: dram (avoirdupois)
     lang: en
@@ -8582,6 +8728,8 @@ units:
     id: NISTu278
   - type: unitsml
     id: u:computer_pica
+  - type: ucum
+    id: "[pca]"
   names:
   - value: pica (computer)
     lang: en
@@ -8618,6 +8766,8 @@ units:
     id: NISTu279
   - type: unitsml
     id: u:printers_pica
+  - type: ucum
+    id: "[pca_pr]"
   names:
   - value: pica (printer's)
     lang: en
@@ -9035,6 +9185,8 @@ units:
     id: NISTu28
   - type: unitsml
     id: u:gray
+  - type: ucum
+    id: Gy
   names:
   - value: gray
     lang: en
@@ -9151,6 +9303,8 @@ units:
     id: NISTu280
   - type: unitsml
     id: u:computer_point
+  - type: ucum
+    id: "[pnt]"
   names:
   - value: point (computer)
     lang: en
@@ -9187,6 +9341,8 @@ units:
     id: NISTu281
   - type: unitsml
     id: u:us_survey_rod
+  - type: ucum
+    id: "[rd_us]"
   names:
   - value: rod (based on US survey foot)
     lang: en
@@ -9219,6 +9375,8 @@ units:
     id: NISTu282
   - type: unitsml
     id: u:us_survey_fathom
+  - type: ucum
+    id: "[fth_us]"
   names:
   - value: fathom (based on US survey foot)
     lang: en
@@ -9251,6 +9409,8 @@ units:
     id: NISTu283
   - type: unitsml
     id: u:circular_mil
+  - type: ucum
+    id: "[cml_i]"
   names:
   - value: circular mil
     lang: en
@@ -9284,6 +9444,8 @@ units:
     id: NISTu284
   - type: unitsml
     id: u:horsepower
+  - type: ucum
+    id: "[HP]"
   names:
   - value: horsepower
     lang: en
@@ -9411,6 +9573,8 @@ units:
     id: NISTu288
   - type: unitsml
     id: u:degree_Rankine
+  - type: ucum
+    id: "[degR]"
   names:
   - value: degree Rankine
     lang: en
@@ -9491,6 +9655,8 @@ units:
     id: NISTu29
   - type: unitsml
     id: u:sievert
+  - type: ucum
+    id: Sv
   names:
   - value: sievert
     lang: en
@@ -9821,6 +9987,8 @@ units:
     id: NISTu3
   - type: unitsml
     id: u:second
+  - type: ucum
+    id: s
   names:
   - value: second
     lang: en
@@ -9956,6 +10124,8 @@ units:
     id: NISTu30
   - type: unitsml
     id: u:katal
+  - type: ucum
+    id: kat
   names:
   - value: katal
     lang: en
@@ -10064,6 +10234,8 @@ units:
     id: NISTu300
   - type: unitsml
     id: u:imperial_quart
+  - type: ucum
+    id: "[qt_br]"
   names:
   - value: quart (UK)
     lang: en
@@ -10099,6 +10271,8 @@ units:
     id: NISTu301
   - type: unitsml
     id: u:us_dry_quart
+  - type: ucum
+    id: "[dqt_us]"
   names:
   - value: dry quart (US)
     lang: en
@@ -10131,6 +10305,8 @@ units:
     id: NISTu302
   - type: unitsml
     id: u:us_quart
+  - type: ucum
+    id: "[qt_us]"
   names:
   - value: liquid quart (US)
     lang: en
@@ -10163,6 +10339,8 @@ units:
     id: NISTu303
   - type: unitsml
     id: u:us_teaspoon
+  - type: ucum
+    id: "[tsp_us]"
   names:
   - value: teaspoon
     lang: en
@@ -10196,6 +10374,8 @@ units:
     id: NISTu304
   - type: unitsml
     id: u:us_tablespoon
+  - type: ucum
+    id: "[tbs_us]"
   names:
   - value: tablespoon
     lang: en
@@ -10229,6 +10409,8 @@ units:
     id: NISTu305
   - type: unitsml
     id: u:us_label_tablespoon
+  - type: ucum
+    id: "[tbs_m]"
   names:
   - value: tablespoon (FDA)
     lang: en
@@ -10259,6 +10441,8 @@ units:
     id: NISTu306
   - type: unitsml
     id: u:us_label_teaspoon
+  - type: ucum
+    id: "[tsp_m]"
   names:
   - value: teaspoon (FDA)
     lang: en
@@ -10291,6 +10475,8 @@ units:
     id: NISTu307
   - type: unitsml
     id: u:us_label_cup
+  - type: ucum
+    id: "[cup_m]"
   names:
   - value: cup (FDA)
     lang: en
@@ -10323,6 +10509,8 @@ units:
     id: NISTu308
   - type: unitsml
     id: u:us_label_fluid_ounce
+  - type: ucum
+    id: "[foz_m]"
   names:
   - value: fluid ounce (FDA)
     lang: en
@@ -10385,6 +10573,8 @@ units:
     id: NISTu31
   - type: unitsml
     id: u:hertz
+  - type: ucum
+    id: Hz
   names:
   - value: hertz
     lang: en
@@ -10435,6 +10625,8 @@ units:
     id: NISTu310
   - type: unitsml
     id: u:us_survey_chain
+  - type: ucum
+    id: "[ch_us]"
   names:
   - value: chain (based on US survey foot)
     lang: en
@@ -10506,6 +10698,8 @@ units:
     id: NISTu312
   - type: unitsml
     id: u:us_survey_furlong
+  - type: ucum
+    id: "[fur_us]"
   names:
   - value: furlong (based on US survey foot)
     lang: en
@@ -10538,6 +10732,8 @@ units:
     id: NISTu313
   - type: unitsml
     id: u:us_survey_mile
+  - type: ucum
+    id: "[mi_us]"
   names:
   - value: mile (based on US survey foot)
     lang: en
@@ -10575,6 +10771,8 @@ units:
     id: NISTu314
   - type: unitsml
     id: u:us_survey_yard
+  - type: ucum
+    id: "[yd_us]"
   names:
   - value: yard (based on US survey foot)
     lang: en
@@ -10607,6 +10805,8 @@ units:
     id: NISTu315
   - type: unitsml
     id: u:us_survey_foot
+  - type: ucum
+    id: "[ft_us]"
   names:
   - value: foot (based on US survey foot)
     lang: en
@@ -10644,6 +10844,8 @@ units:
     id: NISTu316
   - type: unitsml
     id: u:us_survey_inch
+  - type: ucum
+    id: "[in_us]"
   names:
   - value: inch (based on US survey foot)
     lang: en
@@ -10676,6 +10878,8 @@ units:
     id: NISTu317
   - type: unitsml
     id: u:us_acre
+  - type: ucum
+    id: "[acr_us]"
   names:
   - value: acre (based on US survey foot)
     lang: en
@@ -10778,6 +10982,8 @@ units:
     id: NISTu32
   - type: unitsml
     id: u:lumen
+  - type: ucum
+    id: lm
   names:
   - value: lumen
     lang: en
@@ -11197,6 +11403,8 @@ units:
     id: NISTu33
   - type: unitsml
     id: u:lux
+  - type: ucum
+    id: lx
   names:
   - value: lux
     lang: en
@@ -11345,6 +11553,8 @@ units:
     id: NISTu332
   - type: unitsml
     id: u:pH
+  - type: ucum
+    id: "[pH]"
   names:
   - value: pH
     lang: en
@@ -11378,6 +11588,8 @@ units:
     id: NISTu333
   - type: unitsml
     id: u:table_btu
+  - type: ucum
+    id: "[Btu_IT]"
   names:
   - value: British thermal unit_IT
     lang: en
@@ -11520,6 +11732,8 @@ units:
     id: NISTu338
   - type: unitsml
     id: u:tropical_year
+  - type: ucum
+    id: a_t
   names:
   - value: year, tropical
     lang: en
@@ -11723,6 +11937,8 @@ units:
     id: NISTu344
   - type: unitsml
     id: u:printers_point
+  - type: ucum
+    id: "[pnt_pr]"
   names:
   - value: point (printer's)
     lang: en
@@ -11786,6 +12002,8 @@ units:
     id: NISTu346
   - type: unitsml
     id: u:denier
+  - type: ucum
+    id: "[den]"
   names:
   - value: denier
     lang: en
@@ -11919,6 +12137,8 @@ units:
     id: NISTu350
   - type: unitsml
     id: u:bit
+  - type: ucum
+    id: bit
   names:
   - value: bit
     lang: en
@@ -11952,6 +12172,8 @@ units:
     id: NISTu351
   - type: unitsml
     id: u:byte
+  - type: ucum
+    id: By
   names:
   - value: byte
     lang: en
@@ -11985,6 +12207,8 @@ units:
     id: NISTu352
   - type: unitsml
     id: u:us_peck
+  - type: ucum
+    id: "[pk_us]"
   names:
   - value: peck
     lang: en
@@ -12015,6 +12239,8 @@ units:
     id: NISTu353
   - type: unitsml
     id: u:us_minim
+  - type: ucum
+    id: "[min_us]"
   names:
   - value: minim
     lang: en
@@ -12045,6 +12271,8 @@ units:
     id: NISTu354
   - type: unitsml
     id: u:us_cup
+  - type: ucum
+    id: "[cup_us]"
   names:
   - value: cup (US)
     lang: en
@@ -12080,6 +12308,8 @@ units:
     id: NISTu355
   - type: unitsml
     id: u:us_fluid_dram
+  - type: ucum
+    id: "[fdr_us]"
   names:
   - value: fluid dram
     lang: en
@@ -12114,6 +12344,8 @@ units:
     id: NISTu356
   - type: unitsml
     id: u:us_gill
+  - type: ucum
+    id: "[gil_us]"
   names:
   - value: gill (US)
     lang: en
@@ -12149,6 +12381,8 @@ units:
     id: NISTu357
   - type: unitsml
     id: u:imperial_gill
+  - type: ucum
+    id: "[gil_br]"
   names:
   - value: gill [Canadian and UK (Imperial)]
     lang: en
@@ -12285,6 +12519,8 @@ units:
     id: NISTu36
   - type: unitsml
     id: u:minute
+  - type: ucum
+    id: min
   names:
   - value: minute
     lang: en
@@ -12670,6 +12906,8 @@ units:
     id: NISTu37
   - type: unitsml
     id: u:hour
+  - type: ucum
+    id: h
   names:
   - value: hour
     lang: en
@@ -12819,6 +13057,8 @@ units:
     id: NISTu38
   - type: unitsml
     id: u:day
+  - type: ucum
+    id: d
   names:
   - value: day
     lang: en
@@ -13077,6 +13317,8 @@ units:
     id: NISTu386
   - type: unitsml
     id: u:baud
+  - type: ucum
+    id: Bd
   names:
   - value: baud
     lang: en
@@ -13218,6 +13460,8 @@ units:
     id: NISTu39
   - type: unitsml
     id: u:angstrom
+  - type: ucum
+    id: Ao
   names:
   - value: ångström
     lang: en
@@ -13299,6 +13543,8 @@ units:
     id: NISTu4
   - type: unitsml
     id: u:ampere
+  - type: ucum
+    id: A
   names:
   - value: ampere
     lang: en
@@ -13475,6 +13721,8 @@ units:
     id: NISTu400
   - type: unitsml
     id: u:parts_per_million
+  - type: ucum
+    id: "[ppm]"
   names:
   - value: parts per million
     lang: en
@@ -13574,6 +13822,8 @@ units:
     id: NISTu42
   - type: unitsml
     id: u:are
+  - type: ucum
+    id: ar
   names:
   - value: are
     lang: en
@@ -13609,6 +13859,8 @@ units:
     id: NISTu43
   - type: unitsml
     id: u:barn
+  - type: ucum
+    id: b
   names:
   - value: barn
     lang: en
@@ -13677,6 +13929,8 @@ units:
     id: NISTu45
   - type: unitsml
     id: u:square_foot
+  - type: ucum
+    id: "[sft_i]"
   names:
   - value: square foot
     lang: en
@@ -13722,6 +13976,8 @@ units:
     id: NISTu46
   - type: unitsml
     id: u:square_inch
+  - type: ucum
+    id: "[sin_i]"
   names:
   - value: square inch
     lang: en
@@ -13864,6 +14120,8 @@ units:
     id: NISTu5
   - type: unitsml
     id: u:kelvin
+  - type: ucum
+    id: K
   names:
   - value: kelvin
     lang: en
@@ -14150,6 +14408,8 @@ units:
     id: NISTu55
   - type: unitsml
     id: u:biot
+  - type: ucum
+    id: Bi
   names:
   - value: biot
     lang: en
@@ -14229,6 +14489,8 @@ units:
     id: NISTu58
   - type: unitsml
     id: u:maxwell
+  - type: ucum
+    id: Mx
   names:
   - value: maxwell
     lang: en
@@ -14305,6 +14567,8 @@ units:
     id: NISTu6
   - type: unitsml
     id: u:mole
+  - type: ucum
+    id: mol
   names:
   - value: mole
     lang: en
@@ -14488,6 +14752,8 @@ units:
     id: NISTu60
   - type: unitsml
     id: u:table_calorie
+  - type: ucum
+    id: cal_IT
   names:
   - value: I.T. calorie
     lang: en
@@ -14584,6 +14850,8 @@ units:
     id: NISTu62
   - type: unitsml
     id: u:erg
+  - type: ucum
+    id: erg
   names:
   - value: erg
     lang: en
@@ -14868,6 +15136,8 @@ units:
     id: NISTu7
   - type: unitsml
     id: u:candela
+  - type: ucum
+    id: cd
   names:
   - value: candela
     lang: en
@@ -15070,6 +15340,8 @@ units:
     id: NISTu71
   - type: unitsml
     id: u:dyne
+  - type: ucum
+    id: dyn
   names:
   - value: dyne
     lang: en
@@ -15262,6 +15534,8 @@ units:
     id: NISTu78
   - type: unitsml
     id: u:foot
+  - type: ucum
+    id: "[ft_i]"
   names:
   - value: foot
     lang: en
@@ -15317,6 +15591,8 @@ units:
     id: NISTu8
   - type: unitsml
     id: u:inch
+  - type: ucum
+    id: "[in_i]"
   names:
   - value: inch
     lang: en
@@ -15372,6 +15648,8 @@ units:
     id: NISTu83
   - type: unitsml
     id: u:mile
+  - type: ucum
+    id: "[mi_i]"
   names:
   - value: mile
     lang: en
@@ -15415,6 +15693,8 @@ units:
     id: NISTu84
   - type: unitsml
     id: u:yard
+  - type: ucum
+    id: "[yd_i]"
   names:
   - value: yard
     lang: en
@@ -15458,6 +15738,8 @@ units:
     id: NISTu85
   - type: unitsml
     id: u:phot
+  - type: ucum
+    id: ph
   names:
   - value: phot
     lang: en
@@ -15491,6 +15773,8 @@ units:
     id: NISTu86
   - type: unitsml
     id: u:grain
+  - type: ucum
+    id: "[gr]"
   names:
   - value: grain (troy or apothecary)
     lang: en
@@ -15530,6 +15814,8 @@ units:
     id: NISTu88
   - type: unitsml
     id: u:metric_ton
+  - type: ucum
+    id: t
   names:
   - value: tonne
     lang: en
@@ -15614,6 +15900,8 @@ units:
     id: NISTu9
   - type: unitsml
     id: u:radian
+  - type: ucum
+    id: rad
   names:
   - value: radian
     lang: en
@@ -15828,6 +16116,8 @@ units:
     id: NISTu91
   - type: unitsml
     id: u:bar
+  - type: ucum
+    id: bar
   names:
   - value: bar
     lang: en
@@ -16122,6 +16412,8 @@ units:
     id: NISTu98
   - type: unitsml
     id: u:curie
+  - type: ucum
+    id: Ci
   names:
   - value: curie
     lang: en
@@ -16157,6 +16449,8 @@ units:
     id: NISTu99
   - type: unitsml
     id: u:rad
+  - type: ucum
+    id: RAD
   names:
   - value: rad (absorbed dose)
     lang: en
@@ -16190,6 +16484,8 @@ units:
 - identifiers:
   - type: unitsml
     id: u:week
+  - type: ucum
+    id: wk
   names:
   - value: week
     lang: en
