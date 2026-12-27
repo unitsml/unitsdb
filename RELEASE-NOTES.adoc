@@ -1,5 +1,14 @@
 = UnitsDB release notes
 
+== Unreleased — ucum-identifiers branch
+
+148 units and 24 prefixes carry a `ucum` identifier — the case-sensitive
+UCUM 2.2 code of their UCUM entity — alongside the existing informative UCUM
+reference. The code is quoted where YAML would not read it as a plain string
+(`"[degF]"`, `"'"`). Runtimes compose UCUM codes from the unit and prefix
+identifiers (unitsml/unitsdb#190); `unitsdb _modify ucum_identifiers` in
+unitsdb-ruby derives them from the references, and a repeat run adds nothing.
+
 == Unreleased — iso-4217-currencies branch
 
 The ISO 4217 active currency codes join the database as a first-class
