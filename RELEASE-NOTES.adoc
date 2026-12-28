@@ -1,5 +1,22 @@
 = UnitsDB release notes
 
+== Unreleased — canonical-conversions branch
+
+`canonical_conversion` for the 205 convertible units that had no conversion
+path (unitsml/unitsdb#191). Sources: the IEC 62720 CDD Float64ConversionFrom
+factors (unitsml/unitsdb#194), NIST SP 811 Appendix B.8, and the CODATA 2022
+atomic-unit values already in the registry (the 17 derived atomic units and
+10 natural units derive exactly from the six base atomic-unit rationals).
+Eight units stay without a linear canonical conversion by design: the
+logarithmic units (neper, bel, decibel-milliwatt — `logarithmic_conversion`
+in schema 2.3.0), the affine-logarithmic pH and phon, the loudness sone and
+the logarithmic frequency intervals octave and decade.
+
+Validation fixes: the kip quantity reference (mass to force, SP 811 kip =
+1000 lbf), the darcy primary quantity (hydrodynamic permeability), the
+polarizability and magnetizability dimensions (mass power -1), and the
+gray, coulomb and ohm si_derived_bases / canonical root_units chains.
+
 == Unreleased — ucum-identifiers branch
 
 148 units and 24 prefixes carry a `ucum` identifier — the case-sensitive

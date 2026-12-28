@@ -1116,7 +1116,7 @@ dimensions:
     power: 2
     symbol: T
   mass:
-    power: 1
+    power: -1
     symbol: M
   short: magnetizability
 - amount_of_substance:
@@ -1598,7 +1598,7 @@ dimensions:
     power: 4
     symbol: T
   mass:
-    power: 1
+    power: -1
     symbol: M
   short: polarizability
 - electric_current:
