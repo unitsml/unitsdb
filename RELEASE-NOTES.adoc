@@ -1,5 +1,17 @@
 = UnitsDB release notes
 
+== Unreleased — logarithmic-conversion branch
+
+Schema 2.3.0 adds `logarithmic_conversion` to the unit record: the level L in
+a logarithmic unit and the linear value x relate by
+L = coefficient * log_base(x / x0), x = x0 * base^(L / coefficient), with
+x0 = reference_value * reference_unit (a dimensionless ratio when
+reference_unit is omitted). Seven units carry the relation: the existing
+neper, bel, decibel and decibel-milliwatt (dBm: x0 = 0.001 W), and three new
+ones — decibel-watt (dBW, x0 = 1 W) and the voltage-level units decibel-volt
+(dBV) and decibel-microvolt (dBµV), which are field quantities (20 lg). The
+affine-logarithmic units (pH, phon) are out of scope.
+
 == Unreleased — canonical-conversions branch
 
 `canonical_conversion` for the 205 convertible units that had no conversion

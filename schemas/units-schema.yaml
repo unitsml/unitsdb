@@ -51,6 +51,30 @@ definitions:
             description: "The canonical target unit composition"
             items:
               $ref: "#/definitions/RootUnit"
+      logarithmic_conversion:
+        type: object
+        description: "Logarithmic level conversion to a linear reference: the level L in this unit and the linear value x satisfy L = coefficient * log_base(x / x0) and x = x0 * base^(L / coefficient), where x0 = reference_value * reference_unit (a dimensionless ratio when reference_unit is omitted)."
+        required: ["base", "kind", "coefficient"]
+        properties:
+          base:
+            type: string
+            enum: ["10", "e"]
+            description: "Logarithm base: 10 (decibel, bel) or e (neper)"
+          kind:
+            type: string
+            enum: ["power", "field"]
+            description: "Quantity convention the level applies to: power (10 lg for the decibel) or field (20 lg)"
+          coefficient:
+            type: string
+            description: "The k of L = k * log_base(x / x0), exact decimal or rational string (10 for the decibel of power quantities, 20 for field quantities, 1 for the bel and the neper of field quantities)"
+            pattern: "^-?\\d+(?:/\\d+)?(?:\\.\\d+)?$"
+          reference_unit:
+            $ref: "#/definitions/UnitReference"
+            description: "Unit of the linear reference quantity; omitted when the level is a ratio of the same quantity"
+          reference_value:
+            type: string
+            description: "Reference value x0 in reference_unit (default 1), exact decimal or rational string"
+            pattern: "^-?\\d+(?:/\\d+)?(?:\\.\\d+)?$"
       scale_reference:
         $ref: "#/definitions/ScaleReference"
         description: "Reference to the measurement scale"
