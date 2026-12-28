@@ -1,4 +1,4 @@
-schema_version: "2.2.0"
+schema_version: "2.3.0"
 units:
 - identifiers:
   - type: nist
@@ -3578,6 +3578,10 @@ units:
     lang: en
   - value: néper
     lang: fr
+  logarithmic_conversion:
+    base: e
+    kind: field
+    coefficient: '1'
   quantity_references:
   - type: nist
     id: NISTq118
@@ -3625,6 +3629,10 @@ units:
     lang: en
   - value: bel
     lang: fr
+  logarithmic_conversion:
+    base: '10'
+    kind: power
+    coefficient: '1'
   quantity_references:
   - type: nist
     id: NISTq118
@@ -3666,6 +3674,10 @@ units:
   names:
   - value: decibel
     lang: en
+  logarithmic_conversion:
+    base: '10'
+    kind: power
+    coefficient: '10'
   prefixed: true
   quantity_references:
   - type: nist
@@ -13164,6 +13176,14 @@ units:
     lang: en
   - value: decibel-milliwatt
     lang: en
+  logarithmic_conversion:
+    base: '10'
+    kind: power
+    coefficient: '10'
+    reference_unit:
+      type: nist
+      id: NISTu14
+    reference_value: '0.001'
   quantity_references:
   - type: nist
     id: NISTq90
@@ -18382,3 +18402,105 @@ units:
     html: a
     id: julian_year
     mathml: <mi mathvariant="normal">a</mi>
+- identifiers:
+  - type: unitsml
+    id: u:decibel_watt
+  names:
+  - value: dBW
+    lang: en
+  - value: decibel-watt
+    lang: en
+  logarithmic_conversion:
+    base: '10'
+    kind: power
+    coefficient: '10'
+    reference_unit:
+      type: nist
+      id: NISTu14
+    reference_value: '1'
+  quantity_references:
+  - type: nist
+    id: NISTq90
+  scale_reference:
+    type: unitsml
+    id: logarithmic_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: decibel_watt
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{dBW}}"
+    unicode: dBW
+    ascii: dBW
+    html: dBW
+    id: dBW
+    mathml: "<mi mathvariant='normal'>dBW</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:decibel_volt
+  names:
+  - value: dBV
+    lang: en
+  - value: decibel-volt
+    lang: en
+  logarithmic_conversion:
+    base: '10'
+    kind: field
+    coefficient: '20'
+    reference_unit:
+      type: nist
+      id: NISTu16
+    reference_value: '1'
+  quantity_references:
+  - type: nist
+    id: NISTq118
+  scale_reference:
+    type: unitsml
+    id: logarithmic_field
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: decibel_volt
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{dBV}}"
+    unicode: dBV
+    ascii: dBV
+    html: dBV
+    id: dBV
+    mathml: "<mi mathvariant='normal'>dBV</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:decibel_microvolt
+  names:
+  - value: dBμV
+    lang: en
+  - value: decibel-microvolt
+    lang: en
+  logarithmic_conversion:
+    base: '10'
+    kind: field
+    coefficient: '20'
+    reference_unit:
+      type: nist
+      id: NISTu16
+    reference_value: '0.000001'
+  quantity_references:
+  - type: nist
+    id: NISTq118
+  scale_reference:
+    type: unitsml
+    id: logarithmic_field
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: decibel_microvolt
+  symbols:
+  - latex: "\\ensuremath{\\mathrm{dB\\mu V}}"
+    unicode: dBμV
+    ascii: dBuV
+    html: "dB&micro;V"
+    id: dBuV
+    mathml: "<mi mathvariant='normal'>dBμV</mi>"

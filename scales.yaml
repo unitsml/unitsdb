@@ -1,4 +1,4 @@
-schema_version: "2.2.0"
+schema_version: "2.3.0"
 scales:
 - identifiers:
   - id: continuous_ratio
