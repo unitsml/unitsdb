@@ -501,6 +501,13 @@ units:
   names:
   - value: rem
     lang: en
+  canonical_conversion:
+    factor: '0.01'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu29
   quantity_references:
   - type: nist
     id: NISTq39
@@ -537,6 +544,13 @@ units:
     lang: en
   - value: year
     lang: en
+  canonical_conversion:
+    factor: '31557600'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -1315,6 +1329,13 @@ units:
   names:
   - value: therm (EC)
     lang: en
+  canonical_conversion:
+    factor: '105506000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -1358,6 +1379,17 @@ units:
   names:
   - value: roentgen
     lang: en
+  canonical_conversion:
+    factor: '0.000258'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu15
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq75
@@ -1395,6 +1427,13 @@ units:
   names:
   - value: gauss
     lang: en
+  canonical_conversion:
+    factor: '0.0001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu21
   quantity_references:
   - type: nist
     id: NISTq14
@@ -1620,6 +1659,13 @@ units:
   names:
   - value: kayser
     lang: en
+  canonical_conversion:
+    factor: '100'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq50
@@ -1801,6 +1847,17 @@ units:
   names:
   - value: stilb
     lang: en
+  canonical_conversion:
+    factor: '10000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq56
@@ -1929,6 +1986,13 @@ units:
     lang: en
   - value: electric horsepower
     lang: en
+  canonical_conversion:
+    factor: '746'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -1964,6 +2028,17 @@ units:
   names:
   - value: poise
     lang: en
+  canonical_conversion:
+    factor: '0.1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq59
@@ -1997,6 +2072,17 @@ units:
   names:
   - value: rhe
     lang: en
+  canonical_conversion:
+    factor: '10'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu12
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq91
@@ -2666,6 +2752,13 @@ units:
   names:
   - value: standard atmosphere
     lang: en
+  canonical_conversion:
+    factor: '101325'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -2704,6 +2797,13 @@ units:
   names:
   - value: technical atmosphere
     lang: en
+  canonical_conversion:
+    factor: '98066.5'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -3083,6 +3183,17 @@ units:
   names:
   - value: stokes
     lang: en
+  canonical_conversion:
+    factor: '0.0001'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq85
@@ -3118,6 +3229,17 @@ units:
   names:
   - value: gal
     lang: en
+  canonical_conversion:
+    factor: '0.01'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq49
@@ -3153,6 +3275,17 @@ units:
   names:
   - value: oersted
     lang: en
+  canonical_conversion:
+    factor: '79.577471545947667884441881686'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq87
@@ -3192,6 +3325,13 @@ units:
     lang: en
   - value: arcminute
     lang: fr
+  canonical_conversion:
+    factor: '0.00029088820866572159615394846141'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu9
   quantity_references:
   - type: nist
     id: NISTq9
@@ -3238,6 +3378,13 @@ units:
     lang: en
   - value: arcseconde
     lang: fr
+  canonical_conversion:
+    factor: '0.0000048481368110953599358991410236'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu9
   quantity_references:
   - type: nist
     id: NISTq9
@@ -3285,6 +3432,13 @@ units:
     lang: en
   - value: degré
     lang: fr
+  canonical_conversion:
+    factor: '0.017453292519943295769236907685'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu9
   quantity_references:
   - type: nist
     id: NISTq9
@@ -3325,11 +3479,11 @@ units:
     - power: 1
       unit_reference:
         type: nist
-        id: NISTu2
+        id: NISTu4
     - power: 1
       unit_reference:
         type: nist
-        id: NISTu4
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq22
@@ -3353,11 +3507,11 @@ units:
   - power: 1
     unit_reference:
       type: nist
-      id: NISTu2
+      id: NISTu4
   - power: 1
     unit_reference:
       type: nist
-      id: NISTu4
+      id: NISTu3
   unit_system_reference:
   - type: nist
     id: SI_derived_special
@@ -3541,6 +3695,17 @@ units:
     lang: en
   - value: knot
     lang: en
+  canonical_conversion:
+    factor: '463/900'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq12
@@ -3709,6 +3874,13 @@ units:
     lang: en
   - value: millimeter of mercury
     lang: en
+  canonical_conversion:
+    factor: '133.3224'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -3742,12 +3914,19 @@ units:
   names:
   - value: darcy
     lang: en
+  canonical_conversion:
+    factor: '0.0000000000009869233'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq72
-    primary: true
   - type: nist
     id: NISTq92
+    primary: true
   references:
   - type: informative
     authority: qudt
@@ -3783,6 +3962,13 @@ units:
   names:
   - value: gon
     lang: en
+  canonical_conversion:
+    factor: '0.015707963267948966192313216916'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu9
   quantity_references:
   - type: nist
     id: NISTq9
@@ -4136,6 +4322,13 @@ units:
     lang: en
   - value: ton of TNT
     lang: en
+  canonical_conversion:
+    factor: '4184000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -4497,6 +4690,13 @@ units:
     lang: en
   - value: gallon
     lang: en
+  canonical_conversion:
+    factor: '0.00454609'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4534,6 +4734,13 @@ units:
     lang: en
   - value: pint
     lang: en
+  canonical_conversion:
+    factor: '0.00056826125'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4573,6 +4780,13 @@ units:
     lang: en
   - value: ounce
     lang: en
+  canonical_conversion:
+    factor: '0.0000284130625'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4610,6 +4824,13 @@ units:
     lang: en
   - value: gallon
     lang: en
+  canonical_conversion:
+    factor: '0.003785411784'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4644,6 +4865,13 @@ units:
     lang: en
   - value: pint
     lang: en
+  canonical_conversion:
+    factor: '0.000473176473'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4680,6 +4908,13 @@ units:
     lang: en
   - value: ounce
     lang: en
+  canonical_conversion:
+    factor: '0.0000295735295625'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4714,6 +4949,13 @@ units:
     lang: en
   - value: barrel
     lang: en
+  canonical_conversion:
+    factor: '0.158987294928'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4751,6 +4993,13 @@ units:
     lang: en
   - value: bushel
     lang: en
+  canonical_conversion:
+    factor: '0.03523907016688'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4799,11 +5048,11 @@ units:
       unit_reference:
         type: nist
         id: NISTu27
-    - power: 4
+    - power: -3
       unit_reference:
         type: nist
         id: NISTu3
-    - power: 2
+    - power: -2
       unit_reference:
         type: nist
         id: NISTu4
@@ -4835,11 +5084,11 @@ units:
     unit_reference:
       type: nist
       id: NISTu27
-  - power: 4
+  - power: -3
     unit_reference:
       type: nist
       id: NISTu3
-  - power: 2
+  - power: -2
     unit_reference:
       type: nist
       id: NISTu4
@@ -4867,6 +5116,13 @@ units:
     lang: en
   - value: pint
     lang: en
+  canonical_conversion:
+    factor: '0.0005506104713575'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -4899,6 +5155,13 @@ units:
   names:
   - value: light year
     lang: en
+  canonical_conversion:
+    factor: '9460730472580800'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -4934,6 +5197,13 @@ units:
     lang: en
   - value: unité astronomique
     lang: fr
+  canonical_conversion:
+    factor: '149597870700'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -4969,6 +5239,13 @@ units:
   names:
   - value: parsec
     lang: en
+  canonical_conversion:
+    factor: '30856775814913672.78913937957'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -5826,6 +6103,13 @@ units:
     lang: en
   - value: pound
     lang: en
+  canonical_conversion:
+    factor: '0.45359237'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -5862,6 +6146,13 @@ units:
     lang: en
   - value: ounce
     lang: en
+  canonical_conversion:
+    factor: '0.028349523125'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -5897,6 +6188,13 @@ units:
     lang: en
   - value: hundredweight
     lang: en
+  canonical_conversion:
+    factor: '50.80234544'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -5964,6 +6262,13 @@ units:
   names:
   - value: pound-force
     lang: en
+  canonical_conversion:
+    factor: '4.4482216152605'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu11
   quantity_references:
   - type: nist
     id: NISTq128
@@ -6318,6 +6623,13 @@ units:
     lang: en
   - value: carat, metric
     lang: en
+  canonical_conversion:
+    factor: '0.0002'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -6353,6 +6665,17 @@ units:
   names:
   - value: tex
     lang: en
+  canonical_conversion:
+    factor: '0.000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq126
@@ -6386,6 +6709,13 @@ units:
   names:
   - value: torr
     lang: en
+  canonical_conversion:
+    factor: '101325/760'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -6420,6 +6750,13 @@ units:
     lang: en
   - value: millimeter of water
     lang: en
+  canonical_conversion:
+    factor: '9.80665'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -6449,6 +6786,13 @@ units:
     lang: en
   - value: thermochemical Btu
     lang: en
+  canonical_conversion:
+    factor: '1054.35026444'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq19
@@ -6524,6 +6868,13 @@ units:
     lang: en
   - value: metric horsepower
     lang: en
+  canonical_conversion:
+    factor: '735.49875'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -6732,6 +7083,17 @@ units:
   names:
   - value: lambert
     lang: en
+  canonical_conversion:
+    factor: '3183.0988618379067153776752675'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq56
@@ -6767,6 +7129,13 @@ units:
   names:
   - value: gilbert
     lang: en
+  canonical_conversion:
+    factor: '0.79577471545947667884441881686'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
   quantity_references:
   - type: nist
     id: NISTq161
@@ -6800,6 +7169,17 @@ units:
   names:
   - value: debye
     lang: en
+  canonical_conversion:
+    factor: '1/299792458000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu15
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq162
@@ -6830,6 +7210,13 @@ units:
   names:
   - value: abwatt
     lang: en
+  canonical_conversion:
+    factor: '0.0000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -6856,6 +7243,13 @@ units:
   names:
   - value: slug
     lang: en
+  canonical_conversion:
+    factor: '8896443230521/609600000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -6892,6 +7286,13 @@ units:
     lang: en
   - value: calorie
     lang: en
+  canonical_conversion:
+    factor: '4.184'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -6946,6 +7347,13 @@ units:
     lang: en
   - value: ton
     lang: en
+  canonical_conversion:
+    factor: '907.18474'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -6983,6 +7391,13 @@ units:
     lang: en
   - value: ton
     lang: en
+  canonical_conversion:
+    factor: '1016.0469088'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -7114,6 +7529,13 @@ units:
     lang: en
   - value: ounce
     lang: en
+  canonical_conversion:
+    factor: '0.0311034768'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -7153,6 +7575,13 @@ units:
     lang: en
   - value: pound
     lang: en
+  canonical_conversion:
+    factor: '0.3732417216'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -7185,6 +7614,13 @@ units:
   names:
   - value: pennyweight
     lang: en
+  canonical_conversion:
+    factor: '0.00155517384'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -7224,6 +7660,13 @@ units:
     lang: en
   - value: dram
     lang: en
+  canonical_conversion:
+    factor: '0.0038879346'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -7258,6 +7701,13 @@ units:
     lang: en
   - value: apothecary scruple
     lang: en
+  canonical_conversion:
+    factor: '0.0012959782'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -7288,6 +7738,13 @@ units:
   names:
   - value: poundal
     lang: en
+  canonical_conversion:
+    factor: '0.138254954376'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu11
   quantity_references:
   - type: nist
     id: NISTq128
@@ -7321,9 +7778,16 @@ units:
   names:
   - value: kip
     lang: en
+  canonical_conversion:
+    factor: '4448.2216152605'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu11
   quantity_references:
   - type: nist
-    id: NISTq2
+    id: NISTq13
   references:
   - type: informative
     authority: qudt
@@ -7351,6 +7815,13 @@ units:
   names:
   - value: ton-force (2000 lb)
     lang: en
+  canonical_conversion:
+    factor: '8896.443230521'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu11
   quantity_references:
   - type: nist
     id: NISTq128
@@ -7380,6 +7851,13 @@ units:
   names:
   - value: barye
     lang: en
+  canonical_conversion:
+    factor: '0.1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -7414,6 +7892,13 @@ units:
     lang: en
   - value: électronvolt
     lang: fr
+  canonical_conversion:
+    factor: '1602176634/10000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -7452,6 +7937,13 @@ units:
   names:
   - value: unified atomic mass unit
     lang: en
+  canonical_conversion:
+    factor: '166053906892/100000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -7485,6 +7977,17 @@ units:
   names:
   - value: natural unit of velocity
     lang: en
+  canonical_conversion:
+    factor: '299792458/1'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq12
@@ -7517,6 +8020,17 @@ units:
   names:
   - value: natural unit of action
     lang: en
+  canonical_conversion:
+    factor: '26364295441153909809/250000000000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq154
@@ -7543,6 +8057,13 @@ units:
   names:
   - value: natural unit of mass
     lang: en
+  canonical_conversion:
+    factor: '91093837139/100000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -7569,6 +8090,13 @@ units:
   names:
   - value: natural unit of time
     lang: en
+  canonical_conversion:
+    factor: '26364295441153909809/20467764469921125460325582990000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -7878,6 +8406,25 @@ units:
   names:
   - value: atomic unit of magnetizability
     lang: en
+  canonical_conversion:
+    factor: '1944535581019207446499176149333860569/24642333886718750000000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq163
@@ -7906,6 +8453,21 @@ units:
   names:
   - value: atomic unit of magnetic flux density
     lang: en
+  canonical_conversion:
+    factor: '22885673126001657820312500000000000/97364399273557789285159649453'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu4
   quantity_references:
   - type: nist
     id: NISTq14
@@ -7933,6 +8495,17 @@ units:
   names:
   - value: atomic unit of magnetic dipole moment
     lang: en
+  canonical_conversion:
+    factor: '1111585740202355691940084287/59930156012500000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq164
@@ -7960,6 +8533,21 @@ units:
   names:
   - value: atomic unit of momentum
     lang: en
+  canonical_conversion:
+    factor: '26364295441153909809/13229430263600000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq131
@@ -7986,6 +8574,21 @@ units:
   names:
   - value: atomic unit of charge density
     lang: en
+  canonical_conversion:
+    factor: '39115640478515625000000000000000000000000000/36177908000627955279846584916179'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq69
@@ -8012,6 +8615,13 @@ units:
   names:
   - value: atomic unit of current
     lang: en
+  canonical_conversion:
+    factor: '1293533541504636394241/195291077341880813400000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
   quantity_references:
   - type: nist
     id: NISTq4
@@ -8039,6 +8649,21 @@ units:
   names:
   - value: atomic unit of electric dipole moment
     lang: en
+  canonical_conversion:
+    factor: '26494855061840475903/3125000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq162
@@ -8065,6 +8690,25 @@ units:
   names:
   - value: atomic unit of electric field
     lang: en
+  canonical_conversion:
+    factor: '4541400752299062500000000000000/8831618353946825301'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -3
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu4
   quantity_references:
   - type: nist
     id: NISTq68
@@ -8140,6 +8784,21 @@ units:
   names:
   - value: atomic unit of electric field gradient
     lang: en
+  canonical_conversion:
+    factor: '2838375470186914062500000000000000000000000000000000/292093197820673367855478948359'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -3
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu4
   quantity_references:
   - type: nist
     id: NISTq165
@@ -8167,6 +8826,25 @@ units:
   names:
   - value: atomic unit of electric potential
     lang: en
+  canonical_conversion:
+    factor: '14532482407357/534058878000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -3
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu4
   quantity_references:
   - type: nist
     id: NISTq166
@@ -8199,6 +8877,21 @@ units:
   names:
   - value: atomic unit of force
     lang: en
+  canonical_conversion:
+    factor: '43597447222071/529177210544000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq128
@@ -8229,6 +8922,21 @@ units:
   names:
   - value: atomic unit of electric quadrupole moment
     lang: en
+  canonical_conversion:
+    factor: '876279593462020103566436845077/1953125000000000000000000000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq167
@@ -8255,6 +8963,21 @@ units:
   names:
   - value: atomic unit of electric polarizability
     lang: en
+  canonical_conversion:
+    factor: '233992448249311296062067529969841221803/14191877350934570312500000000000000000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 4
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq168
@@ -8285,6 +9008,13 @@ units:
     lang: en
   - value: ESU of resistance
     lang: en
+  canonical_conversion:
+    factor: '89875517873681764/100000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu18
   quantity_references:
   - type: nist
     id: NISTq28
@@ -8317,6 +9047,13 @@ units:
     lang: en
   - value: ESU of capacitance
     lang: en
+  canonical_conversion:
+    factor: '100000/89875517873681764'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu17
   quantity_references:
   - type: nist
     id: NISTq169
@@ -8349,6 +9086,13 @@ units:
     lang: en
   - value: ESU of current
     lang: en
+  canonical_conversion:
+    factor: '1/2997924580'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
   quantity_references:
   - type: nist
     id: NISTq170
@@ -8381,6 +9125,13 @@ units:
     lang: en
   - value: ESU of Electric potential
     lang: en
+  canonical_conversion:
+    factor: '299792458/1000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu16
   quantity_references:
   - type: nist
     id: NISTq166
@@ -8418,6 +9169,13 @@ units:
     lang: en
   - value: ESU of inductance
     lang: en
+  canonical_conversion:
+    factor: '89875517873681764/100000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu22
   quantity_references:
   - type: nist
     id: NISTq171
@@ -8502,6 +9260,13 @@ units:
     lang: en
   - value: ESU of conductance
     lang: en
+  canonical_conversion:
+    factor: '100000/89875517873681764'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu19
   quantity_references:
   - type: nist
     id: NISTq29
@@ -8534,6 +9299,13 @@ units:
     lang: en
   - value: ESU of charge
     lang: en
+  canonical_conversion:
+    factor: '1/2997924580'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu15
   quantity_references:
   - type: nist
     id: NISTq22
@@ -8567,6 +9339,13 @@ units:
   names:
   - value: statweber
     lang: en
+  canonical_conversion:
+    factor: '299792458/1000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu20
   quantity_references:
   - type: nist
     id: NISTq30
@@ -8593,6 +9372,13 @@ units:
   names:
   - value: stattesla
     lang: en
+  canonical_conversion:
+    factor: '299792458/1000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu21
   quantity_references:
   - type: nist
     id: NISTq14
@@ -8619,6 +9405,13 @@ units:
   names:
   - value: statwatt
     lang: en
+  canonical_conversion:
+    factor: '0.0000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -8649,6 +9442,13 @@ units:
     lang: en
   - value: dram
     lang: en
+  canonical_conversion:
+    factor: '0.0017718451953125'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -8679,6 +9479,17 @@ units:
   names:
   - value: footcandle
     lang: en
+  canonical_conversion:
+    factor: '10.76391'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq47
@@ -8705,6 +9516,17 @@ units:
   names:
   - value: footlambert
     lang: en
+  canonical_conversion:
+    factor: '3.426259'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq56
@@ -8733,6 +9555,13 @@ units:
   names:
   - value: pica (computer)
     lang: en
+  canonical_conversion:
+    factor: '127/30000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -8771,6 +9600,13 @@ units:
   names:
   - value: pica (printer's)
     lang: en
+  canonical_conversion:
+    factor: '0.004217518'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -9195,14 +10031,14 @@ units:
   canonical_conversion:
     factor: '1'
     root_units:
-    - power: -2
+    - power: 2
       unit_reference:
         type: nist
         id: NISTu1
-    - power: 1
+    - power: -2
       unit_reference:
         type: nist
-        id: NISTu7
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq36
@@ -9225,14 +10061,14 @@ units:
     type: unitsml
     id: continuous_ratio
   si_derived_bases:
-  - power: -2
+  - power: 2
     unit_reference:
       type: nist
       id: NISTu1
-  - power: 1
+  - power: -2
     unit_reference:
       type: nist
-      id: NISTu7
+      id: NISTu3
   unit_system_reference:
   - type: nist
     id: SI_derived_special
@@ -9308,6 +10144,13 @@ units:
   names:
   - value: point (computer)
     lang: en
+  canonical_conversion:
+    factor: '127/360000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -9348,6 +10191,13 @@ units:
     lang: en
   - value: rod
     lang: en
+  canonical_conversion:
+    factor: '19800/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -9382,6 +10232,13 @@ units:
     lang: en
   - value: fathom
     lang: en
+  canonical_conversion:
+    factor: '7200/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -9414,6 +10271,13 @@ units:
   names:
   - value: circular mil
     lang: en
+  canonical_conversion:
+    factor: '0.0000000005067074790974977514316397512'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq8
@@ -9449,6 +10313,13 @@ units:
   names:
   - value: horsepower
     lang: en
+  canonical_conversion:
+    factor: '37284993579113511/50000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -9484,6 +10355,13 @@ units:
     lang: en
   - value: boiler horsepower
     lang: en
+  canonical_conversion:
+    factor: '9809.5'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -9516,6 +10394,13 @@ units:
     lang: en
   - value: water horsepower
     lang: en
+  canonical_conversion:
+    factor: '746.043'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -9546,6 +10431,13 @@ units:
   names:
   - value: horsepower (UK)
     lang: en
+  canonical_conversion:
+    factor: '745.70'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -9718,6 +10610,13 @@ units:
   names:
   - value: natural unit of length
     lang: en
+  canonical_conversion:
+    factor: '26364295441153909809/68273113361381244155000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -9744,6 +10643,25 @@ units:
   names:
   - value: atomic unit of 1st hyperpolarizability
     lang: en
+  canonical_conversion:
+    factor: '2066532000643570332157353315743694474717339986214833237703/64451002478070283840248244934082031250000000000000000000000000000000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 7
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq172
@@ -9772,6 +10690,25 @@ units:
   names:
   - value: atomic unit of 2nd hyperpolarizability
     lang: en
+  canonical_conversion:
+    factor: '18250821945902208340462668300686971999480725869471970545299421694111947523603/292697831140337128469554721671294567899036407470703125000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 4
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 10
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -3
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq173
@@ -9800,6 +10737,25 @@ units:
   names:
   - value: atomic unit of permittivity
     lang: en
+  canonical_conversion:
+    factor: '213914163877964163/1922564625651232790893052000'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu4
+    - power: 4
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq71
@@ -9828,6 +10784,17 @@ units:
   names:
   - value: atomic unit of velocity
     lang: en
+  canonical_conversion:
+    factor: '19225646256512327908930520/8788098480384636603'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq12
@@ -9856,6 +10823,13 @@ units:
   names:
   - value: natural unit of energy
     lang: en
+  canonical_conversion:
+    factor: '2046776446992112546032558299/25000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -9883,6 +10857,21 @@ units:
   names:
   - value: natural unit of momentum
     lang: en
+  canonical_conversion:
+    factor: '13654622672276248831/50000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq131
@@ -9910,6 +10899,17 @@ units:
   names:
   - value: natural unit of action in eV s
     lang: en
+  canonical_conversion:
+    factor: '26364295441153909809/250000000000000000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq154
@@ -9936,6 +10936,13 @@ units:
   names:
   - value: natural unit of energy in MeV
     lang: en
+  canonical_conversion:
+    factor: '2046776446992112546032558299/25000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -9963,6 +10970,21 @@ units:
   names:
   - value: natural unit of momentum in MeV/c
     lang: en
+  canonical_conversion:
+    factor: '13654622672276248831/50000000000000000000000000000000000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq131
@@ -10241,6 +11263,13 @@ units:
     lang: en
   - value: quart
     lang: en
+  canonical_conversion:
+    factor: '0.0011365225'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10278,6 +11307,13 @@ units:
     lang: en
   - value: quart
     lang: en
+  canonical_conversion:
+    factor: '0.001101220942715'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10312,6 +11348,13 @@ units:
     lang: en
   - value: quart
     lang: en
+  canonical_conversion:
+    factor: '0.000946352946'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10344,6 +11387,13 @@ units:
   names:
   - value: teaspoon
     lang: en
+  canonical_conversion:
+    factor: '0.00000492892159375'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10379,6 +11429,13 @@ units:
   names:
   - value: tablespoon
     lang: en
+  canonical_conversion:
+    factor: '0.00001478676478125'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10414,6 +11471,13 @@ units:
   names:
   - value: tablespoon (FDA)
     lang: en
+  canonical_conversion:
+    factor: '0.000015'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10448,6 +11512,13 @@ units:
     lang: en
   - value: teaspoon
     lang: en
+  canonical_conversion:
+    factor: '0.000005'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10482,6 +11553,13 @@ units:
     lang: en
   - value: cup
     lang: en
+  canonical_conversion:
+    factor: '0.00024'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10518,6 +11596,13 @@ units:
     lang: en
   - value: ounce
     lang: en
+  canonical_conversion:
+    factor: '0.00003'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -10550,6 +11635,13 @@ units:
     lang: en
   - value: ounce
     lang: en
+  canonical_conversion:
+    factor: '0.028'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -10636,6 +11728,13 @@ units:
     lang: en
   - value: chain
     lang: en
+  canonical_conversion:
+    factor: '79200/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -10675,6 +11774,13 @@ units:
     lang: en
   - value: link
     lang: en
+  canonical_conversion:
+    factor: '792/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -10705,6 +11811,13 @@ units:
     lang: en
   - value: furlong
     lang: en
+  canonical_conversion:
+    factor: '792000/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -10741,6 +11854,13 @@ units:
     lang: en
   - value: mile
     lang: en
+  canonical_conversion:
+    factor: '6336000/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -10778,6 +11898,13 @@ units:
     lang: en
   - value: yard
     lang: en
+  canonical_conversion:
+    factor: '3600/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -10814,6 +11941,13 @@ units:
     lang: en
   - value: foot
     lang: en
+  canonical_conversion:
+    factor: '1200/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -10851,6 +11985,13 @@ units:
     lang: en
   - value: inch
     lang: en
+  canonical_conversion:
+    factor: '100/3937'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -10885,6 +12026,13 @@ units:
     lang: en
   - value: acre
     lang: en
+  canonical_conversion:
+    factor: '62726400000/15499969'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq8
@@ -10919,6 +12067,13 @@ units:
     lang: en
   - value: centimeter of mercury
     lang: en
+  canonical_conversion:
+    factor: '1333.224'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -10952,6 +12107,13 @@ units:
   names:
   - value: centimeter of mercury (0 degC)
     lang: en
+  canonical_conversion:
+    factor: '1333.22'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11037,6 +12199,13 @@ units:
   names:
   - value: centimeter of water (4 degC)
     lang: en
+  canonical_conversion:
+    factor: '98.0638'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11071,6 +12240,13 @@ units:
     lang: en
   - value: centimeter of water
     lang: en
+  canonical_conversion:
+    factor: '98.0665'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11105,6 +12281,13 @@ units:
     lang: en
   - value: inch of water
     lang: en
+  canonical_conversion:
+    factor: '249.0889'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11139,6 +12322,13 @@ units:
   names:
   - value: inch of water (39.2 degF)
     lang: en
+  canonical_conversion:
+    factor: '249.082'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11169,6 +12359,13 @@ units:
   names:
   - value: inch of water (60 degF)
     lang: en
+  canonical_conversion:
+    factor: '248.84'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11203,6 +12400,13 @@ units:
     lang: en
   - value: foot of water
     lang: en
+  canonical_conversion:
+    factor: '2989.067'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11237,6 +12441,13 @@ units:
   names:
   - value: foot of water (39.2 degF)
     lang: en
+  canonical_conversion:
+    factor: '2988.98'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11267,6 +12478,13 @@ units:
   names:
   - value: inch of mercury (32 degF)
     lang: en
+  canonical_conversion:
+    factor: '3386.38'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11312,6 +12530,13 @@ units:
   names:
   - value: inch of mercury (60 degF)
     lang: en
+  canonical_conversion:
+    factor: '3376.85'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11361,6 +12586,13 @@ units:
     lang: en
   - value: inch of mercury
     lang: en
+  canonical_conversion:
+    factor: '3386.389'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11470,6 +12702,13 @@ units:
     lang: en
   - value: foot of mercury
     lang: en
+  canonical_conversion:
+    factor: '40636.66'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu12
   quantity_references:
   - type: nist
     id: NISTq15
@@ -11515,6 +12754,13 @@ units:
   names:
   - value: therm (US)
     lang: en
+  canonical_conversion:
+    factor: '105480400'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -11597,6 +12843,13 @@ units:
     lang: en
   - value: British thermal unit
     lang: en
+  canonical_conversion:
+    factor: '1055.05585262'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq19
@@ -11627,6 +12880,13 @@ units:
   names:
   - value: British thermal unit (mean)
     lang: en
+  canonical_conversion:
+    factor: '1055.87'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq19
@@ -11657,6 +12917,13 @@ units:
   names:
   - value: British thermal unit (39 degF)
     lang: en
+  canonical_conversion:
+    factor: '1059.67'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq19
@@ -11683,6 +12950,13 @@ units:
   names:
   - value: British thermal unit (59 degF)
     lang: en
+  canonical_conversion:
+    factor: '1054.80'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq19
@@ -11709,6 +12983,13 @@ units:
   names:
   - value: British thermal unit (60 degF)
     lang: en
+  canonical_conversion:
+    factor: '1054.68'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq19
@@ -11741,6 +13022,13 @@ units:
     lang: en
   - value: year
     lang: en
+  canonical_conversion:
+    factor: '31556930'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -11778,6 +13066,13 @@ units:
     lang: en
   - value: year
     lang: en
+  canonical_conversion:
+    factor: '31558150'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -11812,6 +13107,13 @@ units:
     lang: en
   - value: day
     lang: en
+  canonical_conversion:
+    factor: '86164.09'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -11846,6 +13148,13 @@ units:
     lang: en
   - value: hour
     lang: en
+  canonical_conversion:
+    factor: '3590.170'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -11880,6 +13189,13 @@ units:
     lang: en
   - value: minute
     lang: en
+  canonical_conversion:
+    factor: '59.83617'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -11914,6 +13230,13 @@ units:
     lang: en
   - value: second
     lang: en
+  canonical_conversion:
+    factor: '0.9972696'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -11942,6 +13265,13 @@ units:
   names:
   - value: point (printer's)
     lang: en
+  canonical_conversion:
+    factor: '0.0003514598'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -11975,6 +13305,13 @@ units:
   names:
   - value: shake
     lang: en
+  canonical_conversion:
+    factor: '0.00000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq3
@@ -12007,6 +13344,17 @@ units:
   names:
   - value: denier
     lang: en
+  canonical_conversion:
+    factor: '1/9000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq176
@@ -12044,6 +13392,13 @@ units:
     lang: en
   - value: mil
     lang: en
+  canonical_conversion:
+    factor: '0.00098174770424681038701957605727'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu9
   quantity_references:
   - type: nist
     id: NISTq9
@@ -12076,6 +13431,13 @@ units:
     lang: en
   - value: pound mole
     lang: en
+  canonical_conversion:
+    factor: '453.59237'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu6
   quantity_references:
   - type: nist
     id: NISTq6
@@ -12110,6 +13472,13 @@ units:
     lang: en
   - value: ton
     lang: en
+  canonical_conversion:
+    factor: '52752792631/15000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
   quantity_references:
   - type: nist
     id: NISTq20
@@ -12142,6 +13511,9 @@ units:
   names:
   - value: bit
     lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units: []
   quantity_references:
   - type: nist
     id: NISTq177
@@ -12177,6 +13549,9 @@ units:
   names:
   - value: byte
     lang: en
+  canonical_conversion:
+    factor: '8'
+    root_units: []
   quantity_references:
   - type: nist
     id: NISTq177
@@ -12212,6 +13587,13 @@ units:
   names:
   - value: peck
     lang: en
+  canonical_conversion:
+    factor: '0.00880976754172'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -12244,6 +13626,13 @@ units:
   names:
   - value: minim
     lang: en
+  canonical_conversion:
+    factor: '0.000000061611519921875'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -12278,6 +13667,13 @@ units:
     lang: en
   - value: cup
     lang: en
+  canonical_conversion:
+    factor: '0.0002365882365'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -12317,6 +13713,13 @@ units:
     lang: en
   - value: dram
     lang: en
+  canonical_conversion:
+    factor: '0.0000036966911953125'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -12351,6 +13754,13 @@ units:
     lang: en
   - value: gill
     lang: en
+  canonical_conversion:
+    factor: '0.00011829411825'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -12390,6 +13800,13 @@ units:
     lang: en
   - value: gill
     lang: en
+  canonical_conversion:
+    factor: '0.0001420653125'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq10
@@ -12956,6 +14373,13 @@ units:
   names:
   - value: light week
     lang: en
+  canonical_conversion:
+    factor: '181314488352000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -12982,6 +14406,13 @@ units:
   names:
   - value: light hour
     lang: en
+  canonical_conversion:
+    factor: '1079252848800'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -13008,6 +14439,13 @@ units:
   names:
   - value: light minute
     lang: en
+  canonical_conversion:
+    factor: '17987547480'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -13034,6 +14472,13 @@ units:
   names:
   - value: light second
     lang: en
+  canonical_conversion:
+    factor: '299792458'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -13198,6 +14643,9 @@ units:
     lang: en
   - value: percent relative humidity
     lang: en
+  canonical_conversion:
+    factor: '0.01'
+    root_units: []
   quantity_references:
   - type: nist
     id: NISTq199
@@ -13290,6 +14738,9 @@ units:
   names:
   - value: erlang
     lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units: []
   quantity_references:
   - type: nist
     id: NISTq201
@@ -13322,6 +14773,13 @@ units:
   names:
   - value: baud
     lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq202
@@ -13355,6 +14813,9 @@ units:
   names:
   - value: shannon
     lang: en
+  canonical_conversion:
+    factor: '0.6931471805599453094172321214'
+    root_units: []
   quantity_references:
   - type: nist
     id: NISTq203
@@ -13385,6 +14846,9 @@ units:
   names:
   - value: hartley
     lang: en
+  canonical_conversion:
+    factor: '2.302585092994045684017991454'
+    root_units: []
   quantity_references:
   - type: nist
     id: NISTq203
@@ -13465,6 +14929,13 @@ units:
   names:
   - value: ångström
     lang: en
+  canonical_conversion:
+    factor: '0.0000000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq1
@@ -13726,6 +15197,9 @@ units:
   names:
   - value: parts per million
     lang: en
+  canonical_conversion:
+    factor: '0.000001'
+    root_units: []
   quantity_references:
   - type: nist
     id: NISTq186
@@ -13827,6 +15301,13 @@ units:
   names:
   - value: are
     lang: en
+  canonical_conversion:
+    factor: '100'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq8
@@ -13864,6 +15345,13 @@ units:
   names:
   - value: barn
     lang: en
+  canonical_conversion:
+    factor: '0.0000000000000000000000000001'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq8
@@ -13899,6 +15387,13 @@ units:
     lang: en
   - value: hectare
     lang: fr
+  canonical_conversion:
+    factor: '10000'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq8
@@ -14028,6 +15523,13 @@ units:
     lang: en
   - value: EMU of current
     lang: en
+  canonical_conversion:
+    factor: '10'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
   quantity_references:
   - type: nist
     id: NISTq4
@@ -14058,6 +15560,13 @@ units:
   names:
   - value: abcoulomb
     lang: en
+  canonical_conversion:
+    factor: '10'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu15
   quantity_references:
   - type: nist
     id: NISTq22
@@ -14093,6 +15602,13 @@ units:
     lang: en
   - value: EMU of capacitance
     lang: en
+  canonical_conversion:
+    factor: '1000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu17
   quantity_references:
   - type: nist
     id: NISTq27
@@ -14233,6 +15749,13 @@ units:
     lang: en
   - value: EMU of inductance
     lang: en
+  canonical_conversion:
+    factor: '0.000000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu22
   quantity_references:
   - type: nist
     id: NISTq32
@@ -14263,6 +15786,13 @@ units:
   names:
   - value: abmho
     lang: en
+  canonical_conversion:
+    factor: '1000000000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu19
   quantity_references:
   - type: nist
     id: NISTq29
@@ -14291,6 +15821,13 @@ units:
     lang: en
   - value: EMU of resistance
     lang: en
+  canonical_conversion:
+    factor: '0.000000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu18
   quantity_references:
   - type: nist
     id: NISTq28
@@ -14323,6 +15860,13 @@ units:
     lang: en
   - value: EMU of electric potential
     lang: en
+  canonical_conversion:
+    factor: '0.00000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu16
   quantity_references:
   - type: nist
     id: NISTq24
@@ -14494,6 +16038,13 @@ units:
   names:
   - value: maxwell
     lang: en
+  canonical_conversion:
+    factor: '0.00000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu20
   quantity_references:
   - type: nist
     id: NISTq30
@@ -14761,6 +16312,13 @@ units:
     lang: en
   - value: calorie
     lang: en
+  canonical_conversion:
+    factor: '4.1868'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -14802,6 +16360,9 @@ units:
   names:
   - value: one
     lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units: []
   quantity_references:
   - type: nist
     id: NISTq111
@@ -14855,6 +16416,13 @@ units:
   names:
   - value: erg
     lang: en
+  canonical_conversion:
+    factor: '0.0000001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   quantity_references:
   - type: nist
     id: NISTq17
@@ -14899,6 +16467,13 @@ units:
   names:
   - value: kilocalorie_IT
     lang: en
+  canonical_conversion:
+    factor: '4186.8'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   prefixed: true
   quantity_references:
   - type: nist
@@ -14937,6 +16512,13 @@ units:
   names:
   - value: kilocalorie_th
     lang: en
+  canonical_conversion:
+    factor: '4184'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   prefixed: true
   quantity_references:
   - type: nist
@@ -14975,6 +16557,13 @@ units:
     lang: en
   - value: kilocalorie
     lang: en
+  canonical_conversion:
+    factor: '4190.02'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
   prefixed: true
   quantity_references:
   - type: nist
@@ -15345,6 +16934,13 @@ units:
   names:
   - value: dyne
     lang: en
+  canonical_conversion:
+    factor: '0.00001'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu11
   quantity_references:
   - type: nist
     id: NISTq13
@@ -15743,6 +17339,17 @@ units:
   names:
   - value: phot
     lang: en
+  canonical_conversion:
+    factor: '10000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq47
@@ -15784,6 +17391,13 @@ units:
     lang: en
   - value: grain
     lang: en
+  canonical_conversion:
+    factor: '0.00006479891'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -15825,6 +17439,13 @@ units:
     lang: en
   - value: tonne
     lang: fr
+  canonical_conversion:
+    factor: '1000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
   quantity_references:
   - type: nist
     id: NISTq2
@@ -16417,6 +18038,13 @@ units:
   names:
   - value: curie
     lang: en
+  canonical_conversion:
+    factor: '37000000000'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
   quantity_references:
   - type: nist
     id: NISTq35
@@ -16454,6 +18082,13 @@ units:
   names:
   - value: rad (absorbed dose)
     lang: en
+  canonical_conversion:
+    factor: '0.01'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu28
   quantity_references:
   - type: nist
     id: NISTq36
