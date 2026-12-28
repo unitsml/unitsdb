@@ -119,7 +119,7 @@ definitions:
     properties:
       type:
         type: string
-        enum: ["nist", "unitsml", "ucum", "si-digital-framework"]
+        enum: ["nist", "unitsml", "ucum", "si-digital-framework", "iec-62720"]
         description: "Type of identifier system"
       id:
         type: string
