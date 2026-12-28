@@ -1,5 +1,16 @@
 = UnitsDB release notes
 
+== Unreleased — iec-62720-identifiers branch
+
+258 units carry an `iec-62720` identifier — the IEC 62720 (IEC CDD) units
+dictionary IRDI (`0112/2///62720#UAA000`) — matched by the CDD preferred
+name (with US/UK spelling normalisation), plus a curated set of CDD variant
+records (the US survey foot/mile/rod/fathom/acre-foot, the water and
+mercury pressure variants, the ton/calorie/BTU/horsepower variants and the
+decibel-watt/volt units). The identifier type is added to the units schema.
+The CDD Float64ConversionFrom factors already back the #191
+canonical_conversion data (unitsml/unitsdb#194).
+
 == Unreleased — logarithmic-conversion branch
 
 Schema 2.3.0 adds `logarithmic_conversion` to the unit record: the level L in
