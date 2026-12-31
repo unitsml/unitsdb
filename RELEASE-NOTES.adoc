@@ -1,5 +1,36 @@
 = UnitsDB release notes
 
+== Unreleased — iec-62720-import branch
+
+Imports the named IEC 62720 (IEC CDD) units that UnitsDB did not have, with
+each CDD Float64ConversionFrom imported as such (exact factor, root units
+from the SI digital framework target):
+
+- 39 new units (487 units total, 347 mapped to CDD): barrel (US liquid),
+  barrel (US dry), gallon (US dry), bushel (UK), peck (UK), acre-foot
+  (international), chain (international), furlong (international),
+  calorie (mean, 15 °C, 20 °C), quad, langley, clo, mho, dioptre, unit
+  pole, perm (0 °C, 23 °C), ounce (avoirdupois)-force, quarter (UK),
+  pfund, ton, assay (US), cord, freight ton, ton, register, Momme
+  (pearl), Momme (textile), Hefner-Kerze, international candle, month,
+  common year, enzyme unit, octet, conventional metre of water, metre of
+  mercury, French gauge, Charrière gauge and big point.
+- New dimensions `d:thermal_insulance` and `d:vapor_permeability`; new
+  quantities `q:thermal_insulance`, `q:vapor_permeability`,
+  `q:radiant_exposure` and `q:optical_power`.
+- The CDD corpus was checked for further named units: prefixed forms,
+  powers/reciprocals and compound units (metre per second, kilogram per
+  cubic metre, ...) are composed by UnitsML and are not separate units.
+  CDD defects kept out of the register: pica's SI conversion is 1000x too
+  small (the CDD-target conversion 0.0254/6 matches `pica_computer`);
+  dram (US) prints 0.001771745 kg (avoirdupois dram is 0.0017718451953125
+  kg); kcmil prints 5.067e-13 m² (it is 1000 circular mils = 5.067e-7 m²);
+  octet's SI target gives 8 bits while its byte target gives 1 byte.
+  Dimensionless index/convention entries (Mach, SPF, spin quantum number,
+  failures in time, cycles, pixel, nat, percent volume) and
+  standard-condition volume labels (standard/normalised cubic metre and
+  foot) are not imported.
+
 == Unreleased — iec-62720-completion branch
 
 Completes the IEC 62720 (IEC CDD) mapping of unitsml/unitsdb#194 after a

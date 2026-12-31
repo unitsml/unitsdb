@@ -1872,3 +1872,32 @@ dimensions:
   - value: currency
     lang: en
   short: currency
+- identifiers:
+  - type: unitsml
+    id: d:thermal_insulance
+  mass:
+    power: -1
+    symbol: M
+  names:
+  - value: thermal insulance
+    lang: en
+  short: thermal_insulance
+  thermodynamic_temperature:
+    power: 1
+    symbol: Theta
+  time:
+    power: 3
+    symbol: T
+- identifiers:
+  - type: unitsml
+    id: d:vapor_permeability
+  length:
+    power: -1
+    symbol: L
+  names:
+  - value: vapor permeability
+    lang: en
+  short: vapor_permeability
+  time:
+    power: 1
+    symbol: T

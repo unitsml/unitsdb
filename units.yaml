@@ -20803,3 +20803,1445 @@ units:
     html: "dB&micro;V"
     id: dBuV
     mathml: "<mi mathvariant='normal'>dBμV</mi>"
+- identifiers:
+  - type: unitsml
+    id: u:us_liquid_barrel
+  - type: iec-62720
+    id: 0112/2///62720#UAA329
+  names:
+  - value: barrel (US liquid)
+    lang: en
+  canonical_conversion:
+    factor: '0.119240471196'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: us_liquid_barrel
+  symbols:
+  - latex: \ensuremath{\mathrm{bbl\ (US\ liq.)}}
+    unicode: bbl (US liq.)
+    ascii: bbl (US liq.)
+    html: bbl (US liq.)
+    id: bbl (US liq.)
+    mathml: <mi mathvariant='normal'>bbl (US liq.)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:uk_bushel
+  - type: iec-62720
+    id: 0112/2///62720#UAA344
+  names:
+  - value: bushel (UK)
+    lang: en
+  canonical_conversion:
+    factor: '0.03636872'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: uk_bushel
+  symbols:
+  - latex: \ensuremath{\mathrm{bu\ (UK)}}
+    unicode: bu (UK)
+    ascii: bu (UK)
+    html: bu (UK)
+    id: bu (UK)
+    mathml: <mi mathvariant='normal'>bu (UK)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:mean_calorie
+  - type: iec-62720
+    id: 0112/2///62720#UAA360
+  names:
+  - value: calorie (mean)
+    lang: en
+  canonical_conversion:
+    factor: '4.19002'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq17
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: mean_calorie
+  symbols:
+  - latex: \ensuremath{\mathrm{cal}}
+    unicode: cal
+    ascii: cal
+    html: cal
+    id: cal_mean
+    mathml: <mi mathvariant='normal'>cal</mi>
+- identifiers:
+  - type: unitsml
+    id: u:international_chain
+  - type: iec-62720
+    id: 0112/2///62720#UAA372
+  names:
+  - value: chain (international)
+    lang: en
+  - value: international chain
+    lang: en
+  canonical_conversion:
+    factor: '20.1168'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: international_chain
+  symbols:
+  - latex: \ensuremath{\mathrm{ch}}
+    unicode: ch
+    ascii: ch
+    html: ch
+    id: ch_intl
+    mathml: <mi mathvariant='normal'>ch</mi>
+- identifiers:
+  - type: unitsml
+    id: u:clo
+  - type: iec-62720
+    id: 0112/2///62720#UAA374
+  names:
+  - value: clo
+    lang: en
+  canonical_conversion:
+    factor: '0.155'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu5
+  quantity_references:
+  - type: unitsml
+    id: q:thermal_insulance
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: clo
+  symbols:
+  - latex: \ensuremath{\mathrm{clo}}
+    unicode: clo
+    ascii: clo
+    html: clo
+    id: clo
+    mathml: <mi mathvariant='normal'>clo</mi>
+- identifiers:
+  - type: unitsml
+    id: u:month
+  - type: iec-62720
+    id: 0112/2///62720#UAA880
+  names:
+  - value: month
+    lang: en
+  canonical_conversion:
+    factor: '2592000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq3
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_acceptable
+  root: true
+  short: month
+  symbols:
+  - latex: \ensuremath{\mathrm{mo}}
+    unicode: mo
+    ascii: mo
+    html: mo
+    id: mo
+    mathml: <mi mathvariant='normal'>mo</mi>
+- identifiers:
+  - type: unitsml
+    id: u:ounce_force
+  - type: iec-62720
+    id: 0112/2///62720#UAA926
+  names:
+  - value: ounce (avoirdupois)-force
+    lang: en
+  canonical_conversion:
+    factor: '0.2780139'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq13
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: ounce_force
+  symbols:
+  - latex: \ensuremath{\mathrm{ozf}}
+    unicode: ozf
+    ascii: ozf
+    html: ozf
+    id: ozf
+    mathml: <mi mathvariant='normal'>ozf</mi>
+- identifiers:
+  - type: unitsml
+    id: u:uk_peck
+  - type: iec-62720
+    id: 0112/2///62720#UAA939
+  names:
+  - value: peck (UK)
+    lang: en
+  canonical_conversion:
+    factor: '0.00909218'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: uk_peck
+  symbols:
+  - latex: \ensuremath{\mathrm{pk\ (UK)}}
+    unicode: pk (UK)
+    ascii: pk (UK)
+    html: pk (UK)
+    id: pk (UK)
+    mathml: <mi mathvariant='normal'>pk (UK)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:freight_ton
+  - type: iec-62720
+    id: 0112/2///62720#UAB011
+  names:
+  - value: freight ton
+    lang: en
+  - value: ton (US shipping)
+    lang: en
+  canonical_conversion:
+    factor: '1.13267386368'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: freight_ton
+  symbols:
+  - latex: \ensuremath{\mathrm{ton\ (freight)}}
+    unicode: ton (freight)
+    ascii: ton (freight)
+    html: ton (freight)
+    id: ton (freight)
+    mathml: <mi mathvariant='normal'>ton (freight)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:common_year
+  - type: iec-62720
+    id: 0112/2///62720#UAB025
+  names:
+  - value: common year
+    lang: en
+  canonical_conversion:
+    factor: '31536000'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq3
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_acceptable
+  root: true
+  short: common_year
+  symbols:
+  - latex: \ensuremath{\mathrm{y\ (365\ days)}}
+    unicode: y (365 days)
+    ascii: y (365 days)
+    html: y (365 days)
+    id: y (365 days)
+    mathml: <mi mathvariant='normal'>y (365 days)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:us_dry_barrel
+  - type: iec-62720
+    id: 0112/2///62720#UAB117
+  names:
+  - value: barrel (US dry)
+    lang: en
+  canonical_conversion:
+    factor: '0.115628198985075'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: us_dry_barrel
+  symbols:
+  - latex: \ensuremath{\mathrm{bbl\ (US\ dry)}}
+    unicode: bbl (US dry)
+    ascii: bbl (US dry)
+    html: bbl (US dry)
+    id: bbl (US dry)
+    mathml: <mi mathvariant='normal'>bbl (US dry)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:us_dry_gallon
+  - type: iec-62720
+    id: 0112/2///62720#UAB118
+  names:
+  - value: gallon (US dry)
+    lang: en
+  canonical_conversion:
+    factor: '0.00440488377086'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: us_dry_gallon
+  symbols:
+  - latex: \ensuremath{\mathrm{gal\ (US\ dry)}}
+    unicode: gal (US dry)
+    ascii: gal (US dry)
+    html: gal (US dry)
+    id: gal (US dry)
+    mathml: <mi mathvariant='normal'>gal (US dry)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:calorie_15c
+  - type: iec-62720
+    id: 0112/2///62720#UAB139
+  names:
+  - value: calorie (15 °C)
+    lang: en
+  canonical_conversion:
+    factor: '4.1858'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq17
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: calorie_15c
+  symbols:
+  - id: cal15
+    latex: \ensuremath{\mathrm{cal_{15}}}
+    unicode: cal₁₅
+    ascii: cal15
+    html: cal<sub>15</sub>
+    mathml: <msub><mrow><mi mathvariant='normal'>cal</mi></mrow><mrow><mn>15</mn></mrow></msub>
+- identifiers:
+  - type: unitsml
+    id: u:mho
+  - type: iec-62720
+    id: 0112/2///62720#UAB200
+  names:
+  - value: mho
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu4
+  quantity_references:
+  - type: nist
+    id: NISTq29
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: SI_derived_special
+  root: true
+  short: mho
+  symbols:
+  - latex: \ensuremath{\mathrm{mho}}
+    unicode: mho
+    ascii: mho
+    html: mho
+    id: mho
+    mathml: <mi mathvariant='normal'>mho</mi>
+- identifiers:
+  - type: unitsml
+    id: u:uk_quarter
+  - type: iec-62720
+    id: 0112/2///62720#UAB202
+  names:
+  - value: quarter (UK)
+    lang: en
+  canonical_conversion:
+    factor: '12.70058636'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+  quantity_references:
+  - type: nist
+    id: NISTq2
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: uk_quarter
+  symbols:
+  - latex: \ensuremath{\mathrm{qr\ (UK)}}
+    unicode: qr (UK)
+    ascii: qr (UK)
+    html: qr (UK)
+    id: qr (UK)
+    mathml: <mi mathvariant='normal'>qr (UK)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:international_furlong
+  - type: iec-62720
+    id: 0112/2///62720#UAB204
+  names:
+  - value: furlong (international)
+    lang: en
+  canonical_conversion:
+    factor: '201.168'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: international_furlong
+  symbols:
+  - latex: \ensuremath{\mathrm{fur}}
+    unicode: fur
+    ascii: fur
+    html: fur
+    id: fur_intl
+    mathml: <mi mathvariant='normal'>fur</mi>
+- identifiers:
+  - type: unitsml
+    id: u:unit_pole
+  - type: iec-62720
+    id: 0112/2///62720#UAB214
+  names:
+  - value: unit pole
+    lang: en
+  canonical_conversion:
+    factor: '0.0000001256637'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu4
+  quantity_references:
+  - type: nist
+    id: NISTq30
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: unit_pole
+  symbols:
+  - latex: \ensuremath{\mathrm{unit\ pole}}
+    unicode: unit pole
+    ascii: unit pole
+    html: unit pole
+    id: unit pole
+    mathml: <mi mathvariant='normal'>unit pole</mi>
+- identifiers:
+  - type: unitsml
+    id: u:calorie_20c
+  - type: iec-62720
+    id: 0112/2///62720#UAB219
+  names:
+  - value: calorie (20 °C)
+    lang: en
+  canonical_conversion:
+    factor: '4.1819'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq17
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: calorie_20c
+  symbols:
+  - id: cal20
+    latex: \ensuremath{\mathrm{cal_{20}}}
+    unicode: cal₂₀
+    ascii: cal20
+    html: cal<sub>20</sub>
+    mathml: <msub><mrow><mi mathvariant='normal'>cal</mi></mrow><mrow><mn>20</mn></mrow></msub>
+- identifiers:
+  - type: unitsml
+    id: u:quad
+  - type: iec-62720
+    id: 0112/2///62720#UAB221
+  names:
+  - value: quad
+    lang: en
+  canonical_conversion:
+    factor: '1055056000000000000'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq17
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: quad
+  symbols:
+  - latex: \ensuremath{\mathrm{quad}}
+    unicode: quad
+    ascii: quad
+    html: quad
+    id: quad
+    mathml: <mi mathvariant='normal'>quad</mi>
+- identifiers:
+  - type: unitsml
+    id: u:us_assay_ton
+  - type: iec-62720
+    id: 0112/2///62720#UAB234
+  names:
+  - value: ton, assay (US)
+    lang: en
+  - value: assay ton
+    lang: en
+  canonical_conversion:
+    factor: '0.02916667'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+  quantity_references:
+  - type: nist
+    id: NISTq2
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: us_assay_ton
+  symbols:
+  - latex: \ensuremath{\mathrm{AT}}
+    unicode: AT
+    ascii: AT
+    html: AT
+    id: AT
+    mathml: <mi mathvariant='normal'>AT</mi>
+- identifiers:
+  - type: unitsml
+    id: u:cord
+  - type: iec-62720
+    id: 0112/2///62720#UAB289
+  names:
+  - value: cord
+    lang: en
+  canonical_conversion:
+    factor: '3.624556363776'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: cord
+  symbols:
+  - latex: \ensuremath{\mathrm{cord}}
+    unicode: cord
+    ascii: cord
+    html: cord
+    id: cord
+    mathml: <mi mathvariant='normal'>cord</mi>
+- identifiers:
+  - type: unitsml
+    id: u:register_ton
+  - type: iec-62720
+    id: 0112/2///62720#UAB291
+  names:
+  - value: ton, register
+    lang: en
+  canonical_conversion:
+    factor: '2.8316846592'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: register_ton
+  symbols:
+  - latex: \ensuremath{\mathrm{RT}}
+    unicode: RT
+    ascii: RT
+    html: RT
+    id: RT
+    mathml: <mi mathvariant='normal'>RT</mi>
+- identifiers:
+  - type: unitsml
+    id: u:perm_0c
+  - type: iec-62720
+    id: 0112/2///62720#UAB294
+  names:
+  - value: perm (0 °C)
+    lang: en
+  canonical_conversion:
+    factor: '0.0000000000572135'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: unitsml
+    id: q:vapor_permeability
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: perm_0c
+  symbols:
+  - latex: \ensuremath{\mathrm{perm\ (0\ °C)}}
+    unicode: perm (0 °C)
+    ascii: perm (0 °C)
+    html: perm (0 °C)
+    id: perm_0degC
+    mathml: <mi mathvariant='normal'>perm (0 °C)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:perm_23c
+  - type: iec-62720
+    id: 0112/2///62720#UAB295
+  names:
+  - value: perm (23 °C)
+    lang: en
+  canonical_conversion:
+    factor: '0.0000000000574525'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: unitsml
+    id: q:vapor_permeability
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: perm_23c
+  symbols:
+  - latex: \ensuremath{\mathrm{perm\ (23\ °C)}}
+    unicode: perm (23 °C)
+    ascii: perm (23 °C)
+    html: perm (23 °C)
+    id: perm_23degC
+    mathml: <mi mathvariant='normal'>perm (23 °C)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:langley
+  - type: iec-62720
+    id: 0112/2///62720#UAB296
+  names:
+  - value: langley
+    lang: en
+  canonical_conversion:
+    factor: '41840'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: unitsml
+    id: q:radiant_exposure
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: langley
+  symbols:
+  - latex: \ensuremath{\mathrm{Ly}}
+    unicode: Ly
+    ascii: Ly
+    html: Ly
+    id: Ly
+    mathml: <mi mathvariant='normal'>Ly</mi>
+- identifiers:
+  - type: unitsml
+    id: u:octet
+  - type: iec-62720
+    id: 0112/2///62720#UAB341
+  names:
+  - value: octet
+    lang: en
+  canonical_conversion:
+    factor: '8'
+    root_units: []
+  quantity_references:
+  - type: nist
+    id: NISTq177
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: discrete
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: octet
+  symbols:
+  - latex: \ensuremath{\mathrm{o}}
+    unicode: o
+    ascii: o
+    html: o
+    id: o
+    mathml: <mi mathvariant='normal'>o</mi>
+- identifiers:
+  - type: unitsml
+    id: u:metre_water
+  - type: iec-62720
+    id: 0112/2///62720#UAB362
+  names:
+  - value: conventional metre of water
+    lang: en
+  - value: metre of water, conventional
+    lang: en
+  canonical_conversion:
+    factor: '9806.65'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq15
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: metre_water
+  symbols:
+  - id: mH_2O
+    latex: \ensuremath{\mathrm{mH_{2}O}}
+    unicode: mH₂O
+    ascii: mH_2O
+    html: mH<sub>2</sub>O
+    mathml: <mrow><mi mathvariant='normal'>m</mi><msub><mi mathvariant='normal'>H</mi><mn>2</mn></msub><mi mathvariant='normal'>O</mi></mrow>
+- identifiers:
+  - type: unitsml
+    id: u:dioptre
+  - type: iec-62720
+    id: 0112/2///62720#UAB371
+  names:
+  - value: dioptre
+    lang: en
+  canonical_conversion:
+    factor: '1'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: unitsml
+    id: q:optical_power
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: dioptre
+  symbols:
+  - latex: \ensuremath{\mathrm{dpt}}
+    unicode: dpt
+    ascii: dpt
+    html: dpt
+    id: dpt
+    mathml: <mi mathvariant='normal'>dpt</mi>
+- identifiers:
+  - type: unitsml
+    id: u:french_gauge
+  - type: iec-62720
+    id: 0112/2///62720#UAB377
+  names:
+  - value: French gauge
+    lang: en
+  canonical_conversion:
+    factor: 1/3000
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: french_gauge
+  symbols:
+  - latex: \ensuremath{\mathrm{Fg}}
+    unicode: Fg
+    ascii: Fg
+    html: Fg
+    id: Fg
+    mathml: <mi mathvariant='normal'>Fg</mi>
+- identifiers:
+  - type: unitsml
+    id: u:big_point
+  - type: iec-62720
+    id: 0112/2///62720#UAB379
+  names:
+  - value: big point
+    lang: en
+  - value: Johnson point
+    lang: en
+  canonical_conversion:
+    factor: 10541/3000000
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: big_point
+  symbols:
+  - latex: \ensuremath{\mathrm{bp}}
+    unicode: bp
+    ascii: bp
+    html: bp
+    id: bp
+    mathml: <mi mathvariant='normal'>bp</mi>
+- identifiers:
+  - type: unitsml
+    id: u:charriere_gauge
+  - type: iec-62720
+    id: 0112/2///62720#UAB382
+  names:
+  - value: Charrière gauge
+    lang: en
+  canonical_conversion:
+    factor: 1/3000
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq1
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: charriere_gauge
+  symbols:
+  - latex: \ensuremath{\mathrm{Ch}}
+    unicode: Ch
+    ascii: Ch
+    html: Ch
+    id: Ch
+    mathml: <mi mathvariant='normal'>Ch</mi>
+- identifiers:
+  - type: unitsml
+    id: u:pfund
+  - type: iec-62720
+    id: 0112/2///62720#UAB387
+  names:
+  - value: pfund
+    lang: en
+  canonical_conversion:
+    factor: '0.5'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+  quantity_references:
+  - type: nist
+    id: NISTq2
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: pfund
+  symbols:
+  - latex: \ensuremath{\mathrm{pfd}}
+    unicode: pfd
+    ascii: pfd
+    html: pfd
+    id: pfd
+    mathml: <mi mathvariant='normal'>pfd</mi>
+- identifiers:
+  - type: unitsml
+    id: u:hefner_kerze
+  - type: iec-62720
+    id: 0112/2///62720#UAB439
+  names:
+  - value: Hefner-Kerze
+    lang: en
+  canonical_conversion:
+    factor: '0.903'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+  quantity_references:
+  - type: nist
+    id: NISTq7
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: hefner_kerze
+  symbols:
+  - latex: \ensuremath{\mathrm{HK}}
+    unicode: HK
+    ascii: HK
+    html: HK
+    id: HK
+    mathml: <mi mathvariant='normal'>HK</mi>
+- identifiers:
+  - type: unitsml
+    id: u:international_candle
+  - type: iec-62720
+    id: 0112/2///62720#UAB440
+  names:
+  - value: international candle
+    lang: en
+  canonical_conversion:
+    factor: '1.019'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu7
+  quantity_references:
+  - type: nist
+    id: NISTq7
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: international_candle
+  symbols:
+  - latex: \ensuremath{\mathrm{IK}}
+    unicode: IK
+    ascii: IK
+    html: IK
+    id: IK
+    mathml: <mi mathvariant='normal'>IK</mi>
+- identifiers:
+  - type: unitsml
+    id: u:momme_pearl
+  - type: iec-62720
+    id: 0112/2///62720#UAB598
+  names:
+  - value: Momme (pearl)
+    lang: en
+  canonical_conversion:
+    factor: '0.00375'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+  quantity_references:
+  - type: nist
+    id: NISTq2
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: momme_pearl
+  symbols:
+  - latex: \ensuremath{\mathrm{momme\ (pearl)}}
+    unicode: momme (pearl)
+    ascii: momme (pearl)
+    html: momme (pearl)
+    id: momme (pearl)
+    mathml: <mi mathvariant='normal'>momme (pearl)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:momme_textile
+  - type: iec-62720
+    id: 0112/2///62720#UAB599
+  names:
+  - value: Momme (textile)
+    lang: en
+  canonical_conversion:
+    factor: '0.00434'
+    root_units:
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+  quantity_references:
+  - type: nist
+    id: NISTq31
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: momme_textile
+  symbols:
+  - latex: \ensuremath{\mathrm{momme\ (textile)}}
+    unicode: momme (textile)
+    ascii: momme (textile)
+    html: momme (textile)
+    id: momme (textile)
+    mathml: <mi mathvariant='normal'>momme (textile)</mi>
+- identifiers:
+  - type: unitsml
+    id: u:enzyme_unit
+  - type: iec-62720
+    id: 0112/2///62720#UAB600
+  names:
+  - value: enzyme unit
+    lang: en
+  canonical_conversion:
+    factor: 1/60000000
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu6
+  quantity_references:
+  - type: nist
+    id: NISTq44
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: enzyme_unit
+  symbols:
+  - latex: \ensuremath{\mathrm{U}}
+    unicode: U
+    ascii: U
+    html: U
+    id: U
+    mathml: <mi mathvariant='normal'>U</mi>
+- identifiers:
+  - type: unitsml
+    id: u:international_acre_foot
+  - type: iec-62720
+    id: 0112/2///62720#UAD948
+  names:
+  - value: acre-foot (international)
+    lang: en
+  - value: international acre-foot
+    lang: en
+  canonical_conversion:
+    factor: '1233.48183754752'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: international_acre_foot
+  symbols:
+  - latex: \ensuremath{\mathrm{acre-ft}}
+    unicode: acre-ft
+    ascii: acre-ft
+    html: acre-ft
+    id: acre_ft
+    mathml: <mi mathvariant='normal'>acre-ft</mi>
+- identifiers:
+  - type: unitsml
+    id: u:metre_mercury
+  - type: iec-62720
+    id: 0112/2///62720#UAE135
+  names:
+  - value: metre of mercury
+    lang: en
+  canonical_conversion:
+    factor: '133322.4'
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq15
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_acceptable
+  root: true
+  short: metre_mercury
+  symbols:
+  - latex: \ensuremath{\mathrm{mHg}}
+    unicode: mHg
+    ascii: mHg
+    html: mHg
+    id: mHg
+    mathml: <mi mathvariant='normal'>mHg</mi>
