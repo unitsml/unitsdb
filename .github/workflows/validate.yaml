@@ -57,6 +57,9 @@ jobs:
       - name: Validate symbols
         run: unitsdb validate symbols --database=.
 
+      - name: Validate IEC 62720 identifiers
+        run: ruby scripts/check_iec62720.rb
+
       - name: Name coverage report is current
         run: |
           ruby scripts/name_coverage.rb

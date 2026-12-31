@@ -1,5 +1,32 @@
 = UnitsDB release notes
 
+== Unreleased — iec-62720-completion branch
+
+Completes the IEC 62720 (IEC CDD) mapping of unitsml/unitsdb#194 after a
+full cross-check of the register against the openCDD corpus:
+
+- 51 more units carry an `iec-62720` IRDI (308 mapped units in total),
+  matched by name, symbol or synonym and verified against the CDD
+  Float64ConversionFrom SI target: exact-factor matches such as degree,
+  angstrom, galileo, barrel (US), kip, var, stone, the metric ton per cubic
+  metre, horsepower, the 39/59/60 degF British thermal units, pH, rem and
+  rad (absorbed dose), plus CDD-rounded matches such as cwt (US/UK), dram,
+  troy pound and statcoulomb/franklin.
+- `ch` no longer carries a CDD identifier: the CDD "chain" (UAA372) is the
+  international chain (20.1168 m), while `u:us_survey_chain` is the US survey
+  chain (79200/3937 m).
+- Conversion fixes found by the dimension cross-check: `ac*ft` root units
+  now reference the US survey foot (NISTu315, was the international foot
+  NISTu78); `J*mol^-1*K^-1`, `W*m^-1*K^-1` and `W*m^-2*K^-1` carry their
+  full root units (J, mol/m, W); `lx` root units and `si_derived_bases` are
+  cd·m⁻² (was cd·s⁻²); `Np*s^-1` is Np·s⁻¹ (was Np·s⁻²).
+- `reports/iec-62720/coverage.{json,md}` now record the mapping and the
+  conversion check (308 mapped units; 293 with a CDD SI conversion: 276
+  agreed to 1e-9, 17 where CDD's 6-7 printed digits round the register's
+  exact factor; 2 logarithmic, 12 without a CDD conversion, 1 without a
+  register conversion — decade, the known CDD time/decimal-interval
+  anomaly).
+
 == Unreleased — iec-62720-identifiers branch
 
 258 units carry an `iec-62720` identifier — the IEC 62720 (IEC CDD) units
