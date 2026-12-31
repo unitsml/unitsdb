@@ -106,7 +106,7 @@ definitions:
       authority:
         type: string
         description: "Authoritative body or organization"
-        enum: ["si-digital-framework", "qudt", "ucum", "nist", "cldr"]
+        enum: ["si-digital-framework", "qudt", "ucum", "nist", "cldr", "si-brochure", "nist-sp811", "iec-62720", "us-fda", "wikipedia"]
       uri:
         type: string
         format: "uri"

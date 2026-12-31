@@ -66,6 +66,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/metre2018
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -128,6 +131,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/metre1889
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -191,6 +197,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/metre1927
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -254,6 +263,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/metre1960
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -317,6 +329,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/metre1983
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -388,6 +403,10 @@ units:
     html: m/s
     id: m*s^-1
     mathml: "<mrow><mi mathvariant='normal'>m</mi></mrow><mo>/</mo><mrow><mi mathvariant='normal'>s</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu1.u3e-2/1
@@ -439,6 +458,10 @@ units:
     html: m/s<sup>2</sup>
     id: m*s^-2
     mathml: "<mrow><mi mathvariant='normal'>m</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>s</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu10
@@ -477,6 +500,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/SR
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -525,6 +551,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/REM
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -573,6 +602,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/YR
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -616,6 +648,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT-PER-MIN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -668,6 +703,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT-PER-SEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -720,6 +758,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN-PER-SEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -786,6 +827,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/N
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -850,6 +894,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/N-M
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -906,6 +953,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/N-M-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -963,6 +1013,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/N-PER-M
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1019,6 +1072,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/N-M2-PER-KiloGM2
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1079,6 +1135,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/N-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1131,6 +1190,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MI-PER-HR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1189,6 +1251,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MI-PER-MIN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1241,6 +1306,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MI-PER-SEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1294,6 +1362,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/STR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1338,6 +1409,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GAMMA
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1396,6 +1470,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/THERM_EC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1444,6 +1521,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/R
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1490,6 +1570,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GAUSS
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1566,6 +1649,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PA
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1625,6 +1711,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PA-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1677,6 +1766,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PA-PER-K
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1730,6 +1822,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KY
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1763,6 +1858,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/CentiST
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1832,6 +1930,10 @@ units:
     html: "&#956;"
     id: micron
     mathml: "<mi mathvariant='normal'>&#956;</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu123
@@ -1868,6 +1970,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MilLength
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1930,6 +2035,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/STILB
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -1987,6 +2095,10 @@ units:
     html: kgf&#8201;&#183;&#8201;s<sup>2</sup>/m
     id: kgf*s^2/m
     mathml: "<mrow><mi mathvariant='normal'>kgf</mi><mo>&#183;</mo><mi mathvariant='normal'>s</mi></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu126
@@ -2013,6 +2125,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM_F-M
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2117,6 +2232,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/POISE
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2160,6 +2278,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/RHE
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2218,6 +2339,10 @@ units:
     html: Pa<sup>-1</sup>
     id: Pa^-1
     mathml: "<msup><mrow><mi mathvariant='normal'>Pa</mi></mrow><mrow><mo>&#x2212;</mo><mn>1</mn></mrow></msup>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu13
@@ -2275,6 +2400,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/J
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2334,6 +2462,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/J-PER-M3
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2386,6 +2517,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/J-PER-KiloGM
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2448,6 +2582,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/J-PER-KiloGM-K
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2508,6 +2645,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/J-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2563,6 +2703,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/J-PER-K
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2615,6 +2758,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/J-PER-MOL
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2674,6 +2820,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/J-PER-MOL-K
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2732,6 +2881,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/L
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2785,6 +2940,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MI_N
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2829,6 +2990,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DEG_F
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_interval
@@ -2884,6 +3048,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ATM
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2931,6 +3098,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ATM_T
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -2991,6 +3161,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/W
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3050,6 +3223,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/W-PER-SR
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3106,6 +3282,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/W-PER-M-K
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3166,6 +3345,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/W-PER-M2
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3222,6 +3404,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/W-PER-M2-SR
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3291,6 +3476,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/W-SEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3348,6 +3539,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ST
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3396,6 +3590,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GALILEO
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3444,6 +3641,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/OERSTED
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3495,6 +3698,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ARCMIN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3547,6 +3756,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ARCSEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3600,6 +3815,12 @@ units:
   - type: normative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/degree
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3656,6 +3877,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/C
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3711,6 +3935,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/C-PER-M2
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3763,6 +3990,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/C-PER-M3
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3818,6 +4048,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/C-PER-KiloGM
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3880,6 +4113,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -3933,6 +4172,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/NP
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: logarithmic_field
@@ -3984,6 +4226,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/B
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: logarithmic_field
@@ -4021,6 +4266,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DeciB
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: logarithmic_ratio
@@ -4075,6 +4323,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MilliM_HG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4115,6 +4369,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DARCY
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4165,6 +4422,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GON
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4231,6 +4494,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/V
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4294,6 +4560,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/V-PER-M
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4349,6 +4618,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloM-PER-HR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4446,6 +4721,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/YD2
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4490,6 +4768,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MI2
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4534,6 +4815,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/TonEnergy
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4577,6 +4861,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT-PER-SEC2
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4635,6 +4922,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN3
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4684,6 +4974,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT3
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4750,6 +5043,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FARAD
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4813,6 +5109,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FARAD-PER-M
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4866,6 +5165,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/YD3
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4919,6 +5221,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GAL_IMP
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -4965,6 +5270,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PINT_UK
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5013,6 +5321,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/OZ_VOL_UK
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5190,6 +5501,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/BBL
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5297,6 +5611,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/OHM
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5404,6 +5721,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/LY
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5448,6 +5768,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/AU
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5492,6 +5818,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PARSEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5582,6 +5911,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM-PER-L
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5626,6 +5958,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/TONNE-PER-M3
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5696,6 +6031,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/S
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5828,6 +6166,10 @@ units:
     html: m<sup>-1</sup>
     id: m^-1
     mathml: "<msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mo>&#x2212;</mo><mn>1</mn></mrow></msup>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu1e-2/1
@@ -5870,6 +6212,10 @@ units:
     html: m<sup>-2</sup>
     id: m^-2
     mathml: "<msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mo>&#x2212;</mo><mn>2</mn></mrow></msup>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu1e-2/1.u3e-1/1
@@ -5921,6 +6267,10 @@ units:
     id: m^-2*s^-1
     mathml: "<mrow><msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mo>&#x2212;</mo><mn>2</mn></mrow></msup><mo>/</mo><mi
       mathvariant='normal'>s</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu1e2/1
@@ -5945,6 +6295,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/M2
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -5993,6 +6346,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/M2-PER-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6045,6 +6401,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/M3
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6117,6 +6476,10 @@ units:
     id: m^3*kg
     mathml: "<mrow><msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mn>3</mn></mrow></msup><mo>/</mo><mi
       mathvariant='normal'>kg</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu1e3/1.u3e-1/1
@@ -6145,6 +6508,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/M3-PER-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6203,6 +6569,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/kilogram2018
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6250,6 +6619,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/kilogram1901
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6320,6 +6692,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/WB
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6385,6 +6760,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:avoirdupois:code:[lb_av]
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6433,6 +6811,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/OZ
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6485,6 +6866,10 @@ units:
     html: cwt (UK)
     id: cwt (UK)
     mathml: "<mi mathvariant='normal'>cwt (UK)</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu204
@@ -6502,6 +6887,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/LB-PER-FT3
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6558,6 +6946,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/LB_F
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6605,6 +6996,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT-LB_F
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6651,6 +7045,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/LB_F-PER-IN2
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6705,6 +7102,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN4
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6767,6 +7167,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/T
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6868,6 +7271,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT-LB_F-PER-SEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6930,6 +7336,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/CARAT
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -6978,6 +7387,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/TEX
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7017,6 +7429,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/TORR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7072,6 +7487,10 @@ units:
     id: mmH_2O
     mathml: "<mrow><mi mathvariant='normal'>mm</mi><msup><mi mathvariant='normal'>H</mi><mn>2</mn></msup><mi
       mathvariant='normal'>O</mi></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu216
@@ -7109,6 +7528,10 @@ units:
     html: Btu<sub>th</sub>
     id: Btu_th
     mathml: "<msub><mrow><mi mathvariant='normal'>Btu</mi></mrow><mrow><mi mathvariant='normal'>th</mi></mrow></msub>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu217
@@ -7245,6 +7668,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/H
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7308,6 +7734,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/H-PER-M
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7430,6 +7859,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/LA
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7474,6 +7906,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GI
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7515,6 +7950,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DEBYE
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7563,6 +8001,10 @@ units:
     html: aW
     id: aW (Cardelli)
     mathml: "<mi mathvariant='normal'>aW</mi>"
+  references:
+  - type: informative
+    authority: wikipedia
+    uri: https://en.wikipedia.org/wiki/Centimetre%E2%80%93gram%E2%80%93second_system_of_units
 - identifiers:
   - type: nist
     id: NISTu226
@@ -7587,6 +8029,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/SLUG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7646,6 +8091,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/CAL_TH
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7698,6 +8146,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/TON_SHORT
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7744,6 +8195,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/TON_LONG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -7789,6 +8243,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DEG_C
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_interval
@@ -7855,6 +8315,10 @@ units:
     html: cwt (US)
     id: cwt (US)
     mathml: "<mi mathvariant='normal'>cwt (US)</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu231
@@ -7977,6 +8441,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PENNYWEIGHT
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8105,6 +8572,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PDL
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8144,6 +8614,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KIP_F
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8197,6 +8670,10 @@ units:
     html: ton-force (2000 lb)
     id: ton-force (2000 lb)
     mathml: "<mi mathvariant='normal'>ton-force (2000 lb)</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu239
@@ -8268,6 +8745,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/EV
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8312,6 +8795,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/U
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8370,6 +8856,10 @@ units:
     html: "<i>c</i>"
     id: c
     mathml: "<mi mathvariant='italic'>c</mi>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu243
@@ -8407,6 +8897,10 @@ units:
     html: "<i>&#295;</i>"
     id: h-bar
     mathml: "<mi mathvariant='italic'>&#295;</mi>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu244
@@ -8440,6 +8934,10 @@ units:
     html: "<i>m</i><sub>e</sub>"
     id: m_e
     mathml: "<msub><mi mathvariant='italic'>m</mi><mi mathvariant='normal'>e</mi></msub>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu245
@@ -8474,6 +8972,10 @@ units:
     id: h-bar*(m_e*c^2)
     mathml: "<mrow><mi mathvariant='italic'>&#295;</mi><mo>/</mo><msup><mi mathvariant='italic'>m</mi><mi
       mathvariant='normal'>e</mi></msup><msup><mi mathvariant='italic'>c</mi><mn>2</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu246
@@ -8499,6 +9001,9 @@ units:
   - type: informative
     authority: nist
     uri: https://physics.nist.gov/cgi-bin/cuu/Value?e
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8536,6 +9041,9 @@ units:
   - type: informative
     authority: nist
     uri: https://physics.nist.gov/cgi-bin/cuu/Value?me
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8577,6 +9085,9 @@ units:
   - type: informative
     authority: nist
     uri: https://physics.nist.gov/cgi-bin/cuu/Value?hbar
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8614,6 +9125,9 @@ units:
   - type: informative
     authority: nist
     uri: https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8663,6 +9177,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/BQ
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8705,6 +9222,9 @@ units:
   - type: informative
     authority: nist
     uri: https://physics.nist.gov/cgi-bin/cuu/Value?eh
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8742,6 +9262,9 @@ units:
   - type: informative
     authority: nist
     uri: https://physics.nist.gov/cgi-bin/cuu/Value?taut
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -8805,6 +9328,10 @@ units:
     mathml: "<mrow><msup><mi mathvariant='italic'>e</mi><mn>2</mn></msup><msup><msub><mi
       mathvariant='italic'>a</mi><mn>0</mn></msub><mn>2</mn></msup><mo>/</mo><msub><mi
       mathvariant='italic'>m</mi><mi mathvariant='normal'>e</mi></msub></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu253
@@ -8847,6 +9374,10 @@ units:
     id: h-bar*(e*a_0^2)-1
     mathml: "<mrow><mi mathvariant='italic'>&#295;</mi><mo>/</mo><mi mathvariant='italic'>e</mi><msup><msub><mi
       mathvariant='italic'>a</mi><mn>0</mn></msub><mn>2</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu254
@@ -8885,6 +9416,10 @@ units:
     id: h-bar*e*(m_e)-1
     mathml: "<mrow><mi mathvariant='italic'>&#295;</mi><mi mathvariant='italic'>e</mi><mo>/</mo><msub><mi
       mathvariant='italic'>m</mi><mi mathvariant='normal'>e</mi></msub></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu255
@@ -8926,6 +9461,10 @@ units:
     html: "<i>&#295;</i>/<i>a</i><sub>0</sub>"
     id: h-bar*(a_0)-1
     mathml: "<mrow><mi mathvariant='italic'>&#295;</mi><mo>/</mo><msub><mi mathvariant='italic'>a</mi><mn>0</mn></msub></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu256
@@ -8967,6 +9506,10 @@ units:
     html: "<i>e</i><i>a</i><sub>0</sub><sup>3</sup>"
     id: e*(a_0^3)
     mathml: "<mrow><mi mathvariant='italic'>e</mi><msup><msub><mi mathvariant='italic'>a</mi><mn>0</mn></msub><mn>3</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu257
@@ -9001,6 +9544,10 @@ units:
     id: eE_h*h-bar^-1
     mathml: "<mrow><mi mathvariant='italic'>e</mi><msub><mi mathvariant='italic'>E</mi><mi
       mathvariant='normal'>h</mi></msub><mo>/</mo><mi mathvariant='italic'>&#295;</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu258
@@ -9042,6 +9589,10 @@ units:
     html: "<i>ea</i><sub>0</sub>"
     id: e*a_0
     mathml: "<mrow><mi mathvariant='italic'>e</mi><msub><mi mathvariant='italic'>a</mi><mn>0</mn></msub></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu259
@@ -9088,6 +9639,10 @@ units:
     id: E_h*(e*a_0)
     mathml: "<mrow><msub><mi mathvariant='italic'>E</mi><mi mathvariant='normal'>h</mi></msub><mo>/</mo><mi
       mathvariant='italic'>e</mi><msub><mi mathvariant='italic'>a</mi><mn>0</mn></msub></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu26
@@ -9115,6 +9670,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FM
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9180,6 +9738,10 @@ units:
     id: E_h*(e*a_0^2)
     mathml: "<mrow><msub><mi mathvariant='italic'>E</mi><mi mathvariant='normal'>h</mi></msub><mo>/</mo><mi
       mathvariant='italic'>e</mi><msup><msub><mi mathvariant='italic'>a</mi><mn>0</mn></msub><mn>2</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu261
@@ -9231,6 +9793,10 @@ units:
     id: E_h*e-1
     mathml: "<mrow><msub><mi mathvariant='italic'>E</mi><mi mathvariant='normal'>h</mi></msub><mo>/</mo><mi
       mathvariant='italic'>e</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu262
@@ -9276,6 +9842,10 @@ units:
     id: E_h*(a_0)-1
     mathml: "<mrow><msub><mi mathvariant='italic'>E</mi><mi mathvariant='normal'>h</mi></msub><mo>/</mo><msub><mi
       mathvariant='italic'>a</mi><mn>0</mn></msub></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu263
@@ -9317,6 +9887,10 @@ units:
     html: "<i>e</i><i>a</i><sub>0</sub><sup>2</sup>"
     id: e*a_0^2
     mathml: "<mrow><mi mathvariant='italic'>e</mi><msup><msub><mi mathvariant='italic'>a</mi><mn>0</mn></msub>><mn>2</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu264
@@ -9360,6 +9934,10 @@ units:
     mathml: "<mrow><msup><mi mathvariant='italic'>e</mi><mn>2</mn></msup><msup><msub><mi
       mathvariant='italic'>a</mi><mn>0</mn></msub><mn>2</mn></msup><mo>/</mo><msub><mi
       mathvariant='italic'>E</mi><mi mathvariant='normal'>h</mi></msub></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu265
@@ -9384,6 +9962,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/OHM_Stat
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9423,6 +10004,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FARAD_Stat
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9462,6 +10046,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/A_Stat
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9506,6 +10093,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/V_Stat
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9545,6 +10135,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/H_Stat
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9587,6 +10180,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GM
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9638,6 +10234,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MHO_Stat
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9682,6 +10281,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/C_Stat
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -9730,6 +10332,10 @@ units:
     html: statWb
     id: statWb
     mathml: "<mi mathvariant='normal'>statWb</mi>"
+  references:
+  - type: informative
+    authority: wikipedia
+    uri: https://en.wikipedia.org/wiki/Centimetre%E2%80%93gram%E2%80%93second_system_of_units
 - identifiers:
   - type: nist
     id: NISTu273
@@ -9763,6 +10369,10 @@ units:
     html: statT
     id: statT
     mathml: "<mi mathvariant='normal'>statT</mi>"
+  references:
+  - type: informative
+    authority: wikipedia
+    uri: https://en.wikipedia.org/wiki/Centimetre%E2%80%93gram%E2%80%93second_system_of_units
 - identifiers:
   - type: nist
     id: NISTu274
@@ -9796,6 +10406,10 @@ units:
     html: statwatt
     id: statwatt
     mathml: "<mi mathvariant='normal'>statwatt</mi>"
+  references:
+  - type: informative
+    authority: wikipedia
+    uri: https://en.wikipedia.org/wiki/Centimetre%E2%80%93gram%E2%80%93second_system_of_units
 - identifiers:
   - type: nist
     id: NISTu275
@@ -9876,6 +10490,10 @@ units:
     html: ft.c
     id: ft.c
     mathml: "<mi mathvariant='normal'>ft.c</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu277
@@ -9915,6 +10533,10 @@ units:
     html: ft.L
     id: ft.L
     mathml: "<mi mathvariant='normal'>ft.L</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu278
@@ -9945,6 +10567,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PCA
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10059,6 +10684,10 @@ units:
     id: kg*m*s^-1
     mathml: "<mrow><mi mathvariant='normal'>kg</mi><mo>&#183;</mo><mi mathvariant='normal'>m</mi><mo>/</mo><mi
       mathvariant='normal'>s</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu27p10'3.u1e-1/1
@@ -10087,6 +10716,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM-PER-M
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10142,6 +10774,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM-PER-M2
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10223,6 +10858,10 @@ units:
     html: kg/m<sup>3</sup>
     id: kg*m^-3
     mathml: "<mrow><mi mathvariant='normal'>kg</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mn>3</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu27p10'3.u1e2/1
@@ -10249,6 +10888,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM-M2
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10310,6 +10952,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM-M2-PER-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10371,6 +11016,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM-PER-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10441,6 +11089,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GRAY
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10496,6 +11147,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GRAY-PER-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10552,6 +11206,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PT_BIG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10595,6 +11252,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-lengths:code:[rd_us]
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10638,6 +11298,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-lengths:code:[fth_us]
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10682,6 +11345,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MIL_Circ
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10726,6 +11392,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/HP
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10808,6 +11477,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/HP_H2O
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10882,6 +11554,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DEG_R
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10926,6 +11601,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DA
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -10984,6 +11662,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/SV
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11041,6 +11722,10 @@ units:
     html: "&#x19b;<sub>C</sub>"
     id: lambda-bar_C
     mathml: "<msub><mi mathvariant='normal'>&#x19b;</mi><mi mathvariant='normal'>C</mi></msub>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu291
@@ -11088,6 +11773,10 @@ units:
     mathml: "<mrow><msup><mi mathvariant='italic'>e</mi><mn>3</mn></msup><msup><msub><mi
       mathvariant='italic'>a</mi><mn>0</mn></msub><mn>3</mn></msup><msup><msub><mi
       mathvariant='italic'>E</mi><mi mathvariant='normal'>h</mi></msub><mn>3</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu292
@@ -11135,6 +11824,10 @@ units:
     mathml: "<mrow><msup><mi mathvariant='italic'>e</mi><mn>4</mn></msup><msup><msub><mi
       mathvariant='italic'>a</mi><mn>0</mn></msub><mn>4</mn></msup><msup><msub><mi
       mathvariant='italic'>E</mi><mi mathvariant='normal'>h</mi></msub><mn>3</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu293
@@ -11182,6 +11875,10 @@ units:
     mathml: "<mrow><msup><mi mathvariant='italic'>e</mi><mn>2</mn></msup><mo>/</mo><msub><mi
       mathvariant='italic'>a</mi><mn>0</mn></msub><msub><mi mathvariant='italic'>E</mi><mi
       mathvariant='normal'>h</mi></msub></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu294
@@ -11221,6 +11918,10 @@ units:
     mathml: "<mrow><msub><mi mathvariant='italic'>a</mi><mn>0</mn></msub><msub><mi
       mathvariant='italic'>E</mi><mi mathvariant='normal'>h</mi></msub><mo>/</mo><mi
       mathvariant='italic'>&#295;</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu295
@@ -11255,6 +11956,10 @@ units:
     id: m_e*c^2
     mathml: "<mrow><msub><mi mathvariant='italic'>m</mi><mi mathvariant='normal'>e</mi></msub><msup><mi
       mathvariant='italic'>c</mi><mn>2</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu296
@@ -11297,6 +12002,10 @@ units:
     id: m_e*c
     mathml: "<mrow><msub><mi mathvariant='italic'>m</mi><mi mathvariant='normal'>e</mi></msub><mi
       mathvariant='italic'>c</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu297
@@ -11334,6 +12043,10 @@ units:
     html: "&#295;"
     id: h-bar_eV_s
     mathml: "<mi mathvariant='italic'>&#295;</mi>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu298
@@ -11368,6 +12081,10 @@ units:
     id: m_e*c^2_MeV
     mathml: "<mrow><msub><mi mathvariant='italic'>m</mi><mi mathvariant='normal'>e</mi></msub><msup><mi
       mathvariant='italic'>c</mi><mn>2</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu299
@@ -11410,6 +12127,10 @@ units:
     id: m_e*c_MeV/C
     mathml: "<mrow><msub><mi mathvariant='italic'>m</mi><mi mathvariant='normal'>e</mi></msub><mi
       mathvariant='italic'>c</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu3
@@ -11452,6 +12173,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/second2018
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11492,6 +12216,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/second1960
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11533,6 +12260,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/second1967
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11587,6 +12317,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KAT
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11639,6 +12372,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KAT-PER-M3
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11694,6 +12430,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/QT_UK
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11907,6 +12646,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-volumes:code:[tbs_m]
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -11948,6 +12690,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-volumes:code:[tsp_m]
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12082,6 +12827,10 @@ units:
     html: oz (US label)
     id: oz (US label)
     mathml: "<mi mathvariant='normal'>oz (US label)</mi>"
+  references:
+  - type: informative
+    authority: us-fda
+    uri: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9
 - identifiers:
   - type: nist
     id: NISTu31
@@ -12116,6 +12865,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/HZ
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12223,6 +12975,10 @@ units:
     html: lnk
     id: lnk
     mathml: "<mi mathvariant='normal'>lnk</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu312
@@ -12338,6 +13094,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:us-lengths:code:[yd_us]
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12514,6 +13273,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/CentiM_HG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12556,6 +13318,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/CentiM_HG_0DEG_C
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12605,6 +13370,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/LM
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12664,6 +13432,10 @@ units:
     id: cmH_2O_4degC
     mathml: "<mrow><mi mathvariant='normal'>cm</mi><msub><mi mathvariant='normal'>H</mi><mn>2</mn></msub><mi
       mathvariant='normal'>O</mi></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu321
@@ -12707,6 +13479,10 @@ units:
     id: cmH_2O
     mathml: "<mrow><mi mathvariant='normal'>cm</mi><msub><mi mathvariant='normal'>H</mi><mn>2</mn></msub><mi
       mathvariant='normal'>O</mi></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu322
@@ -12738,6 +13514,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN_H2O
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12793,6 +13572,10 @@ units:
     id: inH_2O_39degF
     mathml: "<mrow><mi mathvariant='normal'>in</mi><msub><mi mathvariant='normal'>H</mi><mn>2</mn></msub><mi
       mathvariant='normal'>O</mi></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu324
@@ -12832,6 +13615,10 @@ units:
     id: inH_2O_60degF
     mathml: "<mrow><mi mathvariant='normal'>in</mi><msub><mi mathvariant='normal'>H</mi><mn>2</mn></msub><mi
       mathvariant='normal'>O</mi></mrow>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: nist
     id: NISTu325
@@ -12863,6 +13650,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT_H2O
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12918,6 +13708,10 @@ units:
     id: ftH_2O_39degF
     mathml: "<mrow><mi mathvariant='normal'>ft</mi><msub><mi mathvariant='normal'>H</mi><mn>2</mn></msub><mi
       mathvariant='normal'>O</mi></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu327
@@ -12945,6 +13739,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN_HG_32DEG_F
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -12999,6 +13796,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN_HG_60DEG_F
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13057,6 +13857,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN_HG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13122,6 +13925,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/LUX
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13177,6 +13983,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT_HG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13321,6 +14130,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:heat:code:[Btu_IT]
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13410,6 +14222,10 @@ units:
     html: Btu
     id: Btu_39degF
     mathml: "<mi mathvariant='normal'>Btu</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu336
@@ -13445,6 +14261,10 @@ units:
     html: Btu
     id: Btu_59degF
     mathml: "<mi mathvariant='normal'>Btu</mi>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: nist
     id: NISTu337
@@ -13480,6 +14300,10 @@ units:
     html: Btu
     id: Btu_60degF
     mathml: "<mi mathvariant='normal'>Btu</mi>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: nist
     id: NISTu338
@@ -13556,6 +14380,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/YR_Sidereal
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13731,6 +14558,10 @@ units:
     html: s
     id: s_sidereal
     mathml: "<mi mathvariant='normal'>s</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu344
@@ -13797,6 +14628,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/SH
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13845,6 +14679,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DENIER
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -13970,6 +14807,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/TON_FG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14310,6 +15150,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:brit-volumes:code:[gil_br]
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14353,6 +15196,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT3-PER-MIN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14406,6 +15252,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT3-PER-SEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14458,6 +15307,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MIN
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14508,6 +15360,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN3-PER-MIN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14558,6 +15413,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MicroIN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14609,6 +15467,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MilliBAR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14675,6 +15536,10 @@ units:
     html: mi/gal
     id: mi/gal
     mathml: "<mrow><mi mathvariant='normal'>mi</mi></mrow><mo>/</mo><mrow><mi mathvariant='normal'>gal</mi></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu364
@@ -14720,6 +15585,10 @@ units:
     html: gal/min
     id: gal*min^-1
     mathml: "<mrow><mi mathvariant='normal'>gal</mi></mrow><mo>/</mo><mrow><mi mathvariant='normal'>min</mi></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu365
@@ -14745,6 +15614,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MilliL
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14859,6 +15731,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/HR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -14914,6 +15792,10 @@ units:
     html: l.w.
     id: l.w.
     mathml: "<mi mathvariant='normal'>l.w.</mi>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu377
@@ -14947,6 +15829,10 @@ units:
     html: l.h.
     id: l.h.
     mathml: "<mi mathvariant='normal'>l.h.</mi>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu378
@@ -14980,6 +15866,10 @@ units:
     html: l.m.
     id: l.m.
     mathml: "<mi mathvariant='normal'>l.m.</mi>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu379
@@ -15013,6 +15903,10 @@ units:
     html: l.s.
     id: l.s.
     mathml: "<mi mathvariant='normal'>l.s.</mi>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu38
@@ -15040,6 +15934,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DAY
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -15117,6 +16017,10 @@ units:
     html: km/L
     id: km/L
     mathml: "<mrow><mi mathvariant='normal'>km</mi></mrow><mo>/</mo><mrow><mi mathvariant='normal'>L</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu381
@@ -15161,6 +16065,10 @@ units:
     html: dB<sub>mW</sub>
     id: dB_mW
     mathml: "<msub><mrow><mi mathvariant='normal'>dB</mi></mrow><mrow><mi mathvariant='normal'>mW</mi></mrow></msub>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: nist
     id: NISTu382
@@ -15230,6 +16138,10 @@ units:
     html: oct
     id: oct
     mathml: "<mi mathvariant='normal'>oct</mi>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: nist
     id: NISTu384
@@ -15437,6 +16349,10 @@ units:
     html: phon
     id: phon
     mathml: "<mi mathvariant='normal'>phon</mi>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:sone
@@ -15463,6 +16379,10 @@ units:
     html: sone
     id: sone
     mathml: "<mi mathvariant='normal'>sone</mi>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: nist
     id: NISTu39
@@ -15495,6 +16415,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ANGSTROM
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -15557,6 +16483,10 @@ units:
     html: s<sup>-1</sup>
     id: s^-1
     mathml: "<msup><mrow><mi mathvariant='normal'>s</mi></mrow><mrow><mo>&#x2212;</mo><mn>1</mn></mrow></msup>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu4
@@ -15594,6 +16524,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/ampere2018
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -15629,6 +16562,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/ampere1948
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -15693,6 +16629,10 @@ units:
     html: A/m
     id: A*m^-1
     mathml: "<mrow><mi mathvariant='normal'>A</mi></mrow><mo>/</mo><mrow><mi mathvariant='normal'>m</mi></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu4.u1e-2/1
@@ -15741,6 +16681,10 @@ units:
     html: A/m<sup>2</sup>
     id: A*m^-2
     mathml: "<mrow><mi mathvariant='normal'>A</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu400
@@ -15766,6 +16710,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PPM
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -15849,6 +16796,10 @@ units:
     html: var
     id: var
     mathml: "<mi mathvariant='normal'>var</mi>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu42
@@ -15878,6 +16829,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ARE
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -15924,6 +16878,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/BARN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -15968,6 +16928,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/HA
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16012,6 +16978,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT2
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16061,6 +17030,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN2
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16105,6 +17077,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/A_Ab
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16145,6 +17120,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/C_Ab
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16184,6 +17162,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FARAD_Ab
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16241,6 +17222,12 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/kelvin2018
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16287,6 +17274,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/kelvin1967
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16333,6 +17323,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/H_Ab
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16381,6 +17374,10 @@ units:
     html: "(ab&#937;)<sup>-1</sup>"
     id: abS
     mathml: "<mrow><msup><mi mathvariant='normal'>(ab&#937;)</mi><mn>-1</mn></msup></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu52
@@ -16405,6 +17402,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/OHM_Ab
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16449,6 +17449,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/V_Ab
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16495,6 +17498,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/A-HR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16541,6 +17550,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/BIOT
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16633,6 +17645,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MX
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16693,6 +17708,10 @@ units:
     html: K<sup>-1</sup>
     id: K^-1
     mathml: "<msup><mrow><mi mathvariant='normal'>K</mi></mrow><mrow><mo>&#x2212;</mo><mn>1</mn></mrow></msup>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu6
@@ -16730,6 +17749,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/mole2018
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16765,6 +17787,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/mole1971
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16829,6 +17854,10 @@ units:
     html: mol/m<sup>3</sup>
     id: mol*m^-3
     mathml: "<mrow><mi mathvariant='normal'>mol</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mn>3</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu6.u27p10'3e-1/1
@@ -16857,6 +17886,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MOL-PER-KiloGM
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16925,6 +17957,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:heat:code:cal_IT
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -16981,6 +18016,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ONE
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17036,6 +18074,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ERG
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17098,6 +18139,10 @@ units:
     html: kcal<sub>IT</sub>
     id: kcal_IT
     mathml: "<msub><mrow><mi mathvariant='normal'>kcal</mi></mrow><mrow><mi mathvariant='normal'>IT</mi></mrow></msub>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu64
@@ -17145,6 +18190,10 @@ units:
     html: kcal<sub>th</sub>
     id: kcal_th
     mathml: "<msub><mrow><mi mathvariant='normal'>kcal</mi></mrow><mrow><mi mathvariant='normal'>th</mi></mrow></msub>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:mean_kg_calorie
@@ -17192,6 +18241,10 @@ units:
     html: kcal
     id: kcal
     mathml: "<mi mathvariant='normal'>kcal</mi>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu65
@@ -17232,6 +18285,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloW-HR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17298,6 +18357,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/W-HR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17359,6 +18424,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/candela2018
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17394,6 +18462,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/candela1948
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17430,6 +18501,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/candela1967
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17466,6 +18540,9 @@ units:
   - type: informative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/candela1979
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17530,6 +18607,10 @@ units:
     html: cd/m<sup>2</sup>
     id: cd*m^-2
     mathml: "<mrow><mi mathvariant='normal'>cd</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: nist
     id: NISTu71
@@ -17559,6 +18640,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/DYN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17592,6 +18676,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloGM_F
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17632,6 +18719,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/KiloPOND
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17696,6 +18786,10 @@ units:
     id: cal_th*s^-1
     mathml: "<mrow><msub><mrow><mi mathvariant='normal'>cal</mi></mrow><mrow><mi mathvariant='normal'>th</mi></mrow></msub><mo>/</mo><mi
       mathvariant='normal'>s</mi></mrow>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: nist
     id: NISTu75
@@ -17741,6 +18835,10 @@ units:
     id: kcal_th*s^-1
     mathml: "<mrow><msub><mrow><mi mathvariant='normal'>kcal</mi></mrow><mrow><mi
       mathvariant='normal'>th</mi></mrow></msub><mo>/</mo><mi mathvariant='normal'>s</mi></mrow>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: nist
     id: NISTu78
@@ -17766,6 +18864,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/FT
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17825,6 +18926,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/IN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17884,6 +18988,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/MI
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -17986,6 +19093,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/PHOT
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18036,6 +19146,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/GRAIN
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18089,6 +19202,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/TON_Metric
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18124,6 +19243,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/ERG-PER-SEC
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18189,6 +19311,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/RAD
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18241,6 +19366,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/RAD-PER-M
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18296,6 +19424,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/RAD-PER-SEC
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18348,6 +19479,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/RAD-PER-SEC2
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18397,6 +19531,12 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/BAR
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18462,6 +19602,10 @@ units:
     html: dyn/cm<sup>2</sup>
     id: dyn*cm^-2
     mathml: "<mrow><mi mathvariant='normal'>dyn</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>cm</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu93
@@ -18505,6 +19649,10 @@ units:
     html: gf/cm<sup>2</sup>
     id: gf*cm^-2
     mathml: "<mrow><mi mathvariant='normal'>gf</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>cm</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu94
@@ -18552,6 +19700,10 @@ units:
     html: kgf/cm<sup>2</sup>
     id: kgf*cm^-2
     mathml: "<mrow><mi mathvariant='normal'>kgf</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>cm</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu95
@@ -18595,6 +19747,10 @@ units:
     html: kgf/m<sup>2</sup>
     id: kgf*m^-2
     mathml: "<mrow><mi mathvariant='normal'>kgf</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>m</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu96
@@ -18641,6 +19797,10 @@ units:
     html: kgf/mm<sup>2</sup>
     id: kgf*mm^-2
     mathml: "<mrow><mi mathvariant='normal'>kgf</mi><mo>/</mo><msup><mrow><mi mathvariant='normal'>mm</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>"
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: nist
     id: NISTu97
@@ -18659,6 +19819,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/CentiPOISE
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18711,6 +19874,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/CI
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18757,6 +19923,9 @@ units:
   - type: informative
     authority: qudt
     uri: http://qudt.org/vocab/unit/RAD_R
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18804,6 +19973,9 @@ units:
   - type: informative
     authority: ucum
     uri: ucum:unit:iso1000:code:wk
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18920,6 +20092,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -18960,6 +20135,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -19042,6 +20220,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -19764,6 +20945,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://cldr.unicode.org/index/cldr-spec/plural-rules
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20142,6 +21326,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20178,6 +21365,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20214,6 +21404,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20250,6 +21443,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20284,6 +21480,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20326,6 +21525,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20370,6 +21572,12 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20412,6 +21620,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20642,6 +21853,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20680,6 +21894,9 @@ units:
   - type: informative
     authority: cldr
     uri: https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   scale_reference:
     type: unitsml
     id: continuous_ratio
@@ -20731,6 +21948,10 @@ units:
     html: dBW
     id: dBW
     mathml: "<mi mathvariant='normal'>dBW</mi>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:decibel_volt
@@ -20767,6 +21988,10 @@ units:
     html: dBV
     id: dBV
     mathml: "<mi mathvariant='normal'>dBV</mi>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:decibel_microvolt
@@ -20803,6 +22028,10 @@ units:
     html: "dB&micro;V"
     id: dBuV
     mathml: "<mi mathvariant='normal'>dBμV</mi>"
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:us_liquid_barrel
@@ -20837,6 +22066,10 @@ units:
     html: bbl (US liq.)
     id: bbl (US liq.)
     mathml: <mi mathvariant='normal'>bbl (US liq.)</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:uk_bushel
@@ -20871,6 +22104,10 @@ units:
     html: bu (UK)
     id: bu (UK)
     mathml: <mi mathvariant='normal'>bu (UK)</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:mean_calorie
@@ -20913,6 +22150,10 @@ units:
     html: cal
     id: cal_mean
     mathml: <mi mathvariant='normal'>cal</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:international_chain
@@ -20949,6 +22190,10 @@ units:
     html: ch
     id: ch_intl
     mathml: <mi mathvariant='normal'>ch</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:clo
@@ -20991,6 +22236,13 @@ units:
     html: clo
     id: clo
     mathml: <mi mathvariant='normal'>clo</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: unitsml
     id: u:month
@@ -21025,6 +22277,10 @@ units:
     html: mo
     id: mo
     mathml: <mi mathvariant='normal'>mo</mi>
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: unitsml
     id: u:ounce_force
@@ -21067,6 +22323,10 @@ units:
     html: ozf
     id: ozf
     mathml: <mi mathvariant='normal'>ozf</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:uk_peck
@@ -21101,6 +22361,10 @@ units:
     html: pk (UK)
     id: pk (UK)
     mathml: <mi mathvariant='normal'>pk (UK)</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:freight_ton
@@ -21137,6 +22401,10 @@ units:
     html: ton (freight)
     id: ton (freight)
     mathml: <mi mathvariant='normal'>ton (freight)</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:common_year
@@ -21171,6 +22439,10 @@ units:
     html: y (365 days)
     id: y (365 days)
     mathml: <mi mathvariant='normal'>y (365 days)</mi>
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: unitsml
     id: u:us_dry_barrel
@@ -21205,6 +22477,10 @@ units:
     html: bbl (US dry)
     id: bbl (US dry)
     mathml: <mi mathvariant='normal'>bbl (US dry)</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:us_dry_gallon
@@ -21239,6 +22515,10 @@ units:
     html: gal (US dry)
     id: gal (US dry)
     mathml: <mi mathvariant='normal'>gal (US dry)</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:calorie_15c
@@ -21281,6 +22561,10 @@ units:
     ascii: cal15
     html: cal<sub>15</sub>
     mathml: <msub><mrow><mi mathvariant='normal'>cal</mi></mrow><mrow><mn>15</mn></mrow></msub>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:mho
@@ -21327,6 +22611,13 @@ units:
     html: mho
     id: mho
     mathml: <mi mathvariant='normal'>mho</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
 - identifiers:
   - type: unitsml
     id: u:uk_quarter
@@ -21361,6 +22652,10 @@ units:
     html: qr (UK)
     id: qr (UK)
     mathml: <mi mathvariant='normal'>qr (UK)</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:international_furlong
@@ -21395,6 +22690,10 @@ units:
     html: fur
     id: fur_intl
     mathml: <mi mathvariant='normal'>fur</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:unit_pole
@@ -21441,6 +22740,10 @@ units:
     html: unit pole
     id: unit pole
     mathml: <mi mathvariant='normal'>unit pole</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:calorie_20c
@@ -21483,6 +22786,10 @@ units:
     ascii: cal20
     html: cal<sub>20</sub>
     mathml: <msub><mrow><mi mathvariant='normal'>cal</mi></mrow><mrow><mn>20</mn></mrow></msub>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:quad
@@ -21525,6 +22832,10 @@ units:
     html: quad
     id: quad
     mathml: <mi mathvariant='normal'>quad</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:us_assay_ton
@@ -21561,6 +22872,10 @@ units:
     html: AT
     id: AT
     mathml: <mi mathvariant='normal'>AT</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:cord
@@ -21595,6 +22910,10 @@ units:
     html: cord
     id: cord
     mathml: <mi mathvariant='normal'>cord</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:register_ton
@@ -21629,6 +22948,10 @@ units:
     html: RT
     id: RT
     mathml: <mi mathvariant='normal'>RT</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:perm_0c
@@ -21667,6 +22990,10 @@ units:
     html: perm (0 °C)
     id: perm_0degC
     mathml: <mi mathvariant='normal'>perm (0 °C)</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:perm_23c
@@ -21705,6 +23032,10 @@ units:
     html: perm (23 °C)
     id: perm_23degC
     mathml: <mi mathvariant='normal'>perm (23 °C)</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:langley
@@ -21743,6 +23074,10 @@ units:
     html: Ly
     id: Ly
     mathml: <mi mathvariant='normal'>Ly</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:octet
@@ -21773,6 +23108,10 @@ units:
     html: o
     id: o
     mathml: <mi mathvariant='normal'>o</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:metre_water
@@ -21817,6 +23156,10 @@ units:
     ascii: mH_2O
     html: mH<sub>2</sub>O
     mathml: <mrow><mi mathvariant='normal'>m</mi><msub><mi mathvariant='normal'>H</mi><mn>2</mn></msub><mi mathvariant='normal'>O</mi></mrow>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:dioptre
@@ -21851,6 +23194,10 @@ units:
     html: dpt
     id: dpt
     mathml: <mi mathvariant='normal'>dpt</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:french_gauge
@@ -21885,6 +23232,10 @@ units:
     html: Fg
     id: Fg
     mathml: <mi mathvariant='normal'>Fg</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:big_point
@@ -21921,6 +23272,10 @@ units:
     html: bp
     id: bp
     mathml: <mi mathvariant='normal'>bp</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:charriere_gauge
@@ -21955,6 +23310,10 @@ units:
     html: Ch
     id: Ch
     mathml: <mi mathvariant='normal'>Ch</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:pfund
@@ -21989,6 +23348,10 @@ units:
     html: pfd
     id: pfd
     mathml: <mi mathvariant='normal'>pfd</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:hefner_kerze
@@ -22023,6 +23386,10 @@ units:
     html: HK
     id: HK
     mathml: <mi mathvariant='normal'>HK</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:international_candle
@@ -22057,6 +23424,10 @@ units:
     html: IK
     id: IK
     mathml: <mi mathvariant='normal'>IK</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:momme_pearl
@@ -22091,6 +23462,10 @@ units:
     html: momme (pearl)
     id: momme (pearl)
     mathml: <mi mathvariant='normal'>momme (pearl)</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:momme_textile
@@ -22129,6 +23504,10 @@ units:
     html: momme (textile)
     id: momme (textile)
     mathml: <mi mathvariant='normal'>momme (textile)</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:enzyme_unit
@@ -22167,6 +23546,10 @@ units:
     html: U
     id: U
     mathml: <mi mathvariant='normal'>U</mi>
+  references:
+  - type: informative
+    authority: iec-62720
+    uri: https://cdd.iec.ch/
 - identifiers:
   - type: unitsml
     id: u:international_acre_foot
@@ -22203,6 +23586,10 @@ units:
     html: acre-ft
     id: acre_ft
     mathml: <mi mathvariant='normal'>acre-ft</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
 - identifiers:
   - type: unitsml
     id: u:metre_mercury
@@ -22245,3 +23632,463 @@ units:
     html: mHg
     id: mHg
     mathml: <mi mathvariant='normal'>mHg</mi>
+  references:
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
+- identifiers:
+  - type: unitsml
+    id: u:faraday
+  names:
+  - value: faraday
+    lang: en
+  - value: faraday (based on carbon 12)
+    lang: en
+  canonical_conversion:
+    factor: '96485.34'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu4
+  quantity_references:
+  - type: nist
+    id: NISTq22
+    primary: true
+  - type: nist
+    id: NISTq23
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: faraday
+  symbols:
+  - latex: \ensuremath{\mathrm{faraday}}
+    unicode: faraday
+    ascii: faraday
+    html: faraday
+    id: faraday
+    mathml: <mi mathvariant='normal'>faraday</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:cubic_mile
+  names:
+  - value: cubic mile
+    lang: en
+  canonical_conversion:
+    factor: '4168181825.440579584'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq10
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: cubic_mile
+  symbols:
+  - latex: \ensuremath{\mathrm{mi^3}}
+    unicode: mi³
+    ascii: mi^3
+    html: mi<sup>3</sup>
+    id: mi^3
+    mathml: <msup><mrow><mi mathvariant='normal'>mi</mi></mrow><mrow><mn>3</mn></mrow></msup>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:foot_poundal
+  names:
+  - value: foot poundal
+    lang: en
+  canonical_conversion:
+    factor: '0.0421401100938048'
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq17
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: foot_poundal
+  symbols:
+  - latex: \ensuremath{\mathrm{ft\cdot pdl}}
+    unicode: ft·pdl
+    ascii: ft*pdl
+    html: ft·pdl
+    id: ft*pdl
+    mathml: <mrow><mi mathvariant='normal'>ft</mi><mo>&#183;</mo><mi mathvariant='normal'>pdl</mi></mrow>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:foot_to_the_fourth_power
+  names:
+  - value: foot to the fourth power
+    lang: en
+  canonical_conversion:
+    factor: '0.0086309748412416'
+    root_units:
+    - power: 4
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq155
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: foot_to_the_fourth_power
+  symbols:
+  - latex: \ensuremath{\mathrm{ft^4}}
+    unicode: ft⁴
+    ascii: ft^4
+    html: ft<sup>4</sup>
+    id: ft^4
+    mathml: <msup><mrow><mi mathvariant='normal'>ft</mi></mrow><mrow><mn>4</mn></mrow></msup>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:kip_per_square_inch
+  names:
+  - value: kip per square inch
+    lang: en
+  - value: ksi
+    lang: en
+  canonical_conversion:
+    factor: 8896443230521/1290320
+    root_units:
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq15
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: kip_per_square_inch
+  symbols:
+  - latex: \ensuremath{\mathrm{ksi}}
+    unicode: ksi
+    ascii: ksi
+    html: ksi
+    id: ksi
+    mathml: <mi mathvariant='normal'>ksi</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:ohm_centimeter
+  names:
+  - value: ohm centimeter
+    lang: en
+  canonical_conversion:
+    factor: '0.01'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -3
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu4
+  quantity_references:
+  - type: unitsml
+    id: q:resistivity
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: ohm_centimeter
+  symbols:
+  - latex: \ensuremath{\mathrm{\Omega\cdot cm}}
+    unicode: Ω·cm
+    ascii: Ohm*cm
+    html: Ω·cm
+    id: Ohm*cm
+    mathml: <mrow><mi mathvariant='normal'>&#8486;</mi><mo>&#183;</mo><mi mathvariant='normal'>cm</mi></mrow>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:ohm_circular_mil_per_foot
+  names:
+  - value: ohm circular-mil per foot
+    lang: en
+  canonical_conversion:
+    factor: '0.000000001662426'
+    root_units:
+    - power: 3
+      unit_reference:
+        type: nist
+        id: NISTu1
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu2
+    - power: -3
+      unit_reference:
+        type: nist
+        id: NISTu3
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu4
+  quantity_references:
+  - type: unitsml
+    id: q:resistivity
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: ohm_circular_mil_per_foot
+  symbols:
+  - latex: \ensuremath{\mathrm{\Omega\cdot cmil/ft}}
+    unicode: Ω·cmil/ft
+    ascii: Ohm*cmil*ft^-1
+    html: Ω·cmil/ft
+    id: Ohm*cmil*ft^-1
+    mathml: <mrow><mi mathvariant='normal'>&#8486;</mi><mo>&#183;</mo><mi mathvariant='normal'>cmil</mi><mo>/</mo><mi mathvariant='normal'>ft</mi></mrow>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:perm_inch_0c
+  names:
+  - value: perm inch (0 °C)
+    lang: en
+  canonical_conversion:
+    factor: '0.00000000000145322'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: unitsml
+    id: q:vapor_permeance
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: perm_inch_0c
+  symbols:
+  - latex: \ensuremath{\mathrm{perm\ inch\ (0\ °C)}}
+    unicode: perm inch (0 °C)
+    ascii: perm inch (0 degC)
+    html: perm inch (0 °C)
+    id: perm_inch_0degC
+    mathml: <mi mathvariant='normal'>perm inch (0 °C)</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:perm_inch_23c
+  names:
+  - value: perm inch (23 °C)
+    lang: en
+  canonical_conversion:
+    factor: '0.00000000000145929'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: unitsml
+    id: q:vapor_permeance
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: perm_inch_23c
+  symbols:
+  - latex: \ensuremath{\mathrm{perm\ inch\ (23\ °C)}}
+    unicode: perm inch (23 °C)
+    ascii: perm inch (23 degC)
+    html: perm inch (23 °C)
+    id: perm_inch_23degC
+    mathml: <mi mathvariant='normal'>perm inch (23 °C)</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:us_survey_square_mile
+  names:
+  - value: square mile (based on US survey foot)
+    lang: en
+  - value: square survey mile
+    lang: en
+  canonical_conversion:
+    factor: 40144896000000/15499969
+    root_units:
+    - power: 2
+      unit_reference:
+        type: nist
+        id: NISTu1
+  quantity_references:
+  - type: nist
+    id: NISTq8
+    primary: true
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: us_survey_square_mile
+  symbols:
+  - latex: \ensuremath{\mathrm{mi_{US}^2}}
+    unicode: mi²
+    ascii: mi_US_survey^2
+    html: mi<sup>2</sup>
+    id: mi_US_survey^2
+    mathml: <msup><mrow><mi mathvariant='normal'>mi</mi></mrow><mrow><mn>2</mn></mrow></msup>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811
+- identifiers:
+  - type: unitsml
+    id: u:revolution_per_minute
+  names:
+  - value: revolution per minute
+    lang: en
+  - value: rpm
+    lang: en
+  canonical_conversion:
+    factor: '0.10471975511965977'
+    root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu9
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu3
+  quantity_references:
+  - type: nist
+    id: NISTq113
+    primary: true
+  - type: nist
+    id: NISTq57
+  scale_reference:
+    type: unitsml
+    id: continuous_ratio
+  unit_system_reference:
+  - type: nist
+    id: non-SI_not_acceptable
+  root: true
+  short: revolution_per_minute
+  symbols:
+  - latex: \ensuremath{\mathrm{rpm}}
+    unicode: rpm
+    ascii: rpm
+    html: rpm
+    id: rpm
+    mathml: <mi mathvariant='normal'>rpm</mi>
+  references:
+  - type: informative
+    authority: nist-sp811
+    uri: https://www.nist.gov/pml/special-publication-811

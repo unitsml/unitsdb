@@ -1901,3 +1901,22 @@ dimensions:
   time:
     power: 1
     symbol: T
+- identifiers:
+  - type: unitsml
+    id: d:resistivity
+  electric_current:
+    power: -2
+    symbol: I
+  length:
+    power: 3
+    symbol: L
+  mass:
+    power: 1
+    symbol: M
+  names:
+  - value: electrical resistivity
+    lang: en
+  short: resistivity
+  time:
+    power: -3
+    symbol: T
