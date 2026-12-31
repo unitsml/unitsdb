@@ -3752,3 +3752,47 @@ quantities:
     lang: en
   quantity_type: base
   short: monetary_value
+- dimension_reference:
+    type: unitsml
+    id: d:thermal_insulance
+  identifiers:
+  - type: unitsml
+    id: q:thermal_insulance
+  names:
+  - value: thermal insulance
+    lang: en
+  quantity_type: derived
+  short: thermal_insulance
+- dimension_reference:
+    type: unitsml
+    id: d:vapor_permeability
+  identifiers:
+  - type: unitsml
+    id: q:vapor_permeability
+  names:
+  - value: vapor permeability
+    lang: en
+  quantity_type: derived
+  short: vapor_permeability
+- dimension_reference:
+    type: nist
+    id: NISTd37
+  identifiers:
+  - type: unitsml
+    id: q:radiant_exposure
+  names:
+  - value: radiant exposure
+    lang: en
+  quantity_type: derived
+  short: radiant_exposure
+- dimension_reference:
+    type: nist
+    id: NISTd29
+  identifiers:
+  - type: unitsml
+    id: q:optical_power
+  names:
+  - value: optical power
+    lang: en
+  quantity_type: derived
+  short: optical_power

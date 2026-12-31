@@ -3,11 +3,11 @@
   "corpus": "/Users/mulgogi/src/opencdd/data-private/data/iec-62720/database.json",
   "entities": 2559,
   "mapping": {
-    "units_total": 448,
-    "units_mapped": 308,
+    "units_total": 487,
+    "units_mapped": 347,
     "units_unmapped": 140,
-    "identifiers": 308,
-    "unique_irdis": 308,
+    "identifiers": 347,
+    "unique_irdis": 347,
     "malformed": [],
     "duplicates": [],
     "missing_in_corpus": [],
@@ -155,8 +155,8 @@
     ]
   },
   "conversion_check": {
-    "compared": 293,
-    "agreed": 276,
+    "compared": 332,
+    "agreed": 315,
     "cdd_rounded": 17,
     "logarithmic": 2,
     "no_cdd_conversion": 12,
@@ -5185,6 +5185,641 @@
       "cdd_name": "decibel microvolt",
       "dims": {},
       "status": "no_cdd_conversion"
+    },
+    {
+      "symbol": "bbl (US liq.)",
+      "irdi": "0112/2///62720#UAA329",
+      "cdd_name": "barrel (US liquid)",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "29810117799/250000000000",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "29810117799/250000000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "bu (UK)",
+      "irdi": "0112/2///62720#UAA344",
+      "cdd_name": "bushel (UK)",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "454609/12500000",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "454609/12500000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "cal_mean",
+      "irdi": "0112/2///62720#UAA360",
+      "cdd_name": "calorie (mean)",
+      "dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2
+      },
+      "cdd_factor": "209501/50000",
+      "cdd_dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2
+      },
+      "factor": "209501/50000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "ch_intl",
+      "irdi": "0112/2///62720#UAA372",
+      "cdd_name": "chain",
+      "dims": {
+        "Length": 1
+      },
+      "cdd_factor": "12573/625",
+      "cdd_dims": {
+        "Length": 1
+      },
+      "factor": "12573/625",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "clo",
+      "irdi": "0112/2///62720#UAA374",
+      "cdd_name": "clo",
+      "dims": {
+        "Mass": -1,
+        "Time": 3,
+        "ThermodynamicTemperature": 1
+      },
+      "cdd_factor": "31/200",
+      "cdd_dims": {
+        "Time": 3,
+        "ThermodynamicTemperature": 1,
+        "Mass": -1
+      },
+      "factor": "31/200",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "mo",
+      "irdi": "0112/2///62720#UAA880",
+      "cdd_name": "month",
+      "dims": {
+        "Time": 1
+      },
+      "cdd_factor": "2592000/1",
+      "cdd_dims": {
+        "Time": 1
+      },
+      "factor": "2592000/1",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "ozf",
+      "irdi": "0112/2///62720#UAA926",
+      "cdd_name": "ounce (avoirdupois)-force",
+      "dims": {
+        "Length": 1,
+        "Mass": 1,
+        "Time": -2
+      },
+      "cdd_factor": "2780139/10000000",
+      "cdd_dims": {
+        "Length": 1,
+        "Mass": 1,
+        "Time": -2
+      },
+      "factor": "2780139/10000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "pk (UK)",
+      "irdi": "0112/2///62720#UAA939",
+      "cdd_name": "peck (UK)",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "454609/50000000",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "454609/50000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "ton (freight)",
+      "irdi": "0112/2///62720#UAB011",
+      "cdd_name": "freight ton",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "55306341/48828125",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "55306341/48828125",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "y (365 days)",
+      "irdi": "0112/2///62720#UAB025",
+      "cdd_name": "common year",
+      "dims": {
+        "Time": 1
+      },
+      "cdd_factor": "31536000/1",
+      "cdd_dims": {
+        "Time": 1
+      },
+      "factor": "31536000/1",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "bbl (US dry)",
+      "irdi": "0112/2///62720#UAB117",
+      "cdd_name": "barrel (US dry)",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "4625127959403/40000000000000",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "4625127959403/40000000000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "gal (US dry)",
+      "irdi": "0112/2///62720#UAB118",
+      "cdd_name": "gallon (US dry)",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "220244188543/50000000000000",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "220244188543/50000000000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "cal15",
+      "irdi": "0112/2///62720#UAB139",
+      "cdd_name": "calorie (15 °C)",
+      "dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2
+      },
+      "cdd_factor": "20929/5000",
+      "cdd_dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2
+      },
+      "factor": "20929/5000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "mho",
+      "irdi": "0112/2///62720#UAB200",
+      "cdd_name": "mho",
+      "dims": {
+        "Length": -2,
+        "Mass": -1,
+        "Time": 3,
+        "ElectricCurrent": 2
+      },
+      "cdd_factor": "1/1",
+      "cdd_dims": {
+        "Time": 3,
+        "ElectricCurrent": 2,
+        "Mass": -1,
+        "Length": -2
+      },
+      "factor": "1/1",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "qr (UK)",
+      "irdi": "0112/2///62720#UAB202",
+      "cdd_name": "quarter (UK)",
+      "dims": {
+        "Mass": 1
+      },
+      "cdd_factor": "317514659/25000000",
+      "cdd_dims": {
+        "Mass": 1
+      },
+      "factor": "317514659/25000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "fur_intl",
+      "irdi": "0112/2///62720#UAB204",
+      "cdd_name": "furlong",
+      "dims": {
+        "Length": 1
+      },
+      "cdd_factor": "25146/125",
+      "cdd_dims": {
+        "Length": 1
+      },
+      "factor": "25146/125",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "unit pole",
+      "irdi": "0112/2///62720#UAB214",
+      "cdd_name": "unit pole",
+      "dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2,
+        "ElectricCurrent": -1
+      },
+      "cdd_factor": "1256637/10000000000000",
+      "cdd_dims": {
+        "Length": 2,
+        "Mass": 1,
+        "ElectricCurrent": -1,
+        "Time": -2
+      },
+      "factor": "1256637/10000000000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "cal20",
+      "irdi": "0112/2///62720#UAB219",
+      "cdd_name": "calorie (20 °C)",
+      "dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2
+      },
+      "cdd_factor": "41819/10000",
+      "cdd_dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2
+      },
+      "factor": "41819/10000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "quad",
+      "irdi": "0112/2///62720#UAB221",
+      "cdd_name": "quad",
+      "dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2
+      },
+      "cdd_factor": "1055056000000000000/1",
+      "cdd_dims": {
+        "Length": 2,
+        "Mass": 1,
+        "Time": -2
+      },
+      "factor": "1055056000000000000/1",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "AT",
+      "irdi": "0112/2///62720#UAB234",
+      "cdd_name": "ton, assay (US)",
+      "dims": {
+        "Mass": 1
+      },
+      "cdd_factor": "2916667/100000000",
+      "cdd_dims": {
+        "Mass": 1
+      },
+      "factor": "2916667/100000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "cord",
+      "irdi": "0112/2///62720#UAB289",
+      "cdd_name": "cord",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "884901456/244140625",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "884901456/244140625",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "RT",
+      "irdi": "0112/2///62720#UAB291",
+      "cdd_name": "ton, register",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "55306341/19531250",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "55306341/19531250",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "perm_0degC",
+      "irdi": "0112/2///62720#UAB294",
+      "cdd_name": "perm (0 °C)",
+      "dims": {
+        "Length": -1,
+        "Time": 1
+      },
+      "cdd_factor": "114427/2000000000000000",
+      "cdd_dims": {
+        "Time": 1,
+        "Length": -1
+      },
+      "factor": "114427/2000000000000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "perm_23degC",
+      "irdi": "0112/2///62720#UAB295",
+      "cdd_name": "perm (23 °C)",
+      "dims": {
+        "Length": -1,
+        "Time": 1
+      },
+      "cdd_factor": "22981/400000000000000",
+      "cdd_dims": {
+        "Time": 1,
+        "Length": -1
+      },
+      "factor": "22981/400000000000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "Ly",
+      "irdi": "0112/2///62720#UAB296",
+      "cdd_name": "langley",
+      "dims": {
+        "Mass": 1,
+        "Time": -2
+      },
+      "cdd_factor": "41840/1",
+      "cdd_dims": {
+        "Mass": 1,
+        "Time": -2
+      },
+      "factor": "41840/1",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "o",
+      "irdi": "0112/2///62720#UAB341",
+      "cdd_name": "octet",
+      "dims": {},
+      "cdd_factor": "8/1",
+      "cdd_dims": {},
+      "factor": "8/1",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "mH_2O",
+      "irdi": "0112/2///62720#UAB362",
+      "cdd_name": "conventional metre of water",
+      "dims": {
+        "Length": -1,
+        "Mass": 1,
+        "Time": -2
+      },
+      "cdd_factor": "196133/20",
+      "cdd_dims": {
+        "Mass": 1,
+        "Length": -1,
+        "Time": -2
+      },
+      "factor": "196133/20",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "dpt",
+      "irdi": "0112/2///62720#UAB371",
+      "cdd_name": "dioptre",
+      "dims": {
+        "Length": -1
+      },
+      "cdd_factor": "1/1",
+      "cdd_dims": {
+        "Length": -1
+      },
+      "factor": "1/1",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "Fg",
+      "irdi": "0112/2///62720#UAB377",
+      "cdd_name": "French gauge",
+      "dims": {
+        "Length": 1
+      },
+      "cdd_factor": "1/3000",
+      "cdd_dims": {
+        "Length": 1
+      },
+      "factor": "1/3000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "bp",
+      "irdi": "0112/2///62720#UAB379",
+      "cdd_name": "big point",
+      "dims": {
+        "Length": 1
+      },
+      "cdd_factor": "10541/3000000",
+      "cdd_dims": {
+        "Length": 1
+      },
+      "factor": "10541/3000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "Ch",
+      "irdi": "0112/2///62720#UAB382",
+      "cdd_name": "Charrière gauge",
+      "dims": {
+        "Length": 1
+      },
+      "cdd_factor": "1/3000",
+      "cdd_dims": {
+        "Length": 1
+      },
+      "factor": "1/3000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "pfd",
+      "irdi": "0112/2///62720#UAB387",
+      "cdd_name": "pfund",
+      "dims": {
+        "Mass": 1
+      },
+      "cdd_factor": "1/2",
+      "cdd_dims": {
+        "Mass": 1
+      },
+      "factor": "1/2",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "HK",
+      "irdi": "0112/2///62720#UAB439",
+      "cdd_name": "Hefner-Kerze",
+      "dims": {
+        "LuminousIntensity": 1
+      },
+      "cdd_factor": "903/1000",
+      "cdd_dims": {
+        "LuminousIntensity": 1
+      },
+      "factor": "903/1000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "IK",
+      "irdi": "0112/2///62720#UAB440",
+      "cdd_name": "international candle",
+      "dims": {
+        "LuminousIntensity": 1
+      },
+      "cdd_factor": "1019/1000",
+      "cdd_dims": {
+        "LuminousIntensity": 1
+      },
+      "factor": "1019/1000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "momme (pearl)",
+      "irdi": "0112/2///62720#UAB598",
+      "cdd_name": "Momme (pearl)",
+      "dims": {
+        "Mass": 1
+      },
+      "cdd_factor": "3/800",
+      "cdd_dims": {
+        "Mass": 1
+      },
+      "factor": "3/800",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "momme (textile)",
+      "irdi": "0112/2///62720#UAB599",
+      "cdd_name": "Momme (textile)",
+      "dims": {
+        "Length": -2,
+        "Mass": 1
+      },
+      "cdd_factor": "217/50000",
+      "cdd_dims": {
+        "Mass": 1,
+        "Length": -2
+      },
+      "factor": "217/50000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "U",
+      "irdi": "0112/2///62720#UAB600",
+      "cdd_name": "enzyme unit",
+      "dims": {
+        "Time": -1,
+        "AmountOfSubstance": 1
+      },
+      "cdd_factor": "1/60000000",
+      "cdd_dims": {
+        "AmountOfSubstance": 1,
+        "Time": -1
+      },
+      "factor": "1/60000000",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "acre_ft",
+      "irdi": "0112/2///62720#UAD948",
+      "cdd_name": "acre-foot",
+      "dims": {
+        "Length": 3
+      },
+      "cdd_factor": "60228605349/48828125",
+      "cdd_dims": {
+        "Length": 3
+      },
+      "factor": "60228605349/48828125",
+      "relative_difference": 0.0,
+      "status": "agreed"
+    },
+    {
+      "symbol": "mHg",
+      "irdi": "0112/2///62720#UAE135",
+      "cdd_name": "metre of mercury",
+      "dims": {
+        "Length": -1,
+        "Mass": 1,
+        "Time": -2
+      },
+      "cdd_factor": "666612/5",
+      "cdd_dims": {
+        "Mass": 1,
+        "Length": -1,
+        "Time": -2
+      },
+      "factor": "666612/5",
+      "relative_difference": 0.0,
+      "status": "agreed"
     }
   ]
 }

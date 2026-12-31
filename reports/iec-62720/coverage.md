@@ -6,8 +6,8 @@ Corpus: 2559 entities (/Users/mulgogi/src/opencdd/data-private/data/iec-62720/da
 
 | metric | count |
 |---|---|
-| UnitsDB units | 448 |
-| Units carrying an `iec-62720` identifier | 308 |
+| UnitsDB units | 487 |
+| Units carrying an `iec-62720` identifier | 347 |
 | Units without an IEC CDD map | 140 |
 | Malformed IRDIs | 0 |
 | Duplicate IRDIs | 0 |
@@ -17,7 +17,7 @@ Corpus: 2559 entities (/Users/mulgogi/src/opencdd/data-private/data/iec-62720/da
 
 | status | count |
 |---|---|
-| agreed | 276 |
+| agreed | 315 |
 | cdd_rounded | 17 |
 | logarithmic | 2 |
 | no_cdd_conversion | 12 |
