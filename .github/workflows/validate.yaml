@@ -60,6 +60,9 @@ jobs:
       - name: Validate IEC 62720 identifiers
         run: ruby scripts/check_iec62720.rb
 
+      - name: Validate informative unit references
+        run: ruby scripts/check_unit_references.rb
+
       - name: Name coverage report is current
         run: |
           ruby scripts/name_coverage.rb

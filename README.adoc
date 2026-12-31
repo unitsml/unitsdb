@@ -287,8 +287,20 @@ that provides additional context or information about the entity.
 Currently, UnitsDB units, quantities and prefixes link to:
 
 * https://si-digital-framework.org[BIPM SI Digital Framework] (normative references)
+* https://www.bipm.org/en/publications/si-brochure[BIPM SI Brochure] (informative references)
+* https://www.nist.gov/pml/special-publication-811[NIST SP 811] (informative references)
 * https://ucum.org/[UCUM] (informative references)
 * https://qudt.org[QUDT] (informative references)
+* https://cdd.iec.ch/[IEC Common Data Dictionary] (IEC 62720 informative references)
+* https://cldr.unicode.org/[Unicode CLDR] (informative references for localized unit names and rare units)
+* https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9[US FDA 21 CFR 101.9] (informative references for US nutrition-labeling units)
+
+Every unit in `units.yaml` carries at least one informative reference;
+`scripts/check_unit_references.rb` enforces this in CI. The Reference object
+records `type`, `authority` and `uri`; the schema's authority list includes
+the standards sources above (`si-brochure`, `nist-sp811`, `iec-62720`,
+`us-fda`, `wikipedia` for rare historical CGS units, plus `si-digital-framework`,
+`qudt`, `ucum`, `nist`, `cldr` and `iso`).
 
 A reference contains the following attributes:
 

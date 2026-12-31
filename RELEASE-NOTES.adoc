@@ -1,5 +1,35 @@
 = UnitsDB release notes
 
+== Unreleased — sp811-audit-references branch
+
+Audits NIST SP 811 Appendix B.8 against UnitsDB and gives every unit an
+informative external reference:
+
+- 11 new units from NIST SP 811 (498 units total): faraday (based on
+  carbon 12), cubic mile, foot poundal, foot to the fourth power, kip per
+  square inch (`ksi`), ohm centimeter, ohm circular-mil per foot, perm inch
+  (0 °C and 23 °C), square mile (based on US survey foot), and revolution
+  per minute (`rpm`). Their SP 811 conversion factors are imported with the
+  corresponding SI root units.
+- New dimension `d:resistivity` (L³MT⁻³I⁻²) and quantity `q:resistivity`;
+  new quantity `q:vapor_permeance` (dimension time) for perm inch.
+- Every one of the 498 units now carries at least one `informative`
+  reference. 420 references were added: NIST SP 811 (`nist-sp811`) for the
+  198 units matched to Appendix B.8; the BIPM SI Brochure (`si-brochure`)
+  for SI and SI-accepted units and the natural/atomic unit systems; IEC
+  62720 CDD (`iec-62720`) for units carrying a CDD identifier without
+  another authoritative reference; US FDA 21 CFR 101.9 (`us-fda`) for the
+  remaining FDA nutrition-labeling ounce; and Wikipedia for four rare CGS
+  units without a standards-bibliography entry (abwatt, statweber,
+  stattesla, statwatt). Existing references are preserved.
+- New CI check `scripts/check_unit_references.rb` fails if any unit lacks an
+  informative reference. Schema reference authority enums now accept
+  `si-brochure`, `nist-sp811`, `iec-62720`, `us-fda` and `wikipedia`.
+- NIST SP 811 entries that are compositions of existing UnitsDB units
+  (prefixed forms, powers, or compound expressions) remain represented by
+  UnitsML composition; `dyne centimeter` is the erg, `gram per cubic
+  centimeter` is `kg*l^-1`, and `lumen per square foot` is `footcandle`.
+
 == Unreleased — iec-62720-import branch
 
 Imports the named IEC 62720 (IEC CDD) units that UnitsDB did not have, with

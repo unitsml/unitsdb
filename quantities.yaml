@@ -3796,3 +3796,25 @@ quantities:
     lang: en
   quantity_type: derived
   short: optical_power
+- dimension_reference:
+    type: unitsml
+    id: d:resistivity
+  identifiers:
+  - type: unitsml
+    id: q:resistivity
+  names:
+  - value: electrical resistivity
+    lang: en
+  quantity_type: derived
+  short: resistivity
+- dimension_reference:
+    type: nist
+    id: NISTd3
+  identifiers:
+  - type: unitsml
+    id: q:vapor_permeance
+  names:
+  - value: vapor permeance
+    lang: en
+  quantity_type: derived
+  short: vapor_permeance
