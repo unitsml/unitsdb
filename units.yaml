@@ -506,6 +506,8 @@ units:
     id: NISTu100
   - type: unitsml
     id: u:rem
+  - type: iec-62720
+    id: 0112/2///62720#UAA971
   names:
   - value: rem
     lang: en
@@ -990,6 +992,8 @@ units:
     id: NISTu11.u1e2/1.u27p10'3e-2/1
   - type: unitsml
     id: u:newton_meter_squared_per_kilogram_squared
+  - type: iec-62720
+    id: 0112/2///62720#UAB491
   names:
   - value: newton meter squared per kilogram squared
     lang: en
@@ -1704,6 +1708,8 @@ units:
     id: u:kayser
   - type: ucum
     id: Ky
+  - type: iec-62720
+    id: 0112/2///62720#UAA382
   names:
   - value: kayser
     lang: en
@@ -1785,6 +1791,8 @@ units:
     id: NISTu122
   - type: unitsml
     id: u:micron
+  - type: iec-62720
+    id: 0112/2///62720#UAA090
   names:
   - value: micron
     lang: en
@@ -2172,6 +2180,8 @@ units:
     id: NISTu12e-1/1
   - type: unitsml
     id: u:pascal_to_the_power_minus_one
+  - type: iec-62720
+    id: 0112/2///62720#UAA269
   names:
   - value: pascal to the power minus one
     lang: en
@@ -2642,6 +2652,14 @@ units:
   canonical_conversion:
     factor: '1'
     root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu13
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu6
     - power: -1
       unit_reference:
         type: nist
@@ -2664,6 +2682,14 @@ units:
     id: SI_derived_non-special
   root: false
   root_units:
+  - power: 1
+    unit_reference:
+      type: nist
+      id: NISTu13
+  - power: -1
+    unit_reference:
+      type: nist
+      id: NISTu6
   - power: -1
     unit_reference:
       type: nist
@@ -3061,6 +3087,14 @@ units:
   canonical_conversion:
     factor: '1'
     root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
+    - power: -1
+      unit_reference:
+        type: nist
+        id: NISTu1
     - power: -1
       unit_reference:
         type: nist
@@ -3080,6 +3114,14 @@ units:
     id: SI_derived_non-special
   root: false
   root_units:
+  - power: 1
+    unit_reference:
+      type: nist
+      id: NISTu14
+  - power: -1
+    unit_reference:
+      type: nist
+      id: NISTu1
   - power: -1
     unit_reference:
       type: nist
@@ -3153,6 +3195,8 @@ units:
     id: NISTu14.u1e-2/1.u10e-1/1
   - type: unitsml
     id: u:watt_per_square_meter_steradian
+  - type: iec-62720
+    id: 0112/2///62720#UAA315
   names:
   - value: watt per square meter steradian
     lang: en
@@ -3326,6 +3370,8 @@ units:
     id: u:gal
   - type: ucum
     id: Gal
+  - type: iec-62720
+    id: 0112/2///62720#UAB042
   names:
   - value: gal
     lang: en
@@ -3533,6 +3579,8 @@ units:
     id: NISTu149
   - type: unitsml
     id: u:arc_degree
+  - type: iec-62720
+    id: 0112/2///62720#UAA024
   names:
   - value: degree (degree of arc)
     lang: en
@@ -4357,7 +4405,7 @@ units:
     unit_reference:
       type: nist
       id: NISTu153
-  - power: -2
+  - power: -1
     unit_reference:
       type: nist
       id: NISTu3
@@ -5118,6 +5166,8 @@ units:
     id: u:petro_barrel
   - type: ucum
     id: "[bbl_us]"
+  - type: iec-62720
+    id: 0112/2///62720#UAA334
   names:
   - value: barrel (US) for petroleum
     lang: en
@@ -5462,6 +5512,8 @@ units:
     id: NISTu185
   - type: unitsml
     id: u:meter_to_the_power_four
+  - type: iec-62720
+    id: 0112/2///62720#UAA737
   names:
   - value: meter to the power four
     lang: en
@@ -5562,6 +5614,8 @@ units:
     id: NISTu189
   - type: unitsml
     id: u:metric_ton_per_cubic_meter
+  - type: iec-62720
+    id: 0112/2///62720#UAA997
   names:
   - value: metric ton per cubic meter
     lang: en
@@ -5684,6 +5738,8 @@ units:
     id: u:gram_force
   - type: ucum
     id: gf
+  - type: iec-62720
+    id: 0112/2///62720#UAB412
   names:
   - value: gram-force
     lang: en
@@ -5724,6 +5780,8 @@ units:
     id: NISTu1e-1/1
   - type: unitsml
     id: u:meter_to_the_power_minus_one
+  - type: iec-62720
+    id: 0112/2///62720#UAA738
   names:
   - value: meter to the power minus one
     lang: en
@@ -5775,6 +5833,8 @@ units:
     id: NISTu1e-2/1
   - type: unitsml
     id: u:meter_to_the_power_minus_two
+  - type: iec-62720
+    id: 0112/2///62720#UAD611
   names:
   - value: meter to the power minus two
     lang: en
@@ -5815,6 +5875,8 @@ units:
     id: NISTu1e-2/1.u3e-1/1
   - type: unitsml
     id: u:meter_to_the_power_minus_two_per_second
+  - type: iec-62720
+    id: 0112/2///62720#UAB157
   names:
   - value: meter to the power minus two per second
     lang: en
@@ -5908,6 +5970,8 @@ units:
     id: NISTu1e2/1.u3e-1/1
   - type: unitsml
     id: u:meter_squared_per_second
+  - type: iec-62720
+    id: 0112/2///62720#UAA752
   names:
   - value: meter squared per second
     lang: en
@@ -6389,6 +6453,8 @@ units:
     id: NISTu203
   - type: unitsml
     id: u:gross_hundredweight
+  - type: iec-62720
+    id: 0112/2///62720#UAA405
   names:
   - value: hundredweight (long, 112 lb)
     lang: en
@@ -6424,6 +6490,8 @@ units:
     id: NISTu204
   - type: unitsml
     id: u:pound_per_cubic_foot
+  - type: iec-62720
+    id: 0112/2///62720#UAA676
   names:
   - value: pound per cubic foot
     lang: en
@@ -6735,6 +6803,8 @@ units:
     id: NISTu210
   - type: unitsml
     id: u:foot_squared_per_second
+  - type: iec-62720
+    id: 0112/2///62720#UAA455
   names:
   - value: foot squared per second
     lang: en
@@ -7275,6 +7345,14 @@ units:
   canonical_conversion:
     factor: '1'
     root_units:
+    - power: 1
+      unit_reference:
+        type: nist
+        id: NISTu14
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
     - power: -1
       unit_reference:
         type: nist
@@ -7297,6 +7375,14 @@ units:
     id: non-SI_not_acceptable
   root: false
   root_units:
+  - power: 1
+    unit_reference:
+      type: nist
+      id: NISTu14
+  - power: -2
+    unit_reference:
+      type: nist
+      id: NISTu1
   - power: -1
     unit_reference:
       type: nist
@@ -7588,6 +7674,8 @@ units:
     id: u:short_ton
   - type: ucum
     id: "[ston_av]"
+  - type: iec-62720
+    id: 0112/2///62720#UAB012
   names:
   - value: short ton
     lang: en
@@ -7632,6 +7720,8 @@ units:
     id: u:long_ton
   - type: ucum
     id: "[lton_av]"
+  - type: iec-62720
+    id: 0112/2///62720#UAB009
   names:
   - value: long ton
     lang: en
@@ -7732,6 +7822,8 @@ units:
     id: NISTu230
   - type: unitsml
     id: u:hundredweight
+  - type: iec-62720
+    id: 0112/2///62720#UAA406
   names:
   - value: hundredweight (short, 100 lb)
     lang: en
@@ -7818,6 +7910,8 @@ units:
     id: u:troy_pound
   - type: ucum
     id: "[lb_tr]"
+  - type: iec-62720
+    id: 0112/2///62720#UAB197
   names:
   - value: pound (troy or apothecary)
     lang: en
@@ -7905,6 +7999,8 @@ units:
     id: u:apothecaries_dram
   - type: ucum
     id: "[dr_ap]"
+  - type: iec-62720
+    id: 0112/2///62720#UAB181
   names:
   - value: dram (apothecary)
     lang: en
@@ -8029,6 +8125,8 @@ units:
     id: NISTu237
   - type: unitsml
     id: u:kip
+  - type: iec-62720
+    id: 0112/2///62720#UAB232
   names:
   - value: kip
     lang: en
@@ -8066,6 +8164,8 @@ units:
     id: NISTu238
   - type: unitsml
     id: u:ton_force
+  - type: iec-62720
+    id: 0112/2///62720#UAB021
   names:
   - value: ton-force (2000 lb)
     lang: en
@@ -8993,6 +9093,8 @@ units:
     id: NISTu26
   - type: unitsml
     id: u:fermi
+  - type: iec-62720
+    id: 0112/2///62720#UAB063
   names:
   - value: fermi
     lang: en
@@ -9556,6 +9658,8 @@ units:
     id: NISTu271
   - type: unitsml
     id: u:statcoulomb
+  - type: iec-62720
+    id: 0112/2///62720#UAB212
   names:
   - value: statcoulomb
     lang: en
@@ -10178,6 +10282,8 @@ units:
     id: NISTu27p10'3.u1e2/1.u3e-1/1
   - type: unitsml
     id: u:kilogram_meter_squared_per_second
+  - type: iec-62720
+    id: 0112/2///62720#UAA623
   names:
   - value: kilogram meter squared per second
     lang: en
@@ -10421,6 +10527,8 @@ units:
     id: u:computer_point
   - type: ucum
     id: "[pnt]"
+  - type: iec-62720
+    id: 0112/2///62720#UAB605
   names:
   - value: point (computer)
     lang: en
@@ -10596,6 +10704,8 @@ units:
     id: u:horsepower
   - type: ucum
     id: "[HP]"
+  - type: iec-62720
+    id: 0112/2///62720#UAA536
   names:
   - value: horsepower
     lang: en
@@ -12033,8 +12143,6 @@ units:
     id: u:us_survey_chain
   - type: ucum
     id: "[ch_us]"
-  - type: iec-62720
-    id: 0112/2///62720#UAA372
   names:
   - value: chain (based on US survey foot)
     lang: en
@@ -12993,14 +13101,14 @@ units:
   canonical_conversion:
     factor: '1'
     root_units:
-    - power: -2
-      unit_reference:
-        type: nist
-        id: NISTu3
     - power: 1
       unit_reference:
         type: nist
         id: NISTu7
+    - power: -2
+      unit_reference:
+        type: nist
+        id: NISTu1
   quantity_references:
   - type: nist
     id: NISTq47
@@ -13018,14 +13126,14 @@ units:
     type: unitsml
     id: continuous_ratio
   si_derived_bases:
-  - power: -2
-    unit_reference:
-      type: nist
-      id: NISTu3
   - power: 1
     unit_reference:
       type: nist
       id: NISTu7
+  - power: -2
+    unit_reference:
+      type: nist
+      id: NISTu1
   unit_system_reference:
   - type: nist
     id: SI_derived_special
@@ -13153,6 +13261,8 @@ units:
     id: u:pH
   - type: ucum
     id: "[pH]"
+  - type: iec-62720
+    id: 0112/2///62720#UAD972
   names:
   - value: pH
     lang: en
@@ -13270,6 +13380,8 @@ units:
     id: NISTu335
   - type: unitsml
     id: u:39F_btu
+  - type: iec-62720
+    id: 0112/2///62720#UAB216
   names:
   - value: British thermal unit (39 degF)
     lang: en
@@ -13303,6 +13415,8 @@ units:
     id: NISTu336
   - type: unitsml
     id: u:59F_btu
+  - type: iec-62720
+    id: 0112/2///62720#UAB217
   names:
   - value: British thermal unit (59 degF)
     lang: en
@@ -13336,6 +13450,8 @@ units:
     id: NISTu337
   - type: unitsml
     id: u:60F_btu
+  - type: iec-62720
+    id: 0112/2///62720#UAB218
   names:
   - value: British thermal unit (60 degF)
     lang: en
@@ -14422,6 +14538,8 @@ units:
     id: NISTu361
   - type: unitsml
     id: u:microinch
+  - type: iec-62720
+    id: 0112/2///62720#UAA840
   names:
   - value: microinch
     lang: en
@@ -14562,6 +14680,8 @@ units:
     id: NISTu364
   - type: unitsml
     id: u:gallon_per_minute
+  - type: iec-62720
+    id: 0112/2///62720#UAA508
   names:
   - value: gallon (US) per minute
     lang: en
@@ -15350,6 +15470,8 @@ units:
     id: u:angstrom
   - type: ucum
     id: Ao
+  - type: iec-62720
+    id: 0112/2///62720#UAA023
   names:
   - value: ångström
     lang: en
@@ -15393,6 +15515,8 @@ units:
     id: NISTu3e-1/1
   - type: unitsml
     id: u:second_to_the_power_minus_one
+  - type: iec-62720
+    id: 0112/2///62720#UAA973
   names:
   - value: second to the power minus one
     lang: en
@@ -15624,6 +15748,8 @@ units:
     id: u:parts_per_million
   - type: ucum
     id: "[ppm]"
+  - type: iec-62720
+    id: 0112/2///62720#UAD925
   names:
   - value: parts per million
     lang: en
@@ -15660,6 +15786,8 @@ units:
     id: NISTu401
   - type: unitsml
     id: u:var
+  - type: iec-62720
+    id: 0112/2///62720#UAB023
   names:
   - value: var
     lang: en
@@ -16467,7 +16595,7 @@ units:
   - power: 1
     unit_reference:
       type: nist
-      id: NISTu78
+      id: NISTu315
   short: us_survey_acre_foot
   symbols:
   - latex: "\\ensuremath{\\mathrm{ac\\cdot ft}}"
@@ -16525,6 +16653,8 @@ units:
     id: NISTu5e-1/1
   - type: unitsml
     id: u:kelvin_to_the_power_minus_one
+  - type: iec-62720
+    id: 0112/2///62720#UAA193
   names:
   - value: kelvin to the power minus one
     lang: en
@@ -17530,6 +17660,8 @@ units:
     id: NISTu74
   - type: unitsml
     id: u:calorie_th_per_second
+  - type: iec-62720
+    id: 0112/2///62720#UAA369
   names:
   - value: calorie_th per second
     lang: en
@@ -17569,6 +17701,8 @@ units:
     id: NISTu75
   - type: unitsml
     id: u:kilocalorie_th_per_second
+  - type: iec-62720
+    id: 0112/2///62720#UAA592
   names:
   - value: kilocalorie_th per second
     lang: en
@@ -18601,6 +18735,8 @@ units:
     id: u:rad
   - type: ucum
     id: RAD
+  - type: iec-62720
+    id: 0112/2///62720#UAD974
   names:
   - value: rad (absorbed dose)
     lang: en
@@ -18762,6 +18898,8 @@ units:
 - identifiers:
   - type: unitsml
     id: u:stone
+  - type: iec-62720
+    id: 0112/2///62720#UAB081
   names:
   - value: stone
     lang: en
@@ -18800,6 +18938,8 @@ units:
 - identifiers:
   - type: unitsml
     id: u:dunam
+  - type: iec-62720
+    id: 0112/2///62720#UAB049
   names:
   - value: dunam
     lang: en
@@ -20020,6 +20160,8 @@ units:
 - identifiers:
   - type: unitsml
     id: u:permille
+  - type: iec-62720
+    id: 0112/2///62720#UAA015
   names:
   - value: permille
     lang: en
@@ -20054,6 +20196,8 @@ units:
 - identifiers:
   - type: unitsml
     id: u:permyriad
+  - type: iec-62720
+    id: 0112/2///62720#UAA006
   names:
   - value: permyriad
     lang: en
@@ -20088,6 +20232,8 @@ units:
 - identifiers:
   - type: unitsml
     id: u:parts_per_billion
+  - type: iec-62720
+    id: 0112/2///62720#UAD926
   names:
   - value: parts per billion
     lang: en
@@ -20198,6 +20344,8 @@ units:
 - identifiers:
   - type: unitsml
     id: u:standard_gravity
+  - type: iec-62720
+    id: 0112/2///62720#UAA521
   names:
   - value: standard gravity
     lang: en
