@@ -3,9 +3,9 @@
   "corpus": "/Users/mulgogi/src/opencdd/data-private/data/iec-62720/database.json",
   "entities": 2559,
   "mapping": {
-    "units_total": 487,
+    "units_total": 498,
     "units_mapped": 347,
-    "units_unmapped": 140,
+    "units_unmapped": 151,
     "identifiers": 347,
     "unique_irdis": 347,
     "malformed": [],
@@ -151,7 +151,18 @@
       "earth_mass",
       "solar_mass",
       "solar_luminosity",
-      "julian_year"
+      "julian_year",
+      "faraday",
+      "mi^3",
+      "ft*pdl",
+      "ft^4",
+      "ksi",
+      "Ohm*cm",
+      "Ohm*cmil*ft^-1",
+      "perm_inch_0degC",
+      "perm_inch_23degC",
+      "mi_US_survey^2",
+      "rpm"
     ]
   },
   "conversion_check": {
