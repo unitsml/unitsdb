@@ -1,5 +1,17 @@
 = UnitsDB release notes
 
+== Unreleased — restore-time-angle-compat-symbols
+
+Restores the angle-prime compatibility symbol ids removed from the time
+units in v2.2.6 (#180) alongside the SI symbols, so existing documents and
+tools using those ids keep resolving:
+
+- `u:minute`: `'_min` and `prime_min` (ASCII `'`, Unicode `′`) alongside `min`.
+- `u:second`, `u:second_1960`, `u:second_1967`: `"_s` and `dprime_s`
+  (ASCII `"`, Unicode `″`) alongside `s`.
+
+The angle units keep their own prime/double-prime symbols unchanged.
+
 == Unreleased — sp811-audit-references branch
 
 Audits NIST SP 811 Appendix B.8 against UnitsDB and gives every unit an

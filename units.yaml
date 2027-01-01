@@ -12191,6 +12191,18 @@ units:
     html: s
     id: s
     mathml: "<mi mathvariant='normal'>s</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: "\"_s"
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: dprime_s
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
 - identifiers:
   - type: unitsml
     id: u:second_1960
@@ -12235,6 +12247,18 @@ units:
     html: s
     id: s
     mathml: "<mi mathvariant='normal'>s</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: "\"_s"
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: dprime_s
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
 - identifiers:
   - type: unitsml
     id: u:second_1967
@@ -12279,6 +12303,18 @@ units:
     html: s
     id: s
     mathml: "<mi mathvariant='normal'>s</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: "\"_s"
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
+  - latex: "\\ensuremath{\\mathrm{''}}"
+    unicode: "″"
+    ascii: "\""
+    html: "&#8243;"
+    id: dprime_s
+    mathml: "<mi mathvariant='normal'>&#8243;</mi>"
 - identifiers:
   - type: nist
     id: NISTu30
@@ -15325,6 +15361,18 @@ units:
     html: min
     id: min
     mathml: "<mi mathvariant='normal'>min</mi>"
+  - latex: "\\ensuremath{\\mathrm{'}}"
+    unicode: "′"
+    ascii: "'"
+    html: "&#8242;"
+    id: "'_min"
+    mathml: "<mi mathvariant='normal'>&#8242;</mi>"
+  - latex: "\\ensuremath{\\mathrm{'}}"
+    unicode: "′"
+    ascii: "'"
+    html: "&#8242;"
+    id: prime_min
+    mathml: "<mi mathvariant='normal'>&#8242;</mi>"
   canonical_conversion:
     factor: '60'
     root_units:
